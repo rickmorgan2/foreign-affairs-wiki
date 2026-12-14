@@ -1,4 +1,9 @@
 statute_id,label,url,source_type,official
+acda-1961,22 U.S.C. 2551 et seq.,https://www.govinfo.gov/link/uscode/22/2551?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+acda-1961,75 Stat. 631,https://www.govinfo.gov/link/statute/75/631,"Enacted text (GovInfo, official)",TRUE
+acda-1961,"Office of the Law Revision Counsel, 22 U.S.C. 2551, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s2551/,Official government source,TRUE
+acda-1961,"Office of the Law Revision Counsel, 22 U.S.C. 6511 (abolition of the agency), current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s6511/,Official government source,TRUE
+acda-1961,22 U.S.C. 2551 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t22/s2551/,Readable text,TRUE
 aeca-1976,22 U.S.C. 2751 et seq.,https://www.govinfo.gov/link/uscode/22/2751?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 aeca-1976,90 Stat. 729,https://www.govinfo.gov/link/statute/90/729,"Enacted text (GovInfo, official)",TRUE
 aeca-1976,"GovInfo, as amended (PDF)",https://www.govinfo.gov/content/pkg/COMPS-1061/pdf/COMPS-1061.pdf,Readable text,TRUE
@@ -16,6 +21,10 @@ case-zablocki-1972,86 Stat. 619,https://www.govinfo.gov/link/statute/86/619,"Ena
 constitution-foreign-affairs,"Constitution Annotated (Congress.gov), Article I, Section 8: powers of Congress",https://constitution.congress.gov/browse/article-1/section-8/,Official government source,TRUE
 constitution-foreign-affairs,"Constitution Annotated (Congress.gov), Article II, Section 2: treaties and appointments",https://constitution.congress.gov/browse/article-2/section-2/,Official government source,TRUE
 constitution-foreign-affairs,National Archives,https://www.archives.gov/founding-docs/constitution-transcript,Readable text,TRUE
+diplomatic-relations-1978,22 U.S.C. 254a-254e,https://www.govinfo.gov/link/uscode/22/254a?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+diplomatic-relations-1978,92 Stat. 808,https://www.govinfo.gov/link/statute/92/808,"Enacted text (GovInfo, official)",TRUE
+diplomatic-relations-1978,"Office of the Law Revision Counsel, 22 U.S.C. 254a, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s254a/,Official government source,TRUE
+diplomatic-relations-1978,22 U.S.C. 254a (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t22/s254a/,Readable text,TRUE
 emerson-trust-1980,7 U.S.C. 1736f-1,https://www.govinfo.gov/link/uscode/7/1736f-1?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 emerson-trust-1980,94 Stat. 2578,https://www.govinfo.gov/link/statute/94/2578,"Enacted text (GovInfo, official)",TRUE
 emerson-trust-1980,"Office of the Law Revision Counsel, 7 U.S.C. 1736f-1 and notes, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1736f-1/,Official government source,TRUE
@@ -44,6 +53,21 @@ food-for-progress-1985,7 U.S.C. 1736o,https://www.govinfo.gov/link/uscode/7/1736
 food-for-progress-1985,99 Stat. 1472,https://www.govinfo.gov/link/statute/99/1472,"Enacted text (GovInfo, official)",TRUE
 food-for-progress-1985,"Office of the Law Revision Counsel, 7 U.S.C. 1736o, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1736o/,Official government source,TRUE
 food-for-progress-1985,7 U.S.C. 1736o (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t7/s1736o/,Readable text,TRUE
+foreign-affairs-dept-1789,"22 U.S.C. 2651, 2656",https://www.govinfo.gov/link/uscode/22/2656?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+foreign-affairs-dept-1789,1 Stat. 28,https://www.govinfo.gov/link/statute/1/28,"Enacted text (GovInfo, official)",TRUE
+foreign-affairs-dept-1789,"Office of the Law Revision Counsel, 22 U.S.C. 2656 (R.S. 202), current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s2656/,Official government source,TRUE
+foreign-affairs-dept-1789,"Office of the Law Revision Counsel, 22 U.S.C. 2651 (R.S. 199), current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s2651/,Official government source,TRUE
+foreign-affairs-dept-1789,22 U.S.C. 2656 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t22/s2656/,Readable text,TRUE
+foreign-missions-1982,22 U.S.C. 4301 et seq.,https://www.govinfo.gov/link/uscode/22/4301?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+foreign-missions-1982,96 Stat. 282,https://www.govinfo.gov/link/statute/96/282,"Enacted text (GovInfo, official)",TRUE
+foreign-missions-1982,"Office of the Law Revision Counsel, 22 U.S.C. 4303, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s4303/,Official government source,TRUE
+foreign-missions-1982,22 U.S.C. 4301 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t22/s4301/,Readable text,TRUE
+foreign-service-buildings-1926,22 U.S.C. 292 et seq.,https://www.govinfo.gov/link/uscode/22/292?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+foreign-service-buildings-1926,44 Stat. 403,https://www.govinfo.gov/link/statute/44/403,"Enacted text (GovInfo, official)",TRUE
+foreign-service-buildings-1926,"Office of the Law Revision Counsel, 22 U.S.C. 292, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s292/,Official government source,TRUE
+foreign-service-buildings-1926,22 U.S.C. 292 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t22/s292/,Readable text,TRUE
+fsa-1946,60 Stat. 999,https://www.govinfo.gov/link/statute/60/999,"Enacted text (GovInfo, official)",TRUE
+fsa-1946,"Office of the Law Revision Counsel, 22 U.S.C. 4021 (the Foreign Service Institute), current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s4021/,Official government source,TRUE
 fsa-1980,22 U.S.C. 3901 et seq.,https://www.govinfo.gov/link/uscode/22/3901?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 fsa-1980,94 Stat. 2071,https://www.govinfo.gov/link/statute/94/2071,"Enacted text (GovInfo, official)",TRUE
 fsa-1980,"GovInfo, as amended (PDF)",https://www.govinfo.gov/content/pkg/COMPS-1077/pdf/COMPS-1077.pdf,Readable text,TRUE
@@ -77,6 +101,10 @@ mraa-1962,22 U.S.C. 2601 et seq.,https://www.govinfo.gov/link/uscode/22/2601?lin
 mraa-1962,76 Stat. 121,https://www.govinfo.gov/link/statute/76/121,"Enacted text (GovInfo, official)",TRUE
 mraa-1962,"GovInfo, Pub. L. 119-75 (Division F, title III: International Humanitarian Assistance)",https://www.govinfo.gov/link/plaw/119/public/75,Official government source,TRUE
 mraa-1962,22 U.S.C. ch. 36 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap36.htm,Readable text,TRUE
+passport-act-1926,22 U.S.C. 211a,https://www.govinfo.gov/link/uscode/22/211a?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+passport-act-1926,44 Stat. 887,https://www.govinfo.gov/link/statute/44/887,"Enacted text (GovInfo, official)",TRUE
+passport-act-1926,"Office of the Law Revision Counsel, 22 U.S.C. 211a, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s211a/,Official government source,TRUE
+passport-act-1926,22 U.S.C. 211a (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t22/s211a/,Readable text,TRUE
 pepfar-2003,22 U.S.C. 7601 et seq.,https://www.govinfo.gov/link/uscode/22/7601?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 pepfar-2003,Pub. L. 108-25,https://www.govinfo.gov/link/plaw/108/public/25,"Enacted text (GovInfo, official)",TRUE
 pepfar-2003,"Office of the Law Revision Counsel, 22 U.S.C. 7611 and notes, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s7611/,Official government source,TRUE
@@ -84,6 +112,8 @@ pepfar-2003,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-108publ25/
 pepfar-2003,"KFF, An Update on PEPFAR Reauthorization",https://www.kff.org/global-health-policy/an-update-on-pepfar-reauthorization/,Secondary or status source,FALSE
 rescissions-2025,Pub. L. 119-28,https://www.govinfo.gov/link/plaw/119/public/28,"Enacted text (GovInfo, official)",TRUE
 rescissions-2025,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-119publ28/html/PLAW-119publ28.htm#:~:text=Page%20139%20STAT.%20467,Readable text,TRUE
+rogers-act-1924,43 Stat. 140,https://www.govinfo.gov/link/statute/43/140,"Enacted text (GovInfo, official)",TRUE
+rogers-act-1924,"Office of the Law Revision Counsel, 22 U.S.C. 3901 and notes (the Rogers Act and its repeal), current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s3901/,Official government source,TRUE
 section-416b-1949,7 U.S.C. 1431(b),https://www.govinfo.gov/link/uscode/7/1431?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 section-416b-1949,63 Stat. 1058,https://www.govinfo.gov/link/statute/63/1058,"Enacted text (GovInfo, official)",TRUE
 section-416b-1949,"Office of the Law Revision Counsel, 7 U.S.C. 1431, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1431/,Official government source,TRUE
