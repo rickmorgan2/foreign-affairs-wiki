@@ -62,6 +62,7 @@ Added a Part C letting the President cancel individual spending items and certai
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Built upon by.** [Rescissions Act of 2025](rescissions-2025.qmd).
 - **Era.** The Foreign Assistance Act era ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 3: Paying for foreign policy](../study/units/purse.qmd) (core reading).
 - **Who's involved.** [House Appropriations](../whos-who.qmd#hac), [Senate Appropriations](../whos-who.qmd#sac), [GAO](../whos-who.qmd#gao), [OMB](../whos-who.qmd#omb).
 
 ## Connections

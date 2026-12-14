@@ -106,6 +106,7 @@ Added a fund for helping foreign partners with cybersecurity, internet access, a
 - **Built upon by.** [PEPFAR Act](pepfar-2003.qmd), [BUILD Act](build-act-2018.qmd), [Human rights reports](human-rights-reports.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** The Foreign Assistance Act era ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 3: Paying for foreign policy](../study/units/purse.qmd) (further reading); [Unit 4: Development assistance](../study/units/development.qmd) (core reading).
 - **Who's involved.** [HFAC](../whos-who.qmd#hfac), [SFRC](../whos-who.qmd#sfrc), [USAID](../whos-who.qmd#usaid).
 
 ## Connections

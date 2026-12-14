@@ -46,6 +46,7 @@ The most recent full-year act is for fiscal year 2026, enacted as Division F of 
 - **Built upon by.** [Foreign Assistance Act](faa-1961.qmd), [Millennium Challenge Act](millennium-challenge-2003.qmd), [PEPFAR Act](pepfar-2003.qmd), [Migration and Refugee Assistance Act](mraa-1962.qmd), [UN Participation Act](unpa-1945.qmd), [Arms Export Control Act](aeca-1976.qmd), [BUILD Act](build-act-2018.qmd), [State Basic Authorities Act](state-basic-1956.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** The Foreign Assistance Act era ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 1: Where foreign affairs powers come from](../study/units/foundations.qmd) (further reading); [Unit 3: Paying for foreign policy](../study/units/purse.qmd) (core reading); [Unit 4: Development assistance](../study/units/development.qmd) (further reading).
 - **Who's involved.** [House Appropriations](../whos-who.qmd#hac), [Senate Appropriations](../whos-who.qmd#sac).
 
 ## Connections

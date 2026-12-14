@@ -4,6 +4,96 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-14
+
+### Organization plan folded in, study guide part 1, and a coverage plan (uncommitted; D-005 to D-008)
+
+**Task:** Take in the owner's State Department organization plan, start a study guide like the national security wiki's, and plan the owner's request to cover every law that shapes the Department and the foreign affairs agencies, plus the Farm Bill's food aid.
+
+**What changed**
+- `CLAUDE_DoS-organization.md` folded into `wiki/CLAUDE_README.md` (new chapter "State Department organization section"), `CLAUDE.md` (working rules: explain Git steps, R style, plan each phase first, fetch politely, log conflicts, report coverage), and `DECISIONS.md`; then deleted (it is in 173ec60).
+- Decisions: D-005 (the map is a section of this wiki, on this engine and publish path; no separate repo, `renv`, `testthat`, or `quarto-actions`), D-006 (study guide of eight units, alternating sessions with organization phases), D-007 Proposed (the plan's source rules for the whole wiki), D-008 (coverage of all structural law and Farm Bill food aid, in ten batches listed in `wiki/CLAUDE_README.md`, "Coverage plan"). D-001 and D-004 status lines record the first publish.
+- Study guide part 1: `data/study/units.yml` units 1 to 4 (foundations, state-department, purse, development), each with notes, 3 or 4 new terms, 4 questions, and 2 Issues for Congress, written only from facts in the entries. New pages `study/index.qmd` and `study/flashcards.qmd`, adapted from the national security wiki; a "Study guide" menu (Glossary and Timeline moved into it); a Study guide card replaces the Glossary card on the home page; About updated; footer date December 14.
+- Browser keys: reading progress and flashcard boxes are now `fa-wiki-read-` and `fa-wiki-box-` (`_includes/site.html`, the two study pages), because both wikis share the rickmorgan2.github.io origin. The court-case deck option shows only once cases exist.
+- Plan changes adapted from the owner's original: U.S. Code links use `/us/usc/119-120/...` (its `view.xhtml` form returns 404); public law links use GovInfo; 2651a paragraph letters are marked to verify because Pub. L. 119-60 rewrote the section.
+- Farm Bill source credits verified at uscode.house.gov for batch 1 (table in the coverage plan).
+- Build: 22 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 4 study units, 37 edges, 113 source links (98 official). Check: 40 pages, 0 broken links; 12 phone pages, 0 problems. A separate chromote test of the study overview, flashcards, two unit pages, glossary, and home page at 390px: no overflow, no JavaScript errors; 61 flashcards (23 statutes, 38 terms).
+
+**Why / decisions**
+- Unit terms are new terms only, never a repeat of `data/glossary.yml`, so two definitions of one term cannot drift apart (`merge_glossary()` keeps the first).
+- The "Current law only" switch keeps its shared key `wiki-hide-historic`; sharing that preference between the wikis is harmless.
+
+**What failed**
+- `python -` in a Bash command waited on standard input until it was stopped; there is no Python step in this repo.
+
+**Open threads**
+- Commit this work; the live site does not have the study guide yet. Publish after units 5 to 8, or sooner.
+- Study guide part 2: units 5 to 8 (humanitarian; security assistance; sanctions and human rights tools; international organizations and agreements). Until then the build lists six statutes in no unit.
+- Organization section Phase 1 (scaffold): plan for the owner's approval first.
+- Coverage plan batch 1 (Farm Bill food aid): write and verify the entries; decide whether a farm bill series entry is wanted.
+- D-007 awaits the owner.
+- All threads in the entry below stay open.
+
+### Accuracy corrections checked against sources, and the first publish (committed in 2d26f94 and f6bd72e, published in 5360e64; D-003)
+
+**Task:** Check the review's five doubtful points against primary sources, apply the corrections in both wikis, push `main`, and publish the site.
+
+**What changed**
+- Corrections, each checked against the source named:
+
+| Entry | Correction | Source |
+|---|---|---|
+| `leahy-laws` | Year 1996; new "enacted" record for the FY1997 act (Title II, International Narcotics Control heading); the FY1998 record is now "amended", extending the bar to all foreign operations funds. | Pub. L. 104-208, 110 Stat. 3009-133 (GovInfo text) |
+| `fsa-1980` | Up-or-out is carried forward from the Foreign Service Act of 1946 (secs. 633-634), not created; sec. 607 extends it to the Senior Foreign Service. | 60 Stat. 999 (GovInfo scan); 22 U.S.C. 4007 |
+| `aid-money.qmd` step 5 | Cut "does not apply to continuing resolutions"; added that sec. 7019(g) of the FY2026 act required the fiscal 2025 report, a continuing-resolution year. | 22 U.S.C. 2413; Pub. L. 119-75 div. F; Pub. L. 119-4 |
+| `aid-money.qmd` Deferral row | The 2025 pause was never reported as a deferral. | Federal Register API: the six documents citing the Impoundment Control Act since Jan. 2025 are all rescission notices |
+| `mraa-1962` | Cites INA sec. 412 (8 U.S.C. 1522) for resettlement in the U.S.; the existing sentence was right. | 22 U.S.C. 2601(b)(2); 8 U.S.C. 1522 |
+
+- FY2026 account names: Pub. L. 119-75 div. F (Feb. 3, 2026) has no headings for Development Assistance, International Disaster Assistance, Economic Support Fund, or Migration and Refugee Assistance. "International Humanitarian Assistance" funds FAA sec. 491 and MRAA sec. 2(a)-(b); "National Security Investment Programs" funds FAA secs. 103, 105, 106 and chapter 4 of part II. Updated `sfops-approps-annual` (Title III), `mraa-1962` (status note, source, checked date), the `mraa-1962` and `faa-1961` funded_by edges, and the Economic Support Fund glossary entry. The other headings the entries name (Contributions to International Organizations and for International Peacekeeping Activities, FMF, IMET, Peacekeeping Operations, MCC, Diplomatic Programs, the DFC accounts) and secs. 7008 and 7015 are unchanged.
+- `wiki/CLAUDE_README.md`: inventory year for `leahy-laws`; 55 change records.
+- Build: 22 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 0 study units, 37 edges, 113 source links (98 official). Check: 34 pages, 0 broken links; 12 phone pages, 0 problems.
+- Commits: the owner committed 173ec60 ("initial build", with the December 12 fixes) and 2d26f94 (most of these corrections, made mid-edit); f6bd72e has the rest and the regenerated pages.
+- First publish: `Rscript R/deploy.R publish "First publish"` pushed `gh-pages` 2267cce and the publish record 5360e64; the Pages workflow succeeded and https://rickmorgan2.github.io/foreign-affairs-wiki/ answers 200.
+- National security wiki (D-003): the same `leahy-laws` and `fsa-1980` fixes; its check passed; uncommitted there. See its log.
+
+**What failed**
+- The first wording of the new Leahy record's section, "101(c) of division A, title II", rendered as "secs. 101(c) …" (the comma triggers the plural in `sec_word()`). A section that starts with "Title" gets no prefix, so it reads "Title II, International Narcotics Control heading".
+- Federal Register full-text searches for "rescission" and "deferral" are swamped by ITC and agency-rule notices; the quoted term `"Impoundment Control Act"` with a date filter returns only the impoundment notices.
+- No GAO decision on the January 2025 pause was found by web search; gao.gov refuses scripts.
+
+**Open threads**
+- Commit and publish the national security wiki's Leahy and FSA fixes; its home or About page should now link to this wiki (D-003).
+- Smaller review items not acted on:
+  - shared entries with no `checked` date fall back to the review date, so their pages say "Last checked December 11, 2026";
+  - `ieepa-1977` cites Wikipedia for *Learning Resources v. Trump*;
+  - the `food-for-peace-1954` CRS link goes to everycrsreport.com;
+  - `pepfar-2003` has no records for the 2008, 2013 and 2018 reauthorizations;
+  - the cases-page subtitle (`R/build_pages.R`) says "national security statutes";
+  - the statute list's "About this list" note (`R/build_pages.R`) cites the Elie Wiesel Act, which has no entry here.
+- Not verified: Pub. L. 119-103, the December 2026 stopgap, H.R. 7567, section numbers in `state-auth-2026`, and most of the 52 change records carried over from the national security wiki.
+- `CLAUDE_DoS-organization.md` (repo root, committed in 173ec60): a plan for a State Department organization section. The owner has since decided to fold it into this wiki's docs and build it as a section here, alternating sessions with a study guide (next entry).
+- Carried forward: owner review of the live site; check the Devex, The Hill, Congress.gov, GAO and Supreme Court links by hand; the watch list in `wiki/CLAUDE_README.md`, starting with the stopgap through March 19, 2027; court cases and flashcards not built.
+- No local server is running from this session.
+
+**Notes for picking this up**
+- GovInfo public-law HTML is hard-wrapped: strip tags and join lines before searching it. Division F of Pub. L. 119-75 starts at the second "DIVISION F--".
+- `stat_url()` links a hyphenated page (e.g. 3009-133) to the whole volume, not the page.
+
+## 2026-12-12
+
+### Review of the first edition and three fixes (committed in 173ec60)
+
+**Task:** Review the first edition at the owner's request and fix what had to be fixed before publishing.
+
+**What changed**
+- `styles.scss`: the phone top bar read "U.S. NatSec Law"; it now reads "U.S. Foreign Affairs Law".
+- `data/changes.yml`: an AECA record ended "after chadha-1983", an id carried over from the national security wiki; it now names *INS v. Chadha* (1983). A scan found no other stray ids.
+- `build-act-2018`: says the FAA Reauthorization Act of 2018 was a Federal Aviation Administration bill, since FAA means the Foreign Assistance Act everywhere else here.
+- The review checked citations and dates in all 23 entries from memory. It flagged five points, checked on December 14.
+
+**Why / decisions**
+- The phone title was measured with chromote, not screenshotted. At 390px the top bar is 89px tall with two rows for the old title, the new one and "Foreign Affairs Law" alike, so the title doesn't change the layout and the new one fits.
+
 ## 2026-12-11
 
 ### First edition built locally (uncommitted; D-001 to D-004)

@@ -66,6 +66,7 @@ Repealed the sections that created the Overseas Private Investment Corporation a
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Reorganization and great-power rivalry ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 4: Development assistance](../study/units/development.qmd) (core reading).
 - **Who's involved.** [HFAC](../whos-who.qmd#hfac), [SFRC](../whos-who.qmd#sfrc), [DFC](../whos-who.qmd#dfc).
 
 ## Connections

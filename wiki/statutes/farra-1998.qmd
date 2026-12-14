@@ -70,6 +70,7 @@ Restructured the State Department to absorb the Arms Control and Disarmament Age
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd), [Foreign Service Act](fsa-1980.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Reform and the end of the Cold War ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 2: Running the State Department and the Foreign Service](../study/units/state-department.qmd) (core reading); [Unit 3: Paying for foreign policy](../study/units/purse.qmd) (further reading); [Unit 4: Development assistance](../study/units/development.qmd) (further reading).
 - **Who's involved.** [State Department](../whos-who.qmd#state), [USAID](../whos-who.qmd#usaid).
 
 ## Connections

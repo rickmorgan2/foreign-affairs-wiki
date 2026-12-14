@@ -9,7 +9,9 @@ A Quarto website, rendered with R, that works as a wiki and knowledge graph of U
 - One page per statute, linked to its official text on GovInfo, with a few executive orders.
 - A "How foreign aid money moves" page (`aid-money.qmd`) that follows aid from the budget request to a payment overseas.
 - A Who's who page of committees and agencies, a glossary with term popups, a timeline, a knowledge graph, a Laws in flux list, and a Sources page.
-- Not yet built: court cases, a study guide, flashcards.
+- A study guide with ordered units and flashcards, being written (D-006; see Study guide below).
+- A State Department organization section, planned (D-005; see its chapter below).
+- Not yet built: court cases.
 
 ## Audience and tone
 
@@ -18,7 +20,7 @@ The readers are congressional staff, interns, and newcomers, as in the national 
 - Neutral and nonpartisan, in the manner of a Congressional Research Service product. Describe positions and attribute them; never argue one.
 - Bottom line first: the first sentence of a summary says what the law does.
 - Precise citations a staffer can draft from: section numbers, U.S. Code cites, public law numbers, Statutes at Large pages.
-- Plain words and short sentences. Third person on statute pages.
+- Plain words and short sentences. Third person on statute pages; "you" only in study guide instructions. Define terms of art on first use in the study guide.
 - No dollar amounts for programs (NS D-011); statutory caps and thresholds are fine.
 
 ## Architecture
@@ -64,6 +66,149 @@ Layers: `constitution`, `framework`, `authorizing`, `provision`, `order`, `code`
 3. Where the status of a law is changing, end its status note with "Check current status." and cite the source; it then appears on Laws in flux.
 4. Attribute characterizations ("the State Department has called it ...") and contested facts.
 
+## Study guide (D-006)
+
+`data/study/units.yml` holds the units; `R/build_pages.R` writes `study/units/*.qmd` from it (GENERATED, never edit). `study/index.qmd` (the authority stack and the list of units) and `study/flashcards.qmd` (statutes, cases, and key terms, with spaced review) read it too. The unit schema is the national security wiki's (its `CLAUDE_README.md`, "Study units"):
+
+- `id`, `number`, `title`, `question`, `overview` (two short paragraphs: what the unit covers, then how the readings fit together), `objectives`.
+- `core`: the reading path, in order. `notes`: a study note for each core reading, keyed by statute id, saying what to read in it and how it connects; the build stops if a note names a statute not in `core`.
+- `further`, optional `cases` and `pages` (extra links, `href` relative to `study/units/`).
+- `terms` (`term`, `definition` of 30 words at most, `more` of two to four sentences, optional `aliases` and `hover: false`); unit terms join the glossary and popups ahead of `data/glossary.yml`, and a term two sources define keeps its first definition.
+- `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and two or more neutral `sides`, with no answer key).
+
+Notes, answers, contexts, and sides may use `[[id]]` links, and must be supported by the linked entries. Every statute should be in at least one unit; the build lists any that are not. Reading progress and flashcard boxes are saved in the browser under `fa-wiki-read-<id>` and `fa-wiki-box-<id>`, prefixed because both wikis share the rickmorgan2.github.io origin.
+
+Planned units (D-006): 1 Where foreign affairs powers come from; 2 Running the State Department and the Foreign Service; 3 Paying for foreign policy; 4 Development assistance; 5 Global health and humanitarian aid; 6 Security assistance and arms transfers; 7 Sanctions and human rights tools; 8 International organizations and agreements.
+
+## State Department organization section (D-005)
+
+A fully sourced map of the State Department's organization, from the Secretary down to the lowest publicly documented unit, plus one real embassy in detail. Each unit links to its statutory and legal authorities and says what it would take to abolish, merge, rename, or move it. It is a section of this wiki, built by this wiki's engine and published with it. Accuracy and sourcing matter more than polish: **never invent an office, office symbol, title, or citation.** Anything not verified from a primary source is recorded as unverified. Working rules for sessions on this section are in `CLAUDE.md`.
+
+A reader must be able to:
+
+1. Browse the full hierarchy as an interactive org chart.
+2. Open any unit and see its official name, office symbol, head (by title), parent, subordinate units, functions, and authorities.
+3. Click through to the primary-source text of every authority cited.
+4. See where each fact came from and when it was retrieved.
+
+### Terminology
+
+Use the Department's own terms, from the Foreign Affairs Manual (FAM) and Department organization charts; not corporate terms ("department," "team," "division head") unless the Department uses them.
+
+- **Organizational levels:** the hierarchy defined in **1 FAM 010** (bureau, office, division, branch, staff, unit, and so on). Take the exact definitions from 1 FAM 010 and cite them on the section's "About the structure" page; do not assume them.
+- **Family:** an Under Secretary and the bureaus reporting to that Under Secretary ("P family," "M family").
+- **Office symbols:** exactly as written (`S/P`, `S/ES`, `L`, `INR`, `CA`, `DS`, `PM`). Required for every unit.
+- **Titles of heads:** whatever the source uses: Secretary, Deputy Secretary, Deputy Secretary for Management and Resources, Under Secretary, Assistant Secretary, Coordinator, Special Envoy, Special Representative, Ambassador-at-Large, Director, Principal Deputy Assistant Secretary (PDAS), Deputy Assistant Secretary (DAS), Office Director. No personal names; if they are ever added, they go in a separate dated file.
+- **Kinds of authority** (`authority_type`), kept distinct:
+  - `establishing_statute`: a law that creates the position or unit (for example 22 U.S.C. 2651a).
+  - `functional_statute`: a law the unit administers or carries out.
+  - `delegation_of_authority`: a numbered Delegation of Authority, usually published in the Federal Register as a Public Notice.
+  - `executive_order`: an executive order or presidential memorandum.
+  - `regulation`: 22 CFR and other CFR provisions.
+  - `fam`: the unit's functional statement in the FAM or FAH.
+  - `administrative`: the unit exists under the Secretary's general authority to organize the Department (22 U.S.C. 2651a(a)(4), 2656) and has no unit-specific statute. Label this explicitly; the authority field is never blank.
+
+### Current structure, and the 2025 reorganization
+
+The Department was substantially reorganized in 2025: bureaus were eliminated, merged, or renamed, and the former "J family" functions moved under a foreign assistance and humanitarian affairs Under Secretary. FAM chapters, older org charts, and secondary sources are often stale. For every unit, record whether it is `active`, `abolished`, `merged`, or `renamed` as of the latest source; keep abolished and renamed units with `status` and `successor_id` so the site shows lineage; stamp every page with an "as of" date. The families below are a sanity check only; verify every name, symbol, and reporting line:
+
+- S: Office of the Secretary and offices reporting directly to the Secretary
+- D: Deputy Secretary; D-MR: Deputy Secretary for Management and Resources (verify current status)
+- P: Under Secretary for Political Affairs (regional bureaus, IO)
+- E: Under Secretary for Economic Growth, Energy, and the Environment
+- T: Under Secretary for Arms Control and International Security
+- M: Under Secretary for Management
+- R: Under Secretary for Public Diplomacy (and Public Affairs; verify current title)
+- F: Under Secretary for Foreign Assistance and Humanitarian Affairs (verify exact title and symbol)
+
+### Reorganization law: what it takes to change each unit
+
+Each unit page answers two questions: what legal action would abolish, merge, rename, or move the unit, and exactly which provision Congress would have to amend. Every unit gets one `reorg_tier`; when several apply, use the most protected and record the others in `notes`.
+
+- **Tier 1, statutory positions and bureaus in 22 U.S.C. 2651a (legislation required).** Section 1 of the State Department Basic Authorities Act of 1956 ([[state-basic-1956]]) requires specific positions and bureaus. Pub. L. 119-60 ([[state-auth-2026]], secs. 5111-5162) rewrote much of it in December 2025, so take every paragraph letter from the current text at uscode.house.gov, not from older lists. The owner's plan named, to be verified: the Deputy Secretary and Deputy Secretary for Management and Resources; Under Secretaries for Arms Control and International Security, Public Diplomacy, Management, and Political Affairs; named Assistant Secretaries; the Coordinator for Counterterrorism; the HIV/AIDS coordinator (2651a(f)); the Bureaus of Consular Affairs, Population, Refugees, and Migration, and Cyberspace and Digital Policy; the Office of Sanctions Coordination; a Chief AI Officer; a Special Envoy to the Pacific Islands Forum; the Office of Medical Services; and the bureaus listed in a later paragraph. Caps on the number of Under Secretaries and Assistant Secretaries (verify the current figures) also need legislation to exceed, plus conforming Executive Schedule changes (5 U.S.C. 5314, 5315). Functions are not units: under 2651a(a)(3) the Secretary may exercise any authority vested in a Department official except the Inspector General's and the Chief Financial Officer's, and under (a)(4) may delegate functions, so a statutory unit's functions can move administratively while the unit stays in law. State this on every Tier 1 page.
+- **Tier 2, units established by other statutes (legislation required):** for example the Coordinator for International Communications and Information Policy (22 U.S.C. 2707), the Inspector General (22 U.S.C. 3929), and offices created by subject-matter acts (verify each, such as the International Religious Freedom Act and the Trafficking Victims Protection Act). Searching Title 22, NDAAs, and authorization acts for "establish within the Department of State" and similar language is a required Phase 6 task.
+- **Tier 3, units named or funded in appropriations law (notification and funding conditions):** 22 U.S.C. 2706 (sec. 34 of the Basic Authorities Act; 15 days' notice to the foreign affairs and Appropriations Committees before covered reprogrammings and personnel reductions, with a health-and-welfare waiver and notice within 3 days; verify the text); sec. 7015 of the annual State-foreign operations act ([[sfops-approps-annual]]) and any section that sets a floor for or names an office (these expire with the act, so record the fiscal year and public law; report and explanatory statement language is not law and is tagged `report_language`); and the reorganization authorities of the [[farra-1998]] (22 U.S.C. 6611 and following).
+- **Tier 4, administratively created units (Secretary's authority; most offices, divisions, and branches):** 22 U.S.C. 2651a(a)(4) and 2656; no statute needs amending. Instruments: a Congressional Notification if funds, programs, or positions move (Tier 3 rules); an update to the unit's 1 FAM chapter; new or revised Delegations of Authority; and, if positions are cut, reduction-in-force rules (5 U.S.C. 3502 and 5 CFR Part 351 for the Civil Service; the controlling sections of the [[fsa-1980]] for the Foreign Service, to be identified).
+- **Tier 5, whole agencies:** historically abolished or moved into State by statute, such as the [[farra-1998]] for USIA and ACDA, under which a reorganization plan took effect no sooner than 90 days after it went to the committees (22 U.S.C. 6601). General presidential reorganization authority (5 U.S.C. 901 and following) has lapsed; verify when and say so on the site.
+
+**Identifying the provision to amend.** Title 22 is not positive law, so Congress amends the underlying act. Every amendment target is written the way a drafter writes it: "Section 1(c)(6) of the State Department Basic Authorities Act of 1956 (22 U.S.C. 2651a(c)(6))". For each Tier 1 to 3 unit record: (1) the primary target, with the act section taken from the uscode.house.gov source credit and the Law Revision Counsel's classification tables; (2) the act's current text in GovInfo's Statute Compilations (COMPS), with the short operative phrase ("There shall be in the Department of State ..."); (3) the action (strike, redesignate, or amend) and a one-line effect, never bill text; (4) conforming provisions that also name the unit, found by full-text search (cross-references in 2651a, Executive Schedule entries, reporting requirements, appropriations provisions); and (5) the public law and section that added the provision, and later amendments.
+
+### The embassy
+
+Model one full overseas mission, a real post so every element can be sourced. Default exemplar: **U.S. Embassy Accra, Ghana**; alternates Dakar and Abidjan. At the start of Phase 7, compare the three on sources, especially the most recent Office of Inspector General inspection, recommend one, and wait for the owner's approval. Then build a generic "Embassy template" page that uses the exemplar as its worked example.
+
+- **Sources:** 2 FAH-2 H-110 (Chief of Mission authority and overseas staffing) with the 2 FAM 110 series; OIG inspection reports (oig.state.gov; use the most recent and note its date); the embassy's website; 7 and 9 FAM (consular), 12 FAM (Diplomatic Security, including 12 FAM 430 on the Marine Security Guard Program), 6 FAH-5 (ICASS), 3 FAM (Locally Employed Staff); other agencies' pages for their element at post.
+- **Terms:** mission, post, section, unit, office, agency at post, Country Team, constituent post, American Presence Post.
+- **Structure to verify at the post:** the Chief of Mission (the Ambassador, or the Chargé d'affaires, a.i.), with authority from sec. 207 of the Foreign Service Act (22 U.S.C. 3927), the President's Letter of Instruction, and the act's appointment provisions (identify the section); the Front Office (Deputy Chief of Mission); the Country Team, modeled as a body, not a unit; State sections under the post's own names (political, economic, or combined; public diplomacy; consular with American Citizen Services, nonimmigrant and immigrant visas, and fraud prevention; management with its offices; the Regional Security Office with the local guard force, surveillance detection, and the Marine Security Guard Detachment under 10 U.S.C. 8183, the State-Marine Corps agreement, and 12 FAM 430; any INL or assistance office, and what assistance functions remain after USAID's absorption); other agencies under Chief of Mission authority, only those confirmed at the post, each with its own authority and home-agency parent (candidates: the Defense Attaché Office and Office of Security Cooperation, the Commercial Service, the Foreign Agricultural Service, CDC, Peace Corps, Justice, Homeland Security, and Treasury elements, the Millennium Challenge Corporation, regional offices); Locally Employed Staff (the authority for local compensation plans, and counts where the OIG gives them); and ICASS shared services, where sourced.
+- **Two reporting lines:** sections report to the Chief of Mission through the DCM but take functional direction from a Washington bureau (consular to CA, the RSO to DS, management to the M family); other agencies report to their home agency. Record `parent_id` (post chain of command) and `functional_parent_id` (Washington bureau or home agency); the tree can show either.
+- **Reorganizing a post:** the Chief of Mission's position and authority are statutory (target: sec. 207 of the Foreign Service Act, 22 U.S.C. 3927); State sections are Tier 4; changing another agency's staffing at post needs Chief of Mission approval through the NSDD-38 process recognized in 22 U.S.C. 3927a, which also requires periodic review of staff elements (record the cycle from current statute); the Marine detachment rests on 10 U.S.C. 8183, which is positive law, so the U.S. Code section is itself the drafter cite (`usc_positive_law = TRUE`); and opening, closing, or downgrading a post triggers notice under 22 U.S.C. 2706 and sec. 7015 of the appropriations act (verify that closure and downgrade are covered) plus any post-specific law.
+
+### Primary sources, in priority order
+
+1. **1 FAM (Organization and Functions):** https://fam.state.gov/Volumes/Details/01FAM. Bureau chapters have *Responsibilities*, *Organization*, and *Authorities* subsections (for example 1 FAM 241.3 for the Legal Adviser). Record the change transmittal (CT) number and date for each chapter.
+2. **"State Organization Structure" dataset on data.gov**, from the Under Secretary for Management (catalog.data.gov, identifier 216300): the bureau and office skeleton.
+3. **The official organization chart:** https://www.state.gov/department-of-state-organization-chart
+4. **The 2025 reorganization notification (CN 25-032)**, its org charts, and Tab 2 descriptions; effective about July 1, 2025. Where it conflicts with an unrevised FAM chapter, record both and flag the conflict.
+5. **Statutes:** uscode.house.gov first, then GovInfo. Core: 22 U.S.C. ch. 38 (2651a, 2656), the Basic Authorities Act, the Foreign Service Act (22 U.S.C. ch. 52), the Inspector General Act, the Foreign Assistance Act, the Arms Export Control Act, the Immigration and Nationality Act (consular), and the Omnibus Diplomatic Security and Antiterrorism Act of 1986.
+6. **Regulations:** eCFR, starting with 22 CFR Part 5 (Organization).
+7. **Delegations of Authority and executive orders:** the Federal Register.
+8. **CRS reports:** context and cross-checks only, never the authority.
+
+**Link formats.** U.S. Code: `https://uscode.house.gov/us/usc/119-120/t{title}/s{section}/` (the `view.xhtml?req=granuleid:...` form in the owner's original plan returns 404), with the subsection pinpoint in the cite text, e.g. `22 U.S.C. 2651a(b)(3)`. CFR: `https://www.ecfr.gov/current/title-{T}/section-{P}.{S}` or `/part-{P}`. FAM: `https://fam.state.gov/fam/01fam/01fam{NNNN}.html` (verify in Phase 2). Public laws: GovInfo's link service, `https://www.govinfo.gov/link/plaw/{congress}/public/{number}`, which scripts can check (Congress.gov refuses them). Federal Register: the document's federalregister.gov page. COMPS: the GovInfo compilation of the act.
+
+**Banned sources:** Grokipedia, NewsTarget, NewsInsights, The Pricer. Wikipedia only to find a primary source, never as the authority. (Proposed for the whole wiki in D-007.)
+
+### Data model
+
+Flat files in `data/registry/` are the source of truth; pages are generated from them. Items for human review go in `data/review/` (`conflicts.csv`, `unverified.csv`). Cached source files go in `data/raw/` (ignored by git; `sources.csv` keeps each file's hash).
+
+`units.csv`: `unit_id` (stable slug, e.g. `m-ca-vo`), `office_symbol`, `official_name` (exactly as in the source), `short_name`, `unit_level` (per 1 FAM 010; `center`, `directorate`, `staff` only if the source uses them), `unit_category` (regional bureau, functional bureau, special envoy office, post-related ...), `parent_id` (blank only for `S`), `family` (S, D, P, E, T, M, R, F), `head_title`, `senate_confirmed` (TRUE, FALSE, unknown), `status` (active, abolished, merged, renamed, unverified), `successor_id`, `fam_section` (e.g. `1 FAM 241`), `fam_ct`, `functions_summary` (one to three sentences paraphrased from the FAM), `source_ids` (semicolon-separated), `unit_scope` (domestic or post), `post_id`, `agency` (State, or the home agency at post), `functional_parent_id`, `com_authority` (TRUE if under Chief of Mission authority), `as_of`, `notes`, `reorg_tier` (1 to 5), `reorg_instrument` (e.g. "Act of Congress amending BAA sec. 1(g)" or "Secretary's authority + CN under 22 U.S.C. 2706 + 1 FAM update"), `functions_movable_admin` (TRUE if 2651a(a)(3)-(4) lets functions move without legislation; FALSE for IG and CFO authorities).
+
+`authorities.csv`, one row per unit and authority: `unit_id`, `authority_type`, `citation` (e.g. `22 U.S.C. 2651a(b)(3)`, `Delegation of Authority No. 311`, `E.O. 12163`), `public_law`, `url`, `pinpoint_note` (what the authority does for this unit), `source_id`.
+
+`amendment_targets.csv`, one row per unit and provision (Tiers 1 to 3): `unit_id`, `target_role` (primary or conforming), `act_name`, `act_section`, `usc_cite`, `usc_positive_law`, `drafter_cite` (the full drafter form), `operative_text` (under 25 words), `amendment_action`, `enacted_by`, `expires` (appropriations provisions only), `comps_url`, `usc_url`, `source_id`.
+
+`sources.csv`: `source_id`, `title`, `issuing_body`, `url`, `retrieved_date`, `version_or_ct`, `local_path` (in `data/raw/`), `sha256`.
+
+### Pages (planned, under `state-dept/`)
+
+- An overview with an interactive, collapsible tree of the whole Department (the vis-network library the knowledge graph already uses, unless it falls short); selecting a node opens the unit's page.
+- One page per family (its subtree and a table of its units) and one per unit: name and symbol, level, head title, breadcrumb from the Secretary, subordinate units, functions, an Authorities table grouped by type with live links, sources with retrieval dates, status and lineage, and a "What it would take to reorganize" box (tier, instrument, whether functions can move administratively, and the primary and conforming amendment targets with drafter cite, operative text, action, and links to COMPS and the U.S. Code).
+- A filterable table of units by tier, and every amendment target grouped by act and section, so a reader sees everything one amendment would touch.
+- Embassy pages: the template explainer and the exemplar's tree, with a toggle between the post chain of command and the functional lines, each element linked to its Washington bureau or home agency, labeled with its "as of" date and sources.
+- An authorities index: every citation, linked out, with the units that rely on it; where the authority's act has a statute entry in this wiki, link to it.
+- About the structure (1 FAM 010 terms, kinds of authority, methods), Reorganization (the tiers, notification rules, reading an amendment target), and Changes (lineage).
+- Footer on every section page: "Compiled from public sources. Not an official Department of State product." plus the build date.
+
+### Validation
+
+The build stops if any of these fails:
+
+- Every `parent_id` exists; no cycles; exactly one root (`S`). `office_symbol` is unique among active units.
+- Every active unit has at least one row in `authorities.csv`; without a specific authority, an `administrative` row citing 22 U.S.C. 2651a(a)(4) and 2656, with a note.
+- Every unit has at least one `source_id`, and every `source_id` exists in `sources.csv`.
+- Every unit has a `reorg_tier`; every Tier 1 to 3 unit has a `primary` row in `amendment_targets.csv` whose `drafter_cite` names an act section, not just a U.S. Code section. Every 2651a paragraph that creates a position or bureau maps to a unit, and every Tier 1 position in 2651a appears as a unit.
+- Appropriations-based targets have `expires` and a public law number.
+- Every post unit has `post_id`, `agency`, and `com_authority`; every State section at post has a `functional_parent_id` among the domestic units; no other-agency element appears without a source confirming it at the exemplar post.
+- No unit is `active` if its only sources predate the 2025 reorganization without a later source confirming it; such units are listed in `data/review/unverified.csv`.
+
+Separately, and rate-limited rather than on every build: every `url` in `authorities.csv` and `sources.csv` resolves (HTTP 200 or a documented redirect).
+
+### Phases
+
+Each starts with a short plan for the owner's approval (`CLAUDE.md`).
+
+1. **Scaffold:** registry and review files with headers, the section's R files (loaders, link builders, polite fetching, generation, validation) wired into the build, a placeholder overview page outside the menu.
+2. **Source acquisition:** fetch and cache 1 FAM (all organization chapters and exhibits), the data.gov dataset, the current org chart, and CN 25-032; write `sources.csv`.
+3. **Skeleton registry:** families, bureaus, and offices from the dataset, the org chart, and the reorganization documents, reconciled against 1 FAM, with conflicts listed.
+4. **Depth:** divisions, branches, and other sub-office units from FAM exhibits and bureau pages; anything below the office level found in only one source is `unverified`.
+5. **Authorities:** parse each FAM *Authorities* subsection, normalize citations, build links, add establishing statutes from 2651a and bureau-specific statutes; run the link check.
+6. **Reorganization tiers and amendment targets:** assign every tier; parse 2651a paragraph by paragraph; search Title 22, NDAAs, and authorization acts for other establishing provisions; take the current appropriations act's sec. 7015 and any provisions naming units; map each U.S. Code cite to its act section; find conforming provisions; list ambiguous cases in `data/review/`.
+7. **Embassy:** compare Accra, Dakar, and Abidjan and recommend one; after approval, build the mission's units, both reporting lines, authorities, and tiers, and the template page.
+8. **Site generation:** unit, family, authority, reorganization, and post pages; the tree; the about page; add the section to the menu.
+9. **Validation and publish:** every check passes, a coverage report, then `Rscript R/deploy.R publish`.
+10. **Maintenance:** a script that re-fetches sources, compares them with the cache, and lists changed FAM chapters and new or removed units for review.
+
 ## Watch list (as of December 11, 2026)
 
 - `sfops-approps-annual`: the continuing resolution (Pub. L. 119-103) ran through December 11, 2026; the Senate passed a further stopgap through March 19, 2027 that day, not yet reported signed. Update the status note when it is law, and when a full-year fiscal 2027 act passes.
@@ -74,9 +219,20 @@ Layers: `constitution`, `framework`, `authorizing`, `provision`, `order`, `code`
 - `build-act-2018`: authorities end December 31, 2031.
 - `millennium-challenge-2003`: status of the agency and its compacts after the 2025 review.
 
-## Candidates not yet included
+## Coverage plan (D-008)
 
-Peace Corps Act (1961), Trafficking Victims Protection Act (2000), International Religious Freedom Act (1998), Foreign Missions Act (1982), Smith-Mundt Act (1948), Taiwan Relations Act (1979), Global Fragility Act (2019), Countering America's Adversaries Through Sanctions Act (2017), Helms-Burton (1996), Export Control Reform Act (2018), the Bretton Woods Agreements Act (1945) and the other international financial institution laws, the Foreign Agents Registration Act (1938), and Supreme Court cases such as United States v. Curtiss-Wright (1936), Zivotofsky v. Kerry (2015), Medellín v. Texas (2008), and Train v. City of New York (1975).
+The aim is every law that shapes the structure, organization, operations, and staffing of the State Department and the other foreign affairs elements, plus the State-relevant food aid funded through the Farm Bill. Add entries batch by batch, each verified against primary text. Cites marked "verified" were checked at uscode.house.gov (source credits, through Pub. L. 119-120) on December 14, 2026; everything else is a lead to verify, not a fact. Laws marked "NS" also have an entry in the national security wiki (D-003).
+
+1. **Farm Bill food aid (verified source credits):** McGovern-Dole International Food for Education and Child Nutrition Program (7 U.S.C. 1736o-1; Pub. L. 107-171, sec. 3107); Food for Progress Act of 1985 (7 U.S.C. 1736o; Pub. L. 99-198, sec. 1110); Bill Emerson Humanitarian Trust Act (7 U.S.C. 1736f-1; Pub. L. 96-494, sec. 302, as added by Pub. L. 104-127); local and regional food aid procurement (7 U.S.C. 1726c; Pub. L. 110-246, sec. 3206); Section 416(b) of the Agricultural Act of 1949 (7 U.S.C. 1431); Agricultural Trade Act of 1978 (7 U.S.C. 5601 and following; Pub. L. 95-501), for the Foreign Agricultural Service abroad; cargo preference for food aid (46 U.S.C. 55305, 55314). Farmer-to-Farmer (7 U.S.C. 1737) is Title V of the [[food-for-peace-1954]] already. Consider a "Farm bill, trade title (series)" entry like the appropriations series.
+2. **The Department's organic and structural laws:** the Act of July 27, 1789 creating the Department of Foreign Affairs, renamed the Department of State that September; the Rogers Act of 1924; the Foreign Service Act of 1946 (superseded by the [[fsa-1980]]); the Foreign Service Buildings Act of 1926; the Passport Act of 1926; the Diplomatic Relations Act of 1978; the Foreign Missions Act of 1982 (NS candidate); the Arms Control and Disarmament Act of 1961 as amended (22 U.S.C. 2551 and following).
+3. **Security and oversight:** the Omnibus Diplomatic Security and Antiterrorism Act of 1986 (Diplomatic Security, Accountability Review Boards); the Secure Embassy Construction and Counterterrorism Act of 1999; the State Department Inspector General (Foreign Service Act sec. 209, 22 U.S.C. 3929, and the Inspector General Act).
+4. **Authorization acts:** the State Department authorization and Foreign Relations Authorization Acts as a series or individually, including FY1984-85 and FY1986-87 (NS: `state-auth-1983`, `fraa-1985`), FY1994-95, FY2000-01 (Nance-Donovan), FY2003, the Department of State Authorities Act, FY2017, and the authorization acts enacted in the FY2023 and FY2024 defense authorizations, beside the existing [[state-auth-2026]].
+5. **Public diplomacy, exchanges, and broadcasting:** the Smith-Mundt Act of 1948 and its 2012 modernization; the Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays); the United States International Broadcasting Act of 1994 (the U.S. Agency for Global Media); the Global Engagement Center provision (FY2017 NDAA, sec. 1287) and its end.
+6. **Offices created by subject-matter laws:** the International Religious Freedom Act of 1998; the Trafficking Victims Protection Act of 2000; the Global Anti-Semitism Review Act of 2004; the Global Health Security Act of 2022; the provisions creating the Bureau of Cyberspace and Digital Policy and the Office of Sanctions Coordination; other offices found in the Phase 6 search of the organization section (D-005).
+7. **The other foreign affairs agencies and elements at post:** the Peace Corps Act (1961); the Inter-American Foundation (1969) and the U.S. African Development Foundation (1980); the U.S. Trade and Development Agency (Foreign Assistance Act sec. 661); the Export Enhancement Act of 1988 (the Commercial Service); the Taiwan Relations Act (1979; the American Institute in Taiwan); the Marine Security Guard program (10 U.S.C. 8183); NSDD-38 staffing review (22 U.S.C. 3927a); shared administrative services (ICASS).
+8. **Personnel and staffing law that reaches the Department:** the Federal Vacancies Reform Act of 1998; the Executive Schedule (5 U.S.C. 5313-5315); reduction in force (5 U.S.C. 3502, 5 CFR Part 351) beside the Foreign Service Act's own rules; Foreign Service family and benefits legislation (such as the Foreign Service Families Act of 2021).
+9. **Executive orders that organize foreign affairs:** Executive Order 10973 (1961; USAID and the administration of foreign assistance) and Executive Order 12163 (1979; delegation of foreign assistance functions), and any others the organization section relies on.
+10. **Earlier candidates, still open:** the Global Fragility Act (2019), the Countering America's Adversaries Through Sanctions Act (2017), Helms-Burton (1996), the Export Control Reform Act (2018), the Bretton Woods Agreements Act (1945) and the other international financial institution laws, the Foreign Agents Registration Act (1938), and Supreme Court cases such as United States v. Curtiss-Wright (1936), Zivotofsky v. Kerry (2015), Medellín v. Texas (2008), and Train v. City of New York (1975).
 
 ## Current inventory
 

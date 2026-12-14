@@ -155,10 +155,11 @@
     });
   }
 
-  // study progress: reading checkboxes saved in this browser
+  // study progress: reading checkboxes saved in this browser. The fa- prefix keeps them
+  // apart from the national security wiki's, which shares this site's origin (D-006)
   function progress() {
     document.querySelectorAll("input[data-read]").forEach(function (box) {
-      var key = "wiki-read-" + box.getAttribute("data-read");
+      var key = "fa-wiki-read-" + box.getAttribute("data-read");
       box.checked = store(key) === "1";
       box.addEventListener("change", function () {
         store(key, box.checked ? "1" : "0");

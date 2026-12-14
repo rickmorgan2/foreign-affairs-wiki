@@ -46,6 +46,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 - **Topics.** [Global health and humanitarian aid](index.html?topic=humanitarian) (lead topic, 3 statutes) and [Development assistance](index.html?topic=development) (8 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Era.** Building the postwar order ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 3: Paying for foreign policy](../study/units/purse.qmd) (further reading); [Unit 4: Development assistance](../study/units/development.qmd) (further reading).
 - **Who's involved.** [USAID](../whos-who.qmd#usaid), [USDA](../whos-who.qmd#usda-fas).
 
 ## Connections

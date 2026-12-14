@@ -1,0 +1,225 @@
+---
+title: "Flashcards"
+subtitle: "Every statute and key term, with spaced review. Tap or click a card to flip it."
+toc: false
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+units    <- load_units()
+cases    <- load_cases()
+links    <- official_links(statutes)
+
+unit_of <- function(id) {
+  hits <- purrr::keep(units, \(u) id %in% c(u$core, u$further, unlist(u$cases)))
+  paste(purrr::map_chr(hits, "id"), collapse = " ")
+}
+
+# card text: links flattened, HTML escaped, *emphasis* kept
+txt   <- \(x) gsub("\\*([^*]+)\\*", "<em>\\1</em>", htmltools::htmlEscape(plain_wiki(x, statutes)))
+para  <- \(x) paste0("<p>", x, "</p>")
+part  <- \(label, x) paste0("<p class=\"fc-label\">", label, "</p>", x)
+items <- \(x) paste0("<ul>", paste0("<li>", txt(x), "</li>", collapse = ""), "</ul>")
+unit_title <- \(ids) {
+  u <- purrr::keep(units, \(x) x$id %in% strsplit(ids, " ")[[1]])
+  if (length(u)) paste0("Unit ", paste(purrr::map_int(u, "number"), collapse = ", "))
+}
+
+# statutes: what it does, its first provisions, why it matters, and where it stands
+statute_back <- function(s) {
+  flux <- grepl("Check current status", s$status_note)
+  paste0(
+    para(txt(s$summary)),
+    part("Key provisions", items(utils::head(s$provisions[[1]], 3))),
+    part("Why it matters", para(txt(first_sentence(s$significance)))),
+    part("Where it stands", para(paste0(txt(first_sentence(s$status_note, 60)), if (flux) " Check current status.")))
+  )
+}
+statute_cards <- statutes |>
+  dplyr::left_join(dplyr::select(links, id, enact_link, code_link, texts), by = "id") |>
+  dplyr::mutate(units = purrr::map_chr(id, unit_of), text = purrr::map_chr(texts, \(x) x$url[1])) |>
+  dplyr::transmute(
+    kind = "statute", id, front = short, hint = paste(year, "·", topic_name),
+    prompt = "What does it do, and why does it matter?",
+    back = purrr::map_chr(seq_len(dplyr::n()), \(i) statute_back(dplyr::pick(dplyr::everything())[i, ])),
+    meta = purrr::pmap_chr(list(status_label, layer_label, dplyr::coalesce(usc, fr), units), \(st, l, u, un)
+      paste(c(st, l, if (!is.na(u)) u, unit_title(un)), collapse = " · ")),
+    topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic, url = paste0("../statutes/", id, ".html"),
+    official = dplyr::coalesce(enact_link, code_link), text, units
+  )
+
+# cases: the holding and vote, why it matters, the laws it decided, and whether it still holds
+case_back <- function(cs) {
+  laws <- statutes$short[match(purrr::map_chr(cs$statutes[[1]], "id"), statutes$id)]
+  paste0(
+    para(paste0("<strong>Holding, ", txt(cs$vote), ".</strong> ", txt(cs$holding))),
+    part("Why it matters", para(txt(first_sentence(cs$significance, 160)))),
+    part("Laws at issue", para(txt(and_join(laws)))),
+    if (!is.na(cs$standing)) part("Where it stands", para(txt(first_sentence(cs$standing))))
+  )
+}
+case_cards <- cases |>
+  dplyr::mutate(units = purrr::map_chr(id, unit_of)) |>
+  dplyr::transmute(
+    kind = "case", id, front = short, hint = paste0(year, " · Supreme Court"), prompt = question,
+    back = purrr::map_chr(seq_len(dplyr::n()), \(i) case_back(dplyr::pick(dplyr::everything())[i, ])),
+    meta = purrr::map2_chr(paste0(name, ", ", citation, " (", year, ")"), units, \(m, un) paste(c(m, unit_title(un)), collapse = " · ")),
+    topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic = FALSE, url = paste0("../cases/", id, ".html"),
+    official = opinion_url, units
+  )
+
+# terms: the short definition, then how it works; a term in no unit comes from data/glossary.yml
+term_cards <- merge_glossary(load_glossary(units)) |>
+  dplyr::transmute(
+    kind = "term",
+    id = paste0(purrr::map_chr(units, \(u) if (length(u)) u[[1]] else "glossary"), "-", tolower(gsub("[^A-Za-z]+", "-", term))),
+    front = term, hint = paste0("Key term · ", purrr::map_chr(sources, \(s) sub(":.*", "", s[[1]]))),
+    prompt = "What does it mean, and how does it work?",
+    back = paste0(para(paste0("<strong>", txt(definition), "</strong>")), dplyr::if_else(is.na(more), "", para(txt(more)))),
+    meta = purrr::map_chr(sources, paste, collapse = " · "),
+    topic = "", topics = "", historic = FALSE, url = paste0("glossary.html#", anchor),
+    official = NA_character_, units = purrr::map_chr(units, paste, collapse = " ")
+  )
+
+cards <- dplyr::bind_rows(statute_cards, case_cards, term_cards)
+```
+
+```{r}
+#| results: asis
+unit_opts <- paste0("<option value=\"", purrr::map_chr(units, "id"), "\">Unit ", purrr::map_int(units, "number"), ": ",
+                    purrr::map_chr(units, "title"), "</option>", collapse = "")
+topic_opts <- paste0("<option value=\"", names(topic_labels), "\">", topic_labels, "</option>", collapse = "")
+cat(
+  "<div class=\"fc-controls\">",
+  "<label>Deck <select id=\"fc-kind\"><option value=\"all\">Everything</option>",
+  # the court case deck appears once data/cases.yml has entries
+  "<option value=\"statute\">Statutes</option>", if (nrow(cases)) "<option value=\"case\">Court cases</option>",
+  "<option value=\"term\">Key terms</option></select></label>",
+  "<label>Unit <select id=\"fc-unit\"><option value=\"\">All units</option>", unit_opts, "</select></label>",
+  "<label>Topic <select id=\"fc-topic\"><option value=\"\">All topics</option>", topic_opts, "</select></label>",
+  "<label class=\"inline-toggle\"><input type=\"checkbox\" id=\"fc-due\"> Only cards due for review</label>",
+  "<button type=\"button\" id=\"fc-shuffle\" class=\"link-button\">Shuffle</button>",
+  "</div>",
+  "<div class=\"fc-stage\">",
+  "<div id=\"fc-card\" class=\"fc-card\" tabindex=\"0\" role=\"button\" aria-label=\"Flip card\"></div>",
+  "<div class=\"fc-buttons\">",
+  "<button type=\"button\" id=\"fc-prev\">Previous</button>",
+  "<button type=\"button\" id=\"fc-again\" class=\"fc-again\">Still learning</button>",
+  "<button type=\"button\" id=\"fc-know\" class=\"fc-know\">I know this</button>",
+  "<button type=\"button\" id=\"fc-next\">Next</button>",
+  "</div>",
+  "<p id=\"fc-status\" class=\"fc-status\"></p>",
+  "</div>",
+  "<script>window.FLASHCARDS = ", gsub("</", "<\\/", jsonlite::toJSON(cards, na = "null"), fixed = TRUE), ";</script>",
+  sep = "\n"
+)
+```
+
+```{=html}
+<script>
+(function () {
+  var all = window.FLASHCARDS || [];
+  var deck = [], i = 0, flipped = false;
+
+  // Spaced review in five boxes. "I know this" moves a card up a box and schedules it
+  // further out; "Still learning" sends it back to box 1, due tomorrow. The fa- prefix keeps
+  // this wiki's boxes apart from the national security wiki's, which shares the origin.
+  var DAYS = [0, 1, 3, 7, 14, 30], DAY_MS = 86400000;
+  function load(id) {
+    try {
+      var raw = localStorage.getItem("fa-wiki-box-" + id);
+      if (raw) return JSON.parse(raw);
+    } catch (e) {}
+    return { b: 0, d: 0 };
+  }
+  function save(id, rec) { try { localStorage.setItem("fa-wiki-box-" + id, JSON.stringify(rec)); } catch (e) {} }
+  function due(id) { return load(id).d <= Date.now(); }
+  function mastered(id) { return load(id).b >= 4; }
+  function grade(id, knew) {
+    var r = load(id);
+    r.b = knew ? Math.min(r.b + 1, 5) : 1;
+    r.d = Date.now() + DAYS[r.b] * DAY_MS;
+    save(id, r);
+  }
+  function val(id) { return document.getElementById(id).value; }
+
+  function build(shuffle) {
+    var kind = val("fc-kind"), unit = val("fc-unit"), topic = val("fc-topic");
+    var onlyDue = document.getElementById("fc-due").checked;
+    var hide = window.wikiHideHistoric && window.wikiHideHistoric();
+    deck = all.filter(function (c) {
+      if (kind !== "all" && c.kind !== kind) return false;
+      if (unit && (" " + c.units + " ").indexOf(" " + unit + " ") < 0) return false;
+      // a card matches a topic under its lead topic or any other
+      if (topic && (" " + c.topics + " ").indexOf(" " + topic + " ") < 0) return false;
+      if (hide && c.historic) return false;
+      if (onlyDue && !due(c.id)) return false;
+      return true;
+    });
+    if (shuffle) for (var k = deck.length - 1; k > 0; k--) {
+      var j = Math.floor(Math.random() * (k + 1)); var t = deck[k]; deck[k] = deck[j]; deck[j] = t;
+    }
+    i = 0; flipped = false; draw();
+  }
+
+  function draw() {
+    var card = document.getElementById("fc-card");
+    var status = document.getElementById("fc-status");
+    if (!deck.length) {
+      card.innerHTML = '<div class="fc-front"><p>No cards match. Change the filters above, or come back when more cards are due.</p></div>';
+      status.textContent = ""; return;
+    }
+    var c = deck[i];
+    var dueCount = deck.filter(function (x) { return due(x.id); }).length;
+    var doneCount = deck.filter(function (x) { return mastered(x.id); }).length;
+    card.classList.toggle("flipped", flipped);
+    card.classList.toggle("is-known", mastered(c.id));
+    card.setAttribute("data-topic", c.topic || "");
+    card.innerHTML = flipped
+      ? '<div class="fc-back">' + c.back + '<p class="fc-meta">' + c.meta + '</p><p class="fc-links"><a href="' + c.url + '">' + (c.kind === "term" ? "Open the glossary" : "Open the page") + '</a>' +
+        (c.official ? ' · <a href="' + c.official + '" target="_blank" rel="noopener">' + (c.kind === "case" ? "Opinion" : "Official text") + '</a>' : '') +
+        (c.text ? ' · <a href="' + c.text + '" target="_blank" rel="noopener">Readable text</a>' : '') + '</p></div>'
+      : '<div class="fc-front"><div class="fc-title">' + c.front + '</div><div class="fc-hint">' + c.hint + '</div><div class="fc-prompt">' + c.prompt + '</div><div class="fc-tap">Tap or click to flip</div></div>';
+    status.textContent = "Card " + (i + 1) + " of " + deck.length + " · " + dueCount + " due for review · " + doneCount + " well learned";
+  }
+
+  function move(d) { if (!deck.length) return; i = (i + d + deck.length) % deck.length; flipped = false; draw(); }
+  function flip() { flipped = !flipped; draw(); }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    ["fc-kind", "fc-unit", "fc-topic", "fc-due"].forEach(function (id) {
+      document.getElementById(id).addEventListener("change", function () { build(false); });
+    });
+    document.getElementById("fc-shuffle").addEventListener("click", function () { build(true); });
+    var cardEl = document.getElementById("fc-card");
+    cardEl.addEventListener("click", function (e) { if (e.target.tagName !== "A") flip(); });
+    // on a touch screen, swipe left for the next card and right for the previous one
+    var x0 = null, y0 = null;
+    cardEl.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    cardEl.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) { e.preventDefault(); move(dx < 0 ? 1 : -1); }
+    });
+    document.getElementById("fc-prev").addEventListener("click", function () { move(-1); });
+    document.getElementById("fc-next").addEventListener("click", function () { move(1); });
+    document.getElementById("fc-know").addEventListener("click", function () { if (deck.length) { grade(deck[i].id, true); move(1); } });
+    document.getElementById("fc-again").addEventListener("click", function () { if (deck.length) { grade(deck[i].id, false); move(1); } });
+    document.addEventListener("keydown", function (e) {
+      if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
+      if (e.key === " ") { e.preventDefault(); flip(); }
+      if (e.key === "ArrowRight") move(1);
+      if (e.key === "ArrowLeft") move(-1);
+    });
+    document.addEventListener("wiki:historic", function () { build(false); });
+    build(false);
+  });
+})();
+</script>
+```
+
+**How review works.** Each card sits in one of five boxes. Marking a card *I know this* moves it up a box and schedules it further out: 1, 3, 7, 14, then 30 days. *Still learning* sends it back to the first box, due again tomorrow. Tick **Only cards due for review** for a daily session. Your record is saved in this browser only.
+
+On a phone, swipe the card left or right to move. On a keyboard, space flips and the arrow keys move.

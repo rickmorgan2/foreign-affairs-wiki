@@ -1,0 +1,114 @@
+---
+title: "Study guide"
+subtitle: "How U.S. foreign affairs and assistance law is layered, and a path through it in units."
+toc: true
+page-layout: full
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+units    <- load_units()
+edges    <- load_edges()
+```
+
+This guide is for anyone learning the foreign affairs and foreign assistance portfolio, from interns to staff taking on a new committee or issue. It answers two questions: how the laws fit together, and in what order to learn them. Work through the units in order, or go straight to the one you need before a hearing, markup, or meeting. Each unit has a reading path, key terms, Issues for Congress, and questions to check yourself. Progress you tick off is saved in your own browser only.
+
+## Is there a hierarchy?
+
+Yes, in three senses, and each part of the site shows one of them.
+
+1. **Authority.** Every statute draws on a constitutional power, and many work only through another statute. Sanctions under the Global Magnitsky Act use the blocking powers of IEEPA, and no aid program can spend a dollar without an appropriation. The authority stack below sorts every law in the wiki by its place in that chain. The knowledge graph's **Authority layers** view draws the same stack with its connections, and each statute page lists what it **builds on** and what is **built upon** it.
+2. **Codification.** Enacted laws are filed by subject into titles of the U.S. Code. Most of the laws here are in [Title 22](../statutes/title22-usc.qmd), Foreign Relations and Intercourse; food aid is in Title 7, the budget and impoundment laws in Title 2, and IEEPA in Title 50.
+3. **Time.** Each generation of law answered the problems of the one before: the postwar order and the United Nations, the Foreign Assistance Act of 1961 and the reforms of the 1970s, the reorganization of 1998, the global health programs of the 2000s, and the reorganization and funding disputes since 2025. The [timeline](timeline.qmd) groups the statutes by era.
+
+Two things cut across all three. **Money:** almost every authority here depends on an annual appropriation, and the State-foreign operations act is where Congress shapes most aid ([Unit 3](units/purse.qmd), and [How foreign aid money moves](../aid-money.qmd)). **The courts:** this edition has no court case pages yet, but the status notes on the statute pages cite the main decisions, such as the Supreme Court's 2025 orders on withheld foreign aid funds.
+
+## The authority stack
+
+Read from the top down. Chips are colored by lead topic; select one to open it (on a computer, hover for the year and status). Repealed and superseded laws are marked with a dagger and disappear when the **Current law only** switch is on.
+
+```{r}
+#| results: asis
+stack <- purrr::map_chr(names(layer_labels), \(l) {
+  s <- statutes |> dplyr::filter(layer == l) |> dplyr::arrange(year)
+  chips <- paste0(
+    "<a class=\"stack-chip\" data-statute=\"", s$id, "\" href=\"../statutes/", s$id, ".html\" ",
+    "style=\"border-left-color:", topic_colors[s$topic], "\" title=\"", s$title, " (", s$year, ", ", s$status_label, ")\">",
+    s$short, "</a>", collapse = ""
+  )
+  paste0(
+    "<div class=\"stack-band stack-", l, "\">",
+    "<div class=\"stack-head\"><span class=\"stack-name\">", layer_labels[[l]], "</span>",
+    "<span class=\"stack-count\">", nrow(s), "</span></div>",
+    "<p class=\"stack-desc\">", layer_desc[[l]], "</p>",
+    "<div class=\"stack-chips\">", chips, "</div></div>"
+  )
+})
+cat("<div class=\"authority-stack\">", stack, "</div>", sep = "\n")
+cat(
+  "<div class=\"graph-legend\"><div><strong>Lead topic</strong>",
+  paste0("<span class=\"legend-item\"><span class=\"swatch\" style=\"background:", topic_colors,
+         "\"></span>", topic_short, "</span>", collapse = " "),
+  "</div></div>", sep = "\n"
+)
+```
+
+Layer assignments are editorial judgments recorded in each statute's `layer` field, not legal categories. Some laws straddle two layers: the annual State-foreign operations appropriations act is listed as a specific authorization, though its general provisions carry many standing conditions on aid.
+
+## The units
+
+```{r}
+#| results: asis
+rows <- purrr::map_chr(units, \(u) paste0(
+  "<tr><td class=\"unit-num\">", u$number, "</td>",
+  "<td><a href=\"units/", u$id, ".html\"><strong>", u$title, "</strong></a><br><span class=\"unit-q\">", u$question, "</span></td>",
+  "<td class=\"unit-n\">", length(u$core), " core, ", length(u$further), " further",
+  if (length(u$cases)) paste0(", ", length(u$cases), if (length(u$cases) == 1) " case" else " cases"), "</td>",
+  "<td class=\"unit-progress\" data-unit=\"", u$id, "\" data-core=\"", paste(u$core, collapse = " "), "\"></td></tr>"
+))
+cat(
+  "<table class=\"table unit-table\"><thead><tr><th>Unit</th><th>Topic and guiding question</th>",
+  "<th>Readings</th><th>Your progress</th></tr></thead><tbody>", rows, "</tbody></table>",
+  sep = "\n"
+)
+```
+
+```{=html}
+<script>
+// progress per unit from the reading checkboxes saved in this browser; the fa- prefix keeps
+// them apart from the national security wiki's, which shares this site's origin
+(function () {
+  function read(id) { try { return localStorage.getItem("fa-wiki-read-" + id) === "1"; } catch (e) { return false; } }
+  function draw() {
+    document.querySelectorAll(".unit-progress").forEach(function (td) {
+      var ids = td.getAttribute("data-core").split(" ");
+      var done = ids.filter(read).length;
+      td.innerHTML = '<span class="bar"><span style="width:' + Math.round(100 * done / ids.length) + '%"></span></span> ' +
+        done + " of " + ids.length;
+    });
+  }
+  document.addEventListener("DOMContentLoaded", draw);
+})();
+</script>
+```
+
+## Study tools
+
+- **[Flashcards](flashcards.qmd).** Every statute and key term, with what it does, why it matters, and where it stands; filterable by unit or topic, with spaced review that brings back the cards you miss.
+- **[How foreign aid money moves](../aid-money.qmd).** The path from the budget request to a payment overseas, and the points where Congress can see it, shape it, or stop it.
+- **[Timeline](timeline.qmd).** The statutes in order, grouped by era.
+- **[Who's who](../whos-who.qmd).** The committees and agencies you will meet, and the laws behind each.
+- **[Glossary](glossary.qmd).** Every key term from the units: a short definition, then how it works in practice.
+- **[Knowledge graph](../graph.qmd).** Switch to *Authority layers* to see the stack with its connections; click a topic to isolate it.
+- **[Laws in flux](../in-flux.qmd).** The statutes whose status was changing when last checked.
+- **Print.** Any unit or statute page prints as a clean packet, with answers expanded and official links written out.
+
+## Using this guide in an office
+
+- **Onboarding.** Assign a new staffer or intern the units that match the office's committees. Foreign Affairs or Foreign Relations: all units, starting with 1, 2, and 4. Appropriations (the State-foreign operations subcommittee): Units 3, 4, 5, and 6. Agriculture, for food aid: Unit 5. Financial Services or Banking, for sanctions: Unit 7. Armed Services, for the overlap on security assistance: Unit 6, then the companion [national security wiki](https://rickmorgan2.github.io/NatSecLaw/).
+- **Briefing preparation.** Before a hearing or markup, read the "Current status" sections of the statute pages involved, then the unit's Issues for Congress, which set out the main arguments on each side without taking one.
+- **Trace a chain.** Take a current event, such as an aid pause, a sanctions designation, an arms sale, or a new State Department bureau, and trace its legal basis down the stack: which constitutional power, which framework statute, which specific authorization, which provision, and which appropriation pays for it. The graph's *Authority layers* view helps.
+- **Check yourself.** Each unit ends with questions whose answers are hidden. They work for self-study or as a short quiz for an intern cohort.
+- **Read the primary text.** Every reading card links to the official text. Before quoting a provision in a memo, letter, or bill, confirm it there.
+- **Watch the moving parts.** Statutes whose status note ends "Check current status" are where the law is changing, and each page shows when it was last checked.

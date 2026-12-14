@@ -1,2 +1,385 @@
-# Study units (source of truth). The study guide is not built yet.
-[]
+# Study units (source of truth; D-006). Schema in CLAUDE_README.md, "Study guide". Notes,
+# answers, contexts, and sides must be supported by the linked entries. Unit terms are new
+# terms only: a term already in data/glossary.yml is not repeated here, so the two cannot
+# drift apart. Units 5 to 8 are to come.
+
+- id: foundations
+  number: 1
+  title: Where foreign affairs powers come from
+  question: How does the Constitution divide foreign affairs powers, and where does the law that carries them out sit?
+  overview: >-
+    The Constitution splits foreign affairs powers between Congress and the President.
+    Congress holds the purse, regulates commerce with foreign nations, and defines
+    offenses against the law of nations. The President makes treaties with the consent of
+    two thirds of the Senators present, appoints ambassadors with the Senate's consent,
+    and receives foreign ambassadors. Practice settles most of the line between them; the
+    Supreme Court has decided only a few boundary questions. Statutes carry these powers
+    into practice, and most of them are filed in Title 22 of the U.S. Code.
+
+
+    Read the Constitution entry first and sort its clauses by branch, then use the Title
+    22 entry as a map of where the laws sit. The further readings show two clauses at
+    work: the [[case-zablocki-1972]] answers the Treaty Clause by requiring notice of the
+    agreements made without the Senate, and the
+    [[sfops-approps-annual|annual State-foreign operations act]] is the spending power and
+    the appropriations clause in action.
+  objectives:
+    - Name the constitutional clauses Congress and the President each draw on in foreign affairs.
+    - Explain why every foreign aid program depends on Congress's spending power and the appropriations clause.
+    - Find where a foreign affairs statute sits in the U.S. Code, and explain why the act, not Title 22, is the law to cite.
+  core: [constitution-foreign-affairs, title22-usc]
+  notes:
+    constitution-foreign-affairs: >-
+      Read the six clauses under key provisions and sort them: which belong to Congress,
+      which to the President, and which need both, such as treaties and ambassadors. Then
+      read why it matters: the spending power and the appropriations clause are why no
+      program in this wiki can run without an appropriation.
+    title22-usc: >-
+      Read it as a map: State Department organization and the Foreign Service, foreign
+      assistance from sec. 2151, arms export control from sec. 2751, UN participation, and
+      program statutes such as HIV/AIDS and development finance. Title 22 is not positive
+      law, so the underlying acts control: cite the act, with the Code section in
+      parentheses. Food aid is the main exception, filed in Title 7.
+  further: [case-zablocki-1972, sfops-approps-annual, unpa-1945, state-basic-1956]
+  terms:
+    - term: Appropriations clause
+      definition: >-
+        The constitutional rule that no money may be drawn from the Treasury except under
+        an appropriation made by law (Art. I, Sec. 9, cl. 7).
+      more: >-
+        With the spending power, it is why no program in this wiki can run without an
+        appropriation, and why the
+        [[sfops-approps-annual|annual State-foreign operations act]] matters so much. The
+        2025 disputes over paused and cancelled foreign aid raised the question of how far
+        the President's foreign affairs powers reach over funds Congress has appropriated;
+        see the [[impoundment-1974]].
+    - term: Recognition power
+      definition: >-
+        The power to decide which foreign governments the United States recognizes, which
+        the Supreme Court held belongs to the President alone (Zivotofsky v. Kerry, 2015).
+      more: >-
+        The Court grounded it chiefly in the President's power to receive ambassadors
+        (Art. II, Sec. 3). The case is one of the few in which the Court has drawn a
+        boundary between the branches in foreign affairs; practice settles most of the
+        division. See the [[constitution-foreign-affairs]].
+    - term: Source credit
+      definition: >-
+        The note at the end of each U.S. Code section that names the laws that enacted and
+        amended it, with their Statutes at Large pages.
+      more: >-
+        Because [[title22-usc|Title 22]] is not positive law, the source credit is how to
+        get from a Code section back to the act Congress would amend, and to that act's
+        section number. The amendment notes below it describe each later change.
+  questions:
+    - q: Which parts of the Constitution make every foreign aid program depend on Congress?
+      a: The spending power in Art. I, Sec. 8, cl. 1, under which foreign aid is spent, and the appropriations clause in Art. I, Sec. 9, cl. 7, which bars drawing money from the Treasury except under an appropriation made by law. See the [[constitution-foreign-affairs]].
+    - q: What does the Senate's role in treaties require, and how did Congress respond to agreements made without it?
+      a: A treaty needs the consent of two thirds of the Senators present. Executive agreements, made without that consent, far outnumber treaties, and the [[case-zablocki-1972]] requires the Secretary of State to send Congress their texts.
+    - q: Why cite "sec. 1 of the State Department Basic Authorities Act of 1956 (22 U.S.C. 2651a)" rather than the Code section alone?
+      a: Title 22 is not positive law, so the underlying acts control. Congress amends the act, and the Code section is where that act is filed. See [[title22-usc]].
+    - q: Name a foreign affairs boundary question the Supreme Court has decided.
+      a: Whether the power to recognize foreign governments belongs to the President alone; the Court held that it does in Zivotofsky v. Kerry (2015). See the [[constitution-foreign-affairs]].
+  issues:
+    - q: "How far do the President's foreign affairs powers reach over funds Congress has appropriated?"
+      context: "The 2025 pause in foreign aid under [[eo-14169]] and the cancellation and withholding of aid funds since then raised the question, and the courts had not finally resolved it when this unit was written."
+      sides:
+        - "Some argue the President's constitutional role in foreign affairs allows pausing or redirecting aid that does not fit the nation's foreign policy."
+        - "Others argue the appropriations clause and the [[impoundment-1974]] require the executive to spend funds as Congress provided unless Congress agrees otherwise."
+    - q: "Should more international commitments go to the Senate as treaties?"
+      context: "Executive agreements far outnumber treaties made with the Senate's consent. The [[case-zablocki-1972]] requires their texts to be sent to Congress, and its 2022 amendments added public posting and a statement of the legal authority for each."
+      sides:
+        - "Some argue Senate consent gives major commitments democratic legitimacy and makes them harder for a later administration to undo."
+        - "Others argue executive agreements, many of them authorized by statute, let the United States act quickly, and that the 2022 transparency rules give Congress enough visibility."
+
+- id: state-department
+  number: 2
+  title: Running the State Department and the Foreign Service
+  question: Which laws set up the State Department, staff it, and limit how it may be reorganized?
+  overview: >-
+    Two framework statutes hold up the State Department. The Basic Authorities Act of 1956
+    is its organic statute: the Secretary's management authorities, the senior positions,
+    and a long list of operating powers. The Foreign Service Act of 1980 is the personnel
+    law for diplomats: a career service with rank held by the person, competitive
+    promotion, the Senior Foreign Service, and the chief of mission's authority over the
+    executive branch employees in a country. Two later laws changed the structure: the
+    1998 reorganization act folded two agencies into the Department and gave USAID a
+    statutory existence, and the fiscal 2026 authorization wrote the Department's senior
+    positions and bureaus into law.
+
+
+    Read the two framework statutes first, then the two laws that reshaped the Department.
+    Watch the line between what the Secretary may organize alone and what Congress has
+    fixed in law: the 2026 act requires notice to Congress before a bureau's jurisdiction
+    changes or staff at certain posts are cut deeply. The 2025 wind-down of USAID, carried
+    out without new legislation, tests that line.
+  objectives:
+    - Explain what the Basic Authorities Act and the Foreign Service Act each do.
+    - Describe chief of mission authority and the one group of employees outside it.
+    - Explain how Congress has used statute to fix the Department's structure, from 1998 to 2025.
+    - Explain the legal question raised by the 2025 wind-down of USAID.
+  core: [state-basic-1956, fsa-1980, farra-1998, state-auth-2026]
+  notes:
+    state-basic-1956: >-
+      Read Sec. 1 (22 U.S.C. 2651a) for the senior positions, including the HIV/AIDS
+      coordinator in subsection (f). When Congress creates, renames, or protects an office,
+      it usually amends this act; the [[pepfar-2003]] and the [[state-auth-2026]] both did.
+    fsa-1980: >-
+      Read Sec. 207 (22 U.S.C. 3927) on chief of mission authority and Sec. 304 on choosing
+      ambassadors for competence. Note the time-in-class limits in sec. 607 (22 U.S.C.
+      4007), carried forward from the Foreign Service Act of 1946.
+    farra-1998: >-
+      Read Sec. 1413 (22 U.S.C. 6563), which made USAID an independent establishment under
+      the Secretary of State's foreign policy guidance. Then read the status note: in 2025
+      USAID's remaining functions moved into the State Department without new legislation,
+      and the provisions on the agency have not been repealed.
+    state-auth-2026: >-
+      Read Secs. 5111-5162 for the positions and bureaus written into the Basic Authorities
+      Act, then the notice rules in Sec. 5142 (bureau jurisdiction) and Sec. 5177 (staff
+      cuts at covered posts). Note how it reached law: as Division E of the fiscal 2026
+      defense authorization.
+  further: [title22-usc, pepfar-2003, eo-14169, constitution-foreign-affairs]
+  terms:
+    - term: Organic statute
+      definition: >-
+        The law that creates an agency or sets out its basic structure and authorities.
+      more: >-
+        For the State Department it is the [[state-basic-1956]], which Congress amends when
+        it creates, renames, or protects an office. The [[state-auth-2026]] used it to
+        write the Department's senior positions and bureaus into law.
+    - term: Foreign Service
+      definition: >-
+        The career personnel system for U.S. diplomats under the Foreign Service Act, with
+        rank held by the person rather than the job.
+      more: >-
+        Members serve worldwide and compete for promotion, and those not promoted within
+        time-in-class limits must retire (22 U.S.C. 4007), a rule carried forward from
+        1946. The Senior Foreign Service, its top level, was created by the [[fsa-1980]].
+        USAID's Foreign Service officers were covered by the same system.
+    - term: Independent establishment
+      definition: >-
+        An executive branch agency that is not part of a cabinet department, as the 1998
+        reorganization act made USAID.
+      more: >-
+        Sec. 1413 of the [[farra-1998]] (22 U.S.C. 6563) recognized USAID as one, with its
+        Administrator under the foreign policy guidance of the Secretary of State. Whether a
+        President can absorb such an agency without Congress was the question raised by the
+        2025 wind-down.
+  questions:
+    - q: What is chief of mission authority, and who falls outside it?
+      a: Under Sec. 207 of the [[fsa-1980]] (22 U.S.C. 3927), the chief of mission has full responsibility for directing, coordinating, and supervising all executive branch employees in a country, except those under a U.S. area military commander.
+    - q: How did USAID get a statutory existence?
+      a: President Kennedy created it by executive order after the [[faa-1961]] was enacted, and Sec. 1413 of the [[farra-1998]] gave it a statutory existence for the first time, as an independent establishment.
+    - q: What must the Department do before changing a bureau's jurisdiction or cutting staff deeply at a post?
+      a: Under the [[state-auth-2026]], give the appropriate committees 60 days' notice, with a justification, before changing a bureau's geographic or functional jurisdiction (Sec. 5142), and 30 days' notice, with a certification, before cutting U.S. Foreign Service personnel at a covered post by 10 percent or more (Sec. 5177).
+    - q: Which law does Congress usually amend to create or protect a State Department office?
+      a: The [[state-basic-1956]], the Department's organic statute. The [[pepfar-2003]] used it to create the HIV/AIDS coordinator, and the [[state-auth-2026]] wrote the senior positions and bureaus into it.
+  issues:
+    - q: "Should Congress fix more of the State Department's structure in statute?"
+      context: "The [[state-auth-2026]] wrote the senior positions and bureaus into the Basic Authorities Act and requires notice before reorganizations. On signing it, the President listed a section creating an ambassador for the Arctic among provisions that 'purport to dictate the position of the United States in external military and foreign affairs'."
+      sides:
+        - "Supporters argue statutory structure gives Congress a say in how foreign policy is organized and protects functions it has funded."
+        - "Others argue the Secretary needs flexibility to organize the Department, and Presidents have objected to provisions that, in their view, intrude on the conduct of foreign affairs."
+    - q: "Can a President wind down an agency that Congress established in law?"
+      context: "In 2025 USAID's functions moved into the State Department without new legislation, while the provisions of the [[farra-1998]] on the agency stayed on the books. Lawsuits had not produced a final ruling on the merits when this unit was written."
+      sides:
+        - "Some argue an agency Congress created can be abolished or absorbed only by Congress, as the 1998 act itself did for two other agencies."
+        - "Others argue the executive may reassign functions and end programs within existing law, and that the statute does not require the agency to operate at any particular size."
+
+- id: purse
+  number: 3
+  title: Paying for foreign policy
+  question: How does money for diplomacy and aid move from Congress to the field, and how can the executive slow or stop it?
+  overview: >-
+    An authorization says what may be done; an appropriation provides the money. Most
+    foreign aid runs on the annual State-foreign operations act, because Congress has not
+    passed a comprehensive foreign aid authorization since 1985. The act provides money
+    account by account, and its general provisions carry standing conditions, from
+    notification rules to the coup restriction. The Impoundment Control Act sets the rules
+    for an executive that does not want to spend: a deferral only for limited reasons, and
+    a cancellation only if Congress passes a rescission bill. Events since 2025 have tested
+    those rules: a pause enforced through apportionment, an enacted rescission, and two
+    pocket rescissions.
+
+
+    Read the appropriations act first and learn its titles, then the Impoundment Control
+    Act. The 2025 rescission law and the executive order that paused aid show the act's
+    routes in practice. The [How foreign aid money moves](../../aid-money.qmd) page walks
+    through all nine steps from the budget request to a payment overseas.
+  objectives:
+    - Distinguish an authorization from an appropriation, and explain why the annual act carries so much aid policy.
+    - Name the titles of the State-foreign operations act and what its general provisions do.
+    - Explain the Impoundment Control Act's rules for rescissions and deferrals, and what a pocket rescission is.
+    - Trace the 2025 aid pause from the executive order through apportionment, rescission, and the courts.
+  core: [sfops-approps-annual, impoundment-1974, rescissions-2025, eo-14169]
+  notes:
+    sfops-approps-annual: >-
+      Learn the titles: State Department operations (I), administration of foreign
+      assistance (II), bilateral economic assistance (III), security assistance (IV),
+      multilateral assistance (V), export and investment assistance (VI), and the general
+      provisions numbered from Sec. 7001 (VII), including the notification rules and the
+      coup restriction in Sec. 7008. In the fiscal 2026 act, Title III's main accounts are
+      Global Health Programs, International Humanitarian Assistance, and National Security
+      Investment Programs.
+    impoundment-1974: >-
+      Read Secs. 1012 and 1013 for the two kinds of impoundment, rescissions and deferrals,
+      and Sec. 1016 for the Comptroller General's power to sue. Then read the status note
+      on the pocket rescissions of 2025 and 2026, and GAO's view that the act does not
+      permit them.
+    rescissions-2025: >-
+      Read Sec. 2 for the accounts it cut and the provisos that protected funds for
+      HIV/AIDS, tuberculosis, malaria, nutrition, and maternal and child health, aid to
+      Jordan and Egypt, and commodity food aid. It is the rescission route working as the
+      [[impoundment-1974]] intends: the President proposed, and Congress passed a bill.
+    eo-14169: >-
+      Read Sec. 3(a) for the 90-day pause and its enforcement by OMB through
+      apportionment, and Sec. 4(b), which says the order is carried out consistent with
+      applicable law and subject to the availability of appropriations. Note that it cites
+      no particular foreign aid statute.
+  further: [constitution-foreign-affairs, faa-1961, farra-1998, food-for-peace-1954, pepfar-2003]
+  pages: [{label: "How foreign aid money moves", href: "../../aid-money.qmd"}]
+  terms:
+    - term: General provisions
+      definition: >-
+        The sections at the end of an appropriations act that set conditions on how its
+        money may be used, numbered from Sec. 7001 in the State-foreign operations act.
+      more: >-
+        Many are repeated each year and work as standing policy for that year: notification
+        rules, the coup restriction in Sec. 7008, and country-specific conditions. They
+        expire with the act unless they say otherwise, so check the fiscal year before
+        relying on one. See the [[sfops-approps-annual]].
+    - term: Special message
+      definition: >-
+        The President's message to Congress proposing a rescission or reporting a deferral
+        under the Impoundment Control Act.
+      more: >-
+        A rescission proposal starts the 45-day period during which the funds may be held
+        (2 U.S.C. 683). Special messages are printed in the Federal Register. The
+        [[rescissions-2025]] enacted cuts proposed in the special message of June 3, 2025.
+    - term: Pocket rescission
+      definition: >-
+        A rescission proposal sent so late in the fiscal year that the funds expire before
+        the 45-day review period ends.
+      more: >-
+        GAO has said the [[impoundment-1974]] does not permit it. The President sent one
+        for foreign aid funds in August 2025 and another in September 2026; in September
+        2025 the Supreme Court let the 2025 funds be withheld while litigation continued,
+        without deciding whether the practice is lawful.
+    - term: 653(a) report
+      definition: >-
+        The President's report to Congress, due 30 days after a foreign aid appropriation
+        becomes law, of how much each country and international organization will get.
+      more: >-
+        It is named for Sec. 653(a) of the [[faa-1961]] (22 U.S.C. 2413). Annual acts adjust
+        it: the fiscal 2026 act also required, within 45 days, the report for fiscal 2025, a
+        year funded by a full-year continuing resolution (Sec. 7019(g)).
+  questions:
+    - q: Why does so much foreign aid policy live in the annual appropriations act?
+      a: Congress has not enacted a comprehensive foreign assistance authorization since 1985, so the [[sfops-approps-annual|State-foreign operations act]], through its accounts, earmarks, notification rules, and conditions, is the main way it shapes aid each year.
+    - q: What must happen for funds the President proposes to rescind to be cancelled?
+      a: Congress must pass a rescission bill. Under the [[impoundment-1974]], the President may hold the funds for 45 days of continuous session; if no bill is enacted, they must be released. In July 2025 Congress passed one, the [[rescissions-2025]].
+    - q: How did Executive Order 14169 propose to enforce its pause?
+      a: It directed the Office of Management and Budget to enforce the 90-day pause in new obligations and disbursements of development assistance through its apportionment authority. See [[eo-14169]].
+    - q: What did the Rescissions Act of 2025 protect from its cuts?
+      a: HIV/AIDS, tuberculosis, malaria, nutrition, and maternal and child health funds in Global Health Programs; aid to Jordan and Egypt; the Countering PRC Influence Fund; Feed the Future Innovation Labs; and commodity food aid under Food for Peace and McGovern-Dole. See [[rescissions-2025]].
+  issues:
+    - q: "How should Congress respond to impoundments and pocket rescissions?"
+      context: "Since 2025 the [[impoundment-1974]] has been tested by an enacted rescission of foreign assistance and by pocket rescissions in 2025 and 2026 that let funds expire."
+      sides:
+        - "Some propose tightening the act, for example by barring rescission proposals late in the fiscal year or adding enforcement tools and reporting requirements."
+        - "Others argue the President needs room to avoid wasteful spending and that the act already provides the right channel, an enacted rescission, for doing so with Congress's consent."
+    - q: "Should foreign aid be appropriated in fewer, broader accounts?"
+      context: "The fiscal 2026 act merged International Disaster Assistance and Migration and Refugee Assistance into one International Humanitarian Assistance account, and funded development assistance and the Economic Support Fund under a single National Security Investment Programs heading."
+      sides:
+        - "Supporters argue broad accounts let the executive respond to changing needs and simplify the management of aid."
+        - "Others argue separate accounts tied to specific authorities give Congress more control over how aid is spent, and that consolidation moves decisions to the executive."
+
+- id: development
+  number: 4
+  title: Development assistance
+  question: Through which laws and agencies does the United States fund development abroad, and how do their models differ?
+  overview: >-
+    The Foreign Assistance Act of 1961 is the basic law of U.S. foreign aid. It separated
+    economic from military assistance, set the purposes and conditions of each, and led
+    President Kennedy to create USAID by executive order two months later. Two newer laws
+    added different models beside it. The Millennium Challenge Act of 2003 created a small
+    corporation that gives large, multi-year grants, called compacts, to poor countries
+    that pass a scorecard of indicators. The BUILD Act of 2018 created the U.S.
+    International Development Finance Corporation, which lends, guarantees, insures, and
+    takes equity stakes.
+
+
+    Read the Foreign Assistance Act first for its architecture, then the two newer models:
+    selective grants by compact, and development finance. Each changed in 2025 and 2026:
+    USAID was wound down, a 2025 review slated more than half of the Millennium Challenge
+    Corporation's programs for cancellation, and the finance corporation was reauthorized
+    through 2031 with new rules on where it may invest.
+  objectives:
+    - Describe the structure of the Foreign Assistance Act and the conditions it places on aid.
+    - Compare grant aid under the Foreign Assistance Act, Millennium Challenge compacts, and development finance.
+    - Explain what changed for each model in 2025 and 2026.
+  core: [faa-1961, millennium-challenge-2003, build-act-2018]
+  notes:
+    faa-1961: >-
+      Skim the architecture: Part I for development assistance, including health,
+      education, democracy, and disaster relief; Part II for security assistance, including
+      the Economic Support Fund. Then find the conditions: human rights in Secs. 116 and
+      502B, country and conduct restrictions from Sec. 620, and advance notice to Congress
+      in Sec. 634A. The act has not had a comprehensive reauthorization since 1985.
+    millennium-challenge-2003: >-
+      Read for the model: a board decides eligibility using published third-party
+      indicators, compacts of up to five years are negotiated with and carried out by the
+      partner country, and threshold programs serve countries just short of eligibility.
+      Then read the status note on the 2025 review.
+    build-act-2018: >-
+      Read Sec. 1421 (22 U.S.C. 9621) for the tools: loans and guaranties, equity
+      investments, insurance and reinsurance, and technical assistance. Then Sec. 1424 for
+      the sunset, December 31, 2031 after the 2025 reauthorization, which also added rules
+      on investing in higher-income countries and in countries of concern.
+  further: [farra-1998, eo-14169, sfops-approps-annual, food-for-peace-1954, rescissions-2025]
+  terms:
+    - term: Development finance
+      definition: >-
+        Loans, loan guaranties, insurance, and equity investments that support private
+        projects in developing countries, as distinct from grants.
+      more: >-
+        The U.S. agency for it is the U.S. International Development Finance Corporation,
+        created by the [[build-act-2018]]. It took over the Overseas Private Investment
+        Corporation and gained the authority to take equity stakes. Its authorities end on
+        December 31, 2031 unless Congress renews them.
+    - term: Aid selectivity
+      definition: >-
+        Giving aid mainly to countries that already meet standards of governance and
+        policy, rather than for short-term foreign policy reasons.
+      more: >-
+        The Millennium Challenge Corporation, created by the [[millennium-challenge-2003]],
+        is the standard U.S. example: a board chooses countries by published indicators of
+        governance, economic freedom, and social investment. It was designed as an
+        alternative to the model of the [[faa-1961]].
+    - term: Threshold program
+      definition: >-
+        Millennium Challenge Corporation assistance for a country that falls just short of
+        eligibility for a compact.
+      more: >-
+        The [[millennium-challenge-2003]] provides for threshold programs alongside
+        compacts. Eligibility for both turns on the board's reading of published
+        third-party indicators.
+  questions:
+    - q: How did USAID come into being?
+      a: The [[faa-1961]] led President Kennedy to create it by executive order two months after the act became law. The [[farra-1998]] later gave it a statutory existence as an independent establishment.
+    - q: What makes the Millennium Challenge Corporation's model different from aid under the Foreign Assistance Act?
+      a: It is selective and country-led. A board chooses eligible countries by published indicators, and the partner country negotiates and carries out a compact of up to five years. It was designed to be insulated from short-term foreign policy uses of aid. See the [[millennium-challenge-2003]].
+    - q: What could the Development Finance Corporation do that the Overseas Private Investment Corporation it replaced did not?
+      a: Make equity investments, as well as loans, guaranties, and insurance. See the [[build-act-2018]].
+    - q: Why does the Foreign Assistance Act's status note say aid policy is mostly set through appropriations?
+      a: The act has not had a comprehensive reauthorization since 1985, so Congress shapes aid mainly through the annual [[sfops-approps-annual|State-foreign operations act]].
+  issues:
+    - q: "Should Congress rewrite the Foreign Assistance Act?"
+      context: "The [[faa-1961]] has not had a comprehensive reauthorization since 1985, and most later aid law is written as an amendment or companion to it. Its age and accumulated amendments are a common argument for rewriting it."
+      sides:
+        - "Supporters argue a new law would replace decades of piecemeal amendments, set clearer priorities, and return policy decisions to the authorizing committees."
+        - "Others argue the annual appropriations act already lets Congress adjust aid each year, and that a comprehensive rewrite has not passed in four decades of attempts and amendments."
+    - q: "How should U.S. development aid be divided between grants and development finance?"
+      context: "The [[build-act-2018]] moved U.S. development finance toward equity stakes and larger scale; supporters presented it as an alternative to state-directed lending by China and other governments."
+      sides:
+        - "Supporters of finance argue it draws in private capital, can recover its costs, and offers countries an alternative to state-directed lending by other governments."
+        - "Supporters of grants argue the poorest countries, and sectors such as health and education, attract little private investment and depend on grant aid."

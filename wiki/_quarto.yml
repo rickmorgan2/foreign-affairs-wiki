@@ -34,16 +34,22 @@ website:
         menu:
           - text: "How foreign aid money moves"
             href: aid-money.qmd
+      - text: "Study guide"
+        menu:
+          - text: "Overview and units"
+            href: study/index.qmd
+          - text: "Flashcards"
+            href: study/flashcards.qmd
+          - text: "Timeline"
+            href: study/timeline.qmd
+          - text: "Glossary"
+            href: study/glossary.qmd
       - text: "Reference"
         menu:
           - text: "Who's who"
             href: whos-who.qmd
           - text: "Laws in flux"
             href: in-flux.qmd
-          - text: "Glossary"
-            href: study/glossary.qmd
-          - text: "Timeline"
-            href: study/timeline.qmd
           - text: "Knowledge graph"
             href: graph.qmd
           - text: "Sources"
@@ -56,7 +62,7 @@ website:
             href: manifest.qmd
   # one block across the page (styles.scss hides the empty center and right slots)
   page-footer:
-    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/foreign-affairs-wiki/blob/main/LICENSE). U.S. government works are public domain. Last updated December 11, 2026."
+    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/foreign-affairs-wiki/blob/main/LICENSE). U.S. government works are public domain. Last updated December 14, 2026."
 
 format:
   html:

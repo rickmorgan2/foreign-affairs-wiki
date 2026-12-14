@@ -47,6 +47,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 - **Builds on.** [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Global health and the post-9/11 surge ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 4: Development assistance](../study/units/development.qmd) (core reading).
 - **Who's involved.** [HFAC](../whos-who.qmd#hfac), [MCC](../whos-who.qmd#mcc).
 
 ## Connections

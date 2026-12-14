@@ -71,6 +71,7 @@ Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Reorganization and great-power rivalry ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 2: Running the State Department and the Foreign Service](../study/units/state-department.qmd) (core reading).
 - **Who's involved.** [HFAC](../whos-who.qmd#hfac), [SFRC](../whos-who.qmd#sfrc), [State Department](../whos-who.qmd#state).
 
 ## Connections

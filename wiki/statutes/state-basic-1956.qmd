@@ -91,6 +91,7 @@ Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under
 - **Built upon by.** [State Dept. Authorization (2026)](state-auth-2026.qmd), [Foreign Affairs Reform Act](farra-1998.qmd), [PEPFAR Act](pepfar-2003.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Building the postwar order ([timeline](../study/timeline.qmd)).
+- **Study.** [Unit 1: Where foreign affairs powers come from](../study/units/foundations.qmd) (further reading); [Unit 2: Running the State Department and the Foreign Service](../study/units/state-department.qmd) (core reading).
 - **Who's involved.** [HFAC](../whos-who.qmd#hfac), [SFRC](../whos-who.qmd#sfrc), [State Department](../whos-who.qmd#state).
 
 ## Connections
