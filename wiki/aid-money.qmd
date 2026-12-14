@@ -1,0 +1,45 @@
+---
+title: "How foreign aid money moves"
+subtitle: "From the President's budget request to a payment to an aid group overseas, and the points where Congress can see it, shape it, or stop it."
+toc: true
+---
+
+Foreign aid follows the same path as other federal money, with extra checks that Congress added because so much of it is spent abroad, through partners, and at the executive branch's discretion. Each step below names the law that governs it and the document staff can ask for.
+
+## The steps
+
+1. **Request.** The President's budget asks for money by account. The State Department sends a *Congressional Budget Justification* with the detail behind each request: countries, programs, and amounts. What it justifies matters later: spending beyond it needs notice to Congress (step 6).
+
+2. **Authorization.** An authorizing law says what may be done: the [Foreign Assistance Act](statutes/faa-1961.qmd) for most aid, the [PEPFAR Act](statutes/pepfar-2003.qmd) for HIV/AIDS, the [Millennium Challenge Act](statutes/millennium-challenge-2003.qmd) for compact grants. Congress has not passed a comprehensive foreign aid authorization since 1985, so most of these laws are old and amended piecemeal, and many programs run on appropriations alone.
+
+3. **Appropriation.** The annual [State-foreign operations act](statutes/sfops-approps-annual.qmd) provides the money, account by account, and sets conditions in its general provisions (Sec. 7001 and following). The *joint explanatory statement* printed with it gives amounts for programs within each account. If the act is late, a *continuing resolution* carries the prior year's funding forward; fiscal 2025 ran on one for the whole year.
+
+4. **Apportionment.** The Office of Management and Budget releases the money to the agency in portions, by time period or by project (31 U.S.C. 1512 and 1513). This is the first place the executive branch can slow money down. In January 2025, [Executive Order 14169](statutes/eo-14169.qmd) directed OMB to enforce a 90-day pause on development aid through apportionment.
+
+5. **Allocation.** Within 30 days after a foreign aid appropriation becomes law, the President must tell Congress how much each country and international organization will get, by category of assistance: the *653(a) report*, after Sec. 653(a) of the Foreign Assistance Act (22 U.S.C. 2413). The requirement does not apply to continuing resolutions.
+
+6. **Notification.** Before obligating money for anything not justified to Congress, or above the justified amount, the agency must notify the two foreign affairs committees and both Appropriations Committees 15 days ahead (Sec. 634A of the Foreign Assistance Act, 22 U.S.C. 2394-1); the appropriations act adds its own notification rules. These *congressional notifications* are where much of Congress's day-to-day control happens: a committee leader can place an informal *hold* that delays the money while questions are answered.
+
+7. **Obligation.** The agency commits the money by signing a grant, contract, or agreement, usually with an *implementing partner*: a nongovernmental organization, a contractor, or an international organization. Each account says how long its money is available; money not obligated in time expires.
+
+8. **Disbursement.** The Treasury pays as the partner does the work or meets milestones. Payments can trail obligations by years.
+
+9. **Oversight.** The Government Accountability Office audits programs and rules on appropriations law; the inspectors general review their agencies' programs; and the [annual human rights reports](statutes/human-rights-reports.qmd), [Leahy vetting](statutes/leahy-laws.qmd), and other conditions decide whether some money may be spent at all.
+
+## When money is held back
+
+The [Impoundment Control Act](statutes/impoundment-1974.qmd) sets the rules for an executive branch that does not want to spend what Congress provided.
+
+| Route | What the law allows | What happened in 2025 and 2026 |
+|:--|:-----------|:-----------|
+| **Deferral** | A delay, only for contingencies, savings, or as another law provides, and never past the end of the fiscal year (2 U.S.C. 684). | The 2025 pause on foreign aid was challenged in court; the Supreme Court in March 2025 declined to set aside an order requiring payment for completed work. |
+| **Rescission** | The President proposes cancelling funds; they may be held for 45 days of continuous session, then must be released unless Congress passes a rescission bill (2 U.S.C. 683). | Congress passed one, the [Rescissions Act of 2025](statutes/rescissions-2025.qmd), cancelling balances in more than a dozen foreign aid accounts while protecting HIV/AIDS funds and commodity food aid. |
+| **Pocket rescission** | A proposal sent so late that the 45 days outlast the funds' availability. GAO says the act does not permit it. | Sent for foreign aid funds in August 2025, and again in September 2026; in September 2025 the Supreme Court let the 2025 funds be withheld while litigation continued, without deciding whether the practice is lawful. |
+
+## Where to look
+
+- **The account and its conditions:** the [State-foreign operations act](statutes/sfops-approps-annual.qmd) for the year, and its joint explanatory statement.
+- **What was requested:** the State Department's Congressional Budget Justification.
+- **Where it went:** the 653(a) report, the notifications the committees received, and [ForeignAssistance.gov](https://www.foreignassistance.gov), the government's public data on obligations and disbursements.
+- **Whether it was withheld:** GAO's impoundment decisions and the President's special messages under the Impoundment Control Act, which are printed in the Federal Register.
+- **Who decides:** the [Who's who](whos-who.qmd) page lists the committees and agencies at each step.

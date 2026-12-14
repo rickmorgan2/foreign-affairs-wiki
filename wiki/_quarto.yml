@@ -1,0 +1,77 @@
+project:
+  type: website
+  # GitHub Pages serves the site from the docs/ folder
+  output-dir: docs
+  # R code in every page runs from the project root, so pages in subfolders can source R/helpers.R
+  execute-dir: project
+  # regenerate statute, case, and study pages and the manifests from data/ before each render
+  pre-render: R/build_pages.R
+  render:
+    - "*.qmd"
+    - "statutes/*.qmd"
+    # no court cases yet; add "cases/*.qmd" back when data/cases.yml has entries
+    - "study/*.qmd"
+    - "study/units/*.qmd"
+  resources:
+    - "data/*.csv"
+    - ".nojekyll"
+    # the statute pages' graphs load these directly (no R at render time)
+    - "assets/statute-graph.js"
+    - "assets/vis/vis-network.min.js"
+
+website:
+  title: "U.S. Foreign Affairs and Assistance Legislation"
+  description: "A reference guide to the statutes and appropriations that shape U.S. diplomacy, foreign assistance, and economic statecraft."
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      # the site title links home; the home page says what the guide covers
+      - text: "Statutes"
+        href: statutes/index.qmd
+      - text: "Foreign aid money"
+        menu:
+          - text: "How foreign aid money moves"
+            href: aid-money.qmd
+      - text: "Reference"
+        menu:
+          - text: "Who's who"
+            href: whos-who.qmd
+          - text: "Laws in flux"
+            href: in-flux.qmd
+          - text: "Glossary"
+            href: study/glossary.qmd
+          - text: "Timeline"
+            href: study/timeline.qmd
+          - text: "Knowledge graph"
+            href: graph.qmd
+          - text: "Sources"
+            href: sources.qmd
+      - text: "About"
+        menu:
+          - text: "About this wiki"
+            href: about.qmd
+          - text: "Manifest"
+            href: manifest.qmd
+  # one block across the page (styles.scss hides the empty center and right slots)
+  page-footer:
+    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/foreign-affairs-wiki/blob/main/LICENSE). U.S. government works are public domain. Last updated December 11, 2026."
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    toc-depth: 2
+    link-external-newwindow: true
+    smooth-scroll: true
+    # no MathJax download, so the site works offline
+    html-math-method: plain
+    include-after-body:
+      - _includes/wiki-data.html
+      - _includes/site.html
+
+execute:
+  echo: false
+  warning: false
+  message: false

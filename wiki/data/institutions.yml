@@ -1,0 +1,151 @@
+# Who's who: the committees, agencies, and offices that appear across the wiki, each linked to
+# the laws that create, empower, or oversee it. kind is one of: committee, support, executive,
+# court. Entries from the national security wiki were adapted to this wiki's laws.
+
+# Congress: committees ---------------------------------------------------------------
+
+- id: hfac
+  name: House Committee on Foreign Affairs
+  short: HFAC
+  kind: committee
+  role: >-
+    Jurisdiction in the House over the State Department, foreign assistance, arms sales, most
+    sanctions, and international organizations. Receives arms sale notifications under the
+    Arms Export Control Act and writes the House State Department authorization.
+  statutes: [faa-1961, aeca-1976, ieepa-1977, state-basic-1956, fsa-1980, state-auth-2026, pepfar-2003, build-act-2018, glomag-2016, unpa-1945, millennium-challenge-2003]
+  source: {label: "House Foreign Affairs Committee", url: "https://foreignaffairs.house.gov"}
+
+- id: sfrc
+  name: Senate Committee on Foreign Relations
+  short: SFRC
+  kind: committee
+  role: >-
+    Jurisdiction in the Senate over the State Department, treaties, foreign assistance, and arms
+    sales. Handles ambassadorial and State Department nominations and advice and consent to
+    treaties, and receives the human rights reports under Sec. 116(d) of the Foreign Assistance
+    Act.
+  statutes: [faa-1961, aeca-1976, case-zablocki-1972, state-basic-1956, fsa-1980, state-auth-2026, human-rights-reports, pepfar-2003, build-act-2018, glomag-2016, unpa-1945]
+  source: {label: "Senate Foreign Relations Committee", url: "https://www.foreign.senate.gov"}
+
+- id: hac
+  name: House Committee on Appropriations
+  short: House Appropriations
+  kind: committee
+  role: >-
+    Its subcommittee on National Security, Department of State, and Related Programs writes the
+    State-foreign operations act. It receives the notifications the act requires before funds
+    are obligated or reprogrammed.
+  statutes: [sfops-approps-annual, impoundment-1974, rescissions-2025]
+  source: {label: "House Appropriations Committee", url: "https://appropriations.house.gov"}
+
+- id: sac
+  name: Senate Committee on Appropriations
+  short: Senate Appropriations
+  kind: committee
+  role: >-
+    The Senate counterpart: its subcommittee on State, Foreign Operations, and Related Programs
+    writes the Senate version of the annual act.
+  statutes: [sfops-approps-annual, impoundment-1974, rescissions-2025]
+  source: {label: "Senate Appropriations Committee", url: "https://www.appropriations.senate.gov"}
+
+# Congress: support agencies ----------------------------------------------------------
+
+- id: gao
+  name: Government Accountability Office
+  short: GAO
+  kind: support
+  role: >-
+    Congress's audit and investigative agency, headed by the Comptroller General. Issues
+    decisions on appropriations law, reports impoundments the President has not, and may sue to
+    release withheld funds.
+  statutes: [impoundment-1974]
+  source: {label: "GovInfo, 31 U.S.C. 702", url: "https://www.govinfo.gov/link/uscode/31/702?link-type=html"}
+
+- id: crs
+  name: Congressional Research Service
+  short: CRS
+  kind: support
+  role: >-
+    The nonpartisan research agency in the Library of Congress that works only for members,
+    committees, and their staff. Its public reports are a standard starting point on nearly
+    every law in this wiki.
+  statutes: []
+  source: {label: "GovInfo, 2 U.S.C. 166", url: "https://www.govinfo.gov/link/uscode/2/166?link-type=html"}
+
+# Executive branch --------------------------------------------------------------------
+
+- id: omb
+  name: Office of Management and Budget
+  short: OMB
+  kind: executive
+  role: >-
+    Prepares the President's budget and apportions appropriated funds to agencies, which makes
+    it the point where impoundment disputes usually begin. Executive Order 14169 directed it to
+    enforce the 2025 pause on foreign aid through apportionment.
+  statutes: [impoundment-1974, eo-14169]
+  source: {label: "GovInfo, 31 U.S.C. 501", url: "https://www.govinfo.gov/link/uscode/31/501?link-type=html"}
+
+- id: state
+  name: Department of State
+  short: State Department
+  kind: executive
+  role: >-
+    Conducts diplomacy, runs U.S. embassies and consulates, and since 2025 manages most of the
+    foreign assistance USAID used to run. Its organization and authorities are set by the State
+    Department Basic Authorities Act and its staff by the Foreign Service Act.
+  statutes: [state-basic-1956, fsa-1980, farra-1998, state-auth-2026, human-rights-reports, mraa-1962, pepfar-2003, aeca-1976]
+  source: {label: "GovInfo, 22 U.S.C. 2651a", url: "https://www.govinfo.gov/link/uscode/22/2651a?link-type=html"}
+
+- id: usaid
+  name: U.S. Agency for International Development
+  short: USAID
+  kind: executive
+  role: >-
+    Created by executive order in 1961 to carry out the Foreign Assistance Act and recognized
+    in statute as an independent establishment in 1998. In 2025 the administration moved its
+    remaining functions into the State Department and wound down most of the agency; the
+    statutory provisions on it have not been repealed.
+  statutes: [faa-1961, farra-1998, eo-14169, food-for-peace-1954]
+  source: {label: "GovInfo, 22 U.S.C. 6563", url: "https://www.govinfo.gov/link/uscode/22/6563?link-type=html"}
+
+- id: mcc
+  name: Millennium Challenge Corporation
+  short: MCC
+  kind: executive
+  role: >-
+    A government corporation, governed by a board chaired by the Secretary of State, that makes
+    multi-year compact grants to countries that pass its eligibility scorecard.
+  statutes: [millennium-challenge-2003]
+  source: {label: "GovInfo, 22 U.S.C. 7703", url: "https://www.govinfo.gov/link/uscode/22/7703?link-type=html"}
+
+- id: dfc
+  name: U.S. International Development Finance Corporation
+  short: DFC
+  kind: executive
+  role: >-
+    A wholly owned government corporation that makes loans, guaranties, equity investments, and
+    insurance available for private investment in developing countries. Its authorities run to
+    December 31, 2031.
+  statutes: [build-act-2018]
+  source: {label: "Office of the Law Revision Counsel, 22 U.S.C. 9612", url: "https://uscode.house.gov/us/usc/119-120/t22/s9612/"}
+
+- id: ofac
+  name: Office of Foreign Assets Control, Department of the Treasury
+  short: OFAC
+  kind: executive
+  role: >-
+    Administers and enforces most U.S. sanctions programs, including those under IEEPA and the
+    Global Magnitsky Act, and maintains the Specially Designated Nationals list.
+  statutes: [ieepa-1977, glomag-2016, unpa-1945]
+  source: {label: "Office of Foreign Assets Control", url: "https://ofac.treasury.gov"}
+
+- id: usda-fas
+  name: Foreign Agricultural Service, Department of Agriculture
+  short: USDA
+  kind: executive
+  role: >-
+    Runs the Agriculture Department's food aid and trade programs. Under an interagency
+    agreement it administers Title II of the Food for Peace Act for fiscal years 2025 and 2026,
+    which USAID ran before 2025.
+  statutes: [food-for-peace-1954]
+  source: {label: "Foreign Agricultural Service", url: "https://www.fas.usda.gov"}

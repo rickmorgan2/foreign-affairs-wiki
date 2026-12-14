@@ -1,0 +1,86 @@
+---
+title: "U.S. Foreign Affairs and Assistance Legislation"
+subtitle: "A reference guide to the statutes and appropriations that organize U.S. diplomacy, pay for foreign assistance, and set the rules for sanctions and arms transfers."
+toc: false
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+edges    <- load_edges()
+insts    <- load_institutions()
+topics   <- load_topics()
+gloss    <- merge_glossary(load_glossary(load_units()))
+in_flux  <- sum(grepl("Check current status", statutes$status_note))
+```
+
+```{r}
+#| results: asis
+cat(
+  "The federal laws that decide how the United States runs its diplomacy, gives and withholds foreign aid, ",
+  "sells arms, imposes sanctions, joins international organizations, and pays for all of it, along with the constitutional powers they rest on. ",
+  "This first edition covers ", sum(!statutes$is_order), " statutes and ", sum(statutes$is_order),
+  " executive order. Every entry links to its official text, and the [knowledge graph](graph.qmd) maps the ", nrow(edges),
+  " recorded connections among them. A companion wiki, [U.S. National Security Legislation](https://rickmorgan2.github.io/NatSecLaw/), ",
+  "covers war powers, intelligence, and defense; laws both care about, such as the Foreign Assistance Act, have an entry in each.\n\n",
+  sep = ""
+)
+
+# one card per way into the site
+door <- \(href, title, count, text) paste0(
+  "<a class=\"door\" href=\"", href, "\"><span class=\"door-title\">", title, "</span>",
+  if (nzchar(count)) paste0("<span class=\"door-count\">", count, "</span>"),
+  "<span class=\"door-text\">", text, "</span></a>"
+)
+cat(
+  "```{=html}",
+  "<nav class=\"doors\" aria-label=\"Main sections\">",
+  door("statutes/index.html", "Statutes", paste(sum(!statutes$is_order), "laws"),
+       "Look up any law: its bottom line, key provisions, status, and official text. Filter by topic, layer, status, or code title."),
+  door("aid-money.html", "Foreign aid money", "9 steps",
+       "How aid money moves from the budget request to a payment overseas, and where Congress can see it, shape it, or stop it."),
+  door("whos-who.html", "Who's who", paste(length(insts), "entries"),
+       "The committees and agencies that recur across the wiki, and what each one does."),
+  door("in-flux.html", "Laws in flux", paste(in_flux, "laws"),
+       "Lapses, pending reauthorizations and appropriations, and litigation: the statuses to confirm before relying on them."),
+  door("study/glossary.html", "Glossary", paste(nrow(gloss), "terms"),
+       "The terms of art, from apportionment to unobligated balance, each with a short definition and how it works."),
+  door("graph.html", "Knowledge graph", paste(nrow(edges), "links"),
+       "How the laws build on, amend, fund, and limit one another, drawn as a network you can filter by topic."),
+  "</nav>",
+  "```",
+  "",
+  sep = "\n"
+)
+```
+
+## What this guide covers
+
+The laws are sorted into ten topics. A law can sit under more than one: the Foreign Assistance Act, for example, governs both development aid and security assistance. Each topic below links to its key laws and every statute under it.
+
+```{r}
+#| results: asis
+for (d in topics) {
+  cat(
+    paste0(":::: {.topic-block .topic-", d$id, "}"),
+    paste0("### ", topic_labels[[d$id]], " {#topic-", d$id, "}"),
+    "",
+    link_wiki(d$summary, statutes, prefix = "statutes/"),
+    "",
+    "::: {.topic-links}",
+    # index.html, not index.qmd: Quarto leaves .qmd links that carry a query string unconverted
+    paste0("- **Statutes:** [all ", sum(has_topic(statutes$topics, d$id)), " under this topic](statutes/index.html?topic=", d$id, ")"),
+    ":::",
+    "::::",
+    "",
+    sep = "\n"
+  )
+}
+```
+
+## Using the site
+
+- **Search.** The magnifying glass in the top bar searches the full text of every page. The [statute list](statutes/index.qmd) has its own search and filters, and a filtered list keeps its filters in the address bar, so it can be bookmarked or sent.
+- **Current law only.** The switch in the top bar hides repealed and superseded laws from every list, table, and graph.
+- **Definitions.** Terms with a dotted underline show a definition when you hover over or tap them. All of them are in the [glossary](study/glossary.qmd).
+- **Status.** Each statute page says when it was last checked. [Laws in flux](in-flux.qmd) lists those whose status was changing, and [About](about.qmd) explains what was verified and how.

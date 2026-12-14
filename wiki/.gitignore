@@ -1,0 +1,22 @@
+/.quarto/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+**/*.quarto_ipynb
+
+# leftovers from an interrupted render; the real site_libs lives in docs/
+/site_libs/
+
+# shareable zip built by Rscript R/deploy.R zip
+foreign-affairs-wiki-site.zip
+
+# pages Quarto writes beside each .qmd while a render runs; it moves them into docs/
+# when the render finishes, so they only show up mid-build
+/*.html
+/cases/*.html
+/statutes/*.html
+/study/*.html
+/study/units/*.html
+*_files/

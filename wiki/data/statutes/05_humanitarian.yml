@@ -1,0 +1,121 @@
+# Global health and humanitarian aid: food aid, HIV/AIDS, and refugee assistance. Schema in
+# CLAUDE_README.md.
+
+- id: food-for-peace-1954
+  title: Food for Peace Act (Agricultural Trade Development and Assistance Act of 1954)
+  short: Food for Peace Act
+  year: 1954
+  enacted: "1954-07-10"
+  topics: [humanitarian, development]
+  layer: authorizing
+  public_law: "83-480"
+  stat: "68 Stat. 454"
+  usc: "7 U.S.C. 1691 et seq."
+  usc_path: "7/1691"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. Long known as Public Law 480, it was renamed the Food for Peace Act in 2008 (Pub.
+    L. 110-246, sec. 3001). USAID ran Title II until 2025; under an interagency agreement among
+    the Agriculture Department, the State Department, and the Office of Management and Budget,
+    the Agriculture Department administers it for fiscal years 2025 and 2026. Making the move
+    permanent needs legislation: the farm bill the House passed in April 2026 (H.R. 7567) would
+    do so, and the Senate draft did not. Check current status.
+  summary: >-
+    The law behind U.S. food aid. Its Title II donates U.S. agricultural commodities to respond
+    to famine and emergencies and to support development; other titles cover economic
+    assistance and food security agreements and a farmer-to-farmer volunteer program.
+  provisions:
+    - "Sec. 2 (7 U.S.C. 1691): policy of using U.S. agricultural productivity to promote foreign policy by enhancing the food security of the developing world."
+    - "Title I (7 U.S.C. 1701 and following): economic assistance and food security."
+    - "Title II (7 U.S.C. 1721 and following): donations of commodities to address famine and food crises, respond to emergency food needs from man-made and natural disasters, combat malnutrition, and promote economic and community development."
+    - "Title V (7 U.S.C. 1737): the John Ogonowski and Doug Bereuter Farmer-to-Farmer Program."
+  significance: >-
+    It sits in Title 7, Agriculture, rather than with the other aid laws, and its renewal travels
+    in farm bills, so the agriculture committees share jurisdiction with the foreign affairs
+    committees. Its commodity aid was protected from the cuts in the [[rescissions-2025]]. The
+    question of which department runs it became live when USAID's functions moved under the
+    [[farra-1998|reorganization of 2025]].
+  tags: [food aid, humanitarian assistance, agriculture, Title II, farm bill]
+  sources:
+    - label: "CRS IF13162, U.S. International Food Assistance: A Primer (June 2026)"
+      url: "https://www.everycrsreport.com/files/2026-06-25_IF13162_c1545572a5a4879fdbbeb6f7f54acaf12b68d396.html"
+    - label: "Devex, After USAID, Food for Peace enters a new and uncertain chapter"
+      url: "https://www.devex.com/news/after-usaid-food-for-peace-enters-a-new-and-uncertain-chapter-111720"
+
+- id: pepfar-2003
+  title: United States Leadership Against HIV/AIDS, Tuberculosis, and Malaria Act of 2003
+  short: PEPFAR Act
+  year: 2003
+  enacted: "2003-05-27"
+  topics: [humanitarian]
+  layer: authorizing
+  public_law: "108-25"
+  stat: "117 Stat. 711"
+  usc: "22 U.S.C. 7601 et seq."
+  usc_path: "22/7601"
+  checked: "2026-12-11"
+  status: partly-expired
+  status_note: >-
+    Partly expired. It was reauthorized in 2008 (Pub. L. 110-293), 2013 (Pub. L. 113-56), and
+    2018 (Pub. L. 115-305). Its time-limited requirements, last extended through March 25, 2025
+    by Pub. L. 118-47 (sec. 7072), lapsed when Congress did not extend them. The program
+    continues under the act's permanent authorities as long as Congress appropriates funds,
+    which it has. Check current status.
+  summary: >-
+    The law behind the President's Emergency Plan for AIDS Relief (PEPFAR). It required a
+    five-year global strategy against HIV/AIDS, created a Global AIDS Coordinator at the State
+    Department to lead all U.S. international HIV/AIDS programs, and added HIV/AIDS,
+    tuberculosis, and malaria authorities to the Foreign Assistance Act.
+  provisions:
+    - "Sec. 101 (22 U.S.C. 7611): a comprehensive, five-year global strategy, with coordinated oversight plans by the Inspectors General, last extended to March 25, 2025."
+    - "Sec. 102 (22 U.S.C. 2651a(f)): the Coordinator of United States Government Activities to Combat HIV/AIDS Globally, in the immediate office of the Secretary of State."
+    - "Title II: U.S. participation in the Global Fund to Fight AIDS, Tuberculosis and Malaria."
+    - "Title III (sec. 301): added Sec. 104A and related sections to the Foreign Assistance Act for HIV/AIDS, tuberculosis, and malaria."
+  significance: >-
+    The State Department has called it the largest commitment by any nation to address a single
+    disease. It amended the
+    [[state-basic-1956]] to create the coordinator and the [[faa-1961]] to add its program
+    authorities, and it is funded through the Global Health Programs account of the
+    [[sfops-approps-annual|State-foreign operations act]]. Its HIV/AIDS funds were protected in
+    the [[rescissions-2025]]. The 2025 lapse shows the difference between a program's permanent
+    authority and the time-limited requirements Congress attaches to it.
+  tags: [global health, HIV/AIDS, PEPFAR, Global Fund, reauthorization]
+  sources:
+    - label: "KFF, An Update on PEPFAR Reauthorization"
+      url: "https://www.kff.org/global-health-policy/an-update-on-pepfar-reauthorization/"
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 7611 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s7611/"
+
+- id: mraa-1962
+  title: Migration and Refugee Assistance Act of 1962
+  short: Migration and Refugee Assistance Act
+  year: 1962
+  enacted: "1962-06-28"
+  topics: [humanitarian]
+  layer: authorizing
+  public_law: "87-510"
+  stat: "76 Stat. 121"
+  usc: "22 U.S.C. 2601 et seq."
+  usc_path: "22/2601"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. Its programs are funded through the Migration and Refugee Assistance account and
+    the Emergency Refugee and Migration Assistance Fund in the annual State-foreign operations
+    act. The Rescissions Act of 2025 cancelled part of the fiscal 2025 Migration and Refugee
+    Assistance balance.
+  summary: >-
+    Authorizes U.S. assistance to refugees and migrants abroad, run by the State Department, and
+    contributions to the UN High Commissioner for Refugees, the International Organization for
+    Migration, and the International Committee of the Red Cross. It also sets up an emergency
+    fund the President may draw on when that is important to the national interest.
+  provisions:
+    - "Sec. 2(a)-(b) (22 U.S.C. 2601): assistance to refugees and migrants, and contributions to the UN High Commissioner for Refugees, the International Organization for Migration, and the International Committee of the Red Cross."
+    - "Sec. 2(c): the United States Emergency Refugee and Migration Assistance Fund, available when the President determines it is important to the national interest."
+  significance: >-
+    It is the main authority for humanitarian aid to refugees overseas, separate from the
+    resettlement of refugees in the United States, which immigration law governs. Its money
+    comes from the [[sfops-approps-annual|State-foreign operations act]], and it was among the
+    accounts cut by the [[rescissions-2025]].
+  tags: [refugees, migration, humanitarian assistance, UNHCR]

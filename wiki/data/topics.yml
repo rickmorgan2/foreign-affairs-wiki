@@ -1,0 +1,75 @@
+# What each topic covers, shown on the home page. Labels, short names, and colors stay in
+# R/helpers.R. `summary` may use [[id]] links to statutes or cases; `units` lists the study
+# units that teach the topic (none yet: the study guide is not built). A law counts under every
+# topic in its `topics` list, not only its lead topic.
+
+- id: foundations
+  units: []
+  summary: >-
+    Where the powers come from and where the laws are filed: the
+    [[constitution-foreign-affairs|Constitution's foreign affairs, treaty, and spending clauses]],
+    and [[title22-usc|Title 22]] of the U.S. Code, which holds most of the statutes here.
+
+- id: state-dept
+  units: []
+  summary: >-
+    How the State Department is organized and staffed: its organic statute, the
+    [[state-basic-1956]]; the personnel law of diplomats, the [[fsa-1980]]; the
+    [[farra-1998]], which absorbed two agencies and gave USAID its statutory footing; and the
+    [[state-auth-2026|latest State Department authorization]].
+
+- id: purse
+  units: []
+  summary: >-
+    How Congress pays for and controls foreign affairs: the
+    [[sfops-approps-annual|annual State-foreign operations act]], the
+    [[impoundment-1974]] that governs withholding and cancelling funds, the
+    [[rescissions-2025]], and the [[eo-14169|2025 pause on foreign aid]].
+
+- id: development
+  units: []
+  summary: >-
+    Long-term economic aid: the [[faa-1961]], the basic aid law; the selective grants of the
+    [[millennium-challenge-2003]]; and the development finance agency created by the
+    [[build-act-2018]].
+
+- id: humanitarian
+  units: []
+  summary: >-
+    Saving lives in crises and fighting disease: food aid under the [[food-for-peace-1954]],
+    the global HIV/AIDS program of the [[pepfar-2003]], and refugee aid under the
+    [[mraa-1962]].
+
+- id: security-assistance
+  units: []
+  summary: >-
+    Arms sales, military financing, and training for foreign forces: the [[aeca-1976]], the
+    security assistance parts of the [[faa-1961]], and the conditions the [[leahy-laws]] put on
+    both.
+
+- id: sanctions
+  units: []
+  summary: >-
+    Economic pressure on governments and people abroad: the emergency powers of the
+    [[ieepa-1977]], targeted sanctions under the [[glomag-2016]], and UN sanctions under the
+    [[unpa-1945]].
+
+- id: human-rights
+  units: []
+  summary: >-
+    Human rights as a condition of aid and a basis for sanctions: the
+    [[human-rights-reports|annual human rights reports]], the [[leahy-laws]], and the
+    [[glomag-2016]].
+
+- id: multilateral
+  units: []
+  summary: >-
+    U.S. membership in international organizations: the [[unpa-1945]], which governs
+    participation in the United Nations and its Security Council.
+
+- id: agreements
+  units: []
+  summary: >-
+    How the United States makes and reports international commitments: the
+    [[constitution-foreign-affairs|Treaty Clause]] and the [[case-zablocki-1972]], which
+    requires notice of agreements made without the Senate.

@@ -1,0 +1,39 @@
+---
+title: "Glossary"
+subtitle: "The terms of art in U.S. foreign affairs law: what each means, how it works, and where it comes up."
+toc: false
+---
+
+Each entry starts with a short definition, the one that pops up when you hover over or tap an underlined term elsewhere on the site. The paragraph under it explains how the term works in practice.
+
+```{r}
+source("R/helpers.R")
+units <- load_units()
+statutes <- load_statutes()
+terms <- merge_glossary(load_glossary(units))
+terms$letter <- toupper(substr(gsub("[^A-Za-z0-9]", "", terms$term), 1, 1))
+# the one term that starts with a number
+terms$letter[grepl("[0-9]", terms$letter)] <- "#"
+```
+
+```{r}
+#| results: asis
+# jump bar, then the terms by letter; a term's anchor is where its popup links
+letter_id <- \(x) paste0("letter-", ifelse(x == "#", "num", tolower(x)))
+bar <- unique(terms$letter)
+cat("::: {.gloss-letters}\n", paste0("[", ifelse(bar == "#", "0-9", bar), "](#", letter_id(bar), ")", collapse = " "), "\n:::\n\n", sep = "")
+
+for (l in bar) {
+  cat("## ", if (l == "#") "0-9" else l, " {#", letter_id(l), " .gloss-letter}\n\n", sep = "")
+  rows <- terms[terms$letter == l, ]
+  for (k in seq_len(nrow(rows))) {
+    t <- rows[k, ]
+    ok   <- !is.na(t$hrefs[[1]])
+    from <- if (any(ok)) paste0("[", t$sources[[1]][ok], "](../", t$hrefs[[1]][ok], ")", collapse = "; ") else NA
+    cat("[**", t$term, "**]{#", t$anchor, "}\n\n",
+        ":   ", t$definition, "\n\n",
+        if (!is.na(t$more)) paste0("    ", link_wiki(t$more, statutes, prefix = "../statutes/"), "\n\n"),
+        if (!is.na(from)) paste0("    [Where it comes up: ", from, "]{.gloss-source}\n\n"), sep = "")
+  }
+}
+```

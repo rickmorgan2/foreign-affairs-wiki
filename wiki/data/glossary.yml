@@ -1,0 +1,286 @@
+# Glossary terms. They feed the glossary page, the term popups, and (later) the flashcards.
+# Many are adapted from the national security wiki's glossary and study units.
+#   term:              required
+#   definition:        required; one short sentence, 30 words at most, shown in the popups
+#   more:              the fuller explanation on the glossary page: how it works, an example,
+#                      why it matters; [[id]] links allowed
+#   source, href:      where the term is explained (href relative to the site root)
+#   aliases:           other forms to match in page text (plurals ending in s are matched already)
+#   hover: false       list in the glossary, but never show a popup (for everyday words)
+
+# money ------------------------------------------------------------------------------
+
+- term: Appropriation
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    A law that provides money: the authority to commit funds and make payments for stated
+    purposes.
+  more: >-
+    The Constitution bars drawing money from the Treasury without one (Article I, Section 9).
+    Each sets three limits: the purpose (31 U.S.C. 1301(a)), the amount, and how long the money
+    is available. The Antideficiency Act enforces them. Nearly all foreign affairs money comes
+    through one annual act, the [[sfops-approps-annual|State-foreign operations act]].
+
+- term: Authorization
+  hover: false
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    A law that creates or continues a program or agency and may recommend funding for it. It
+    does not provide money.
+  more: >-
+    The [[faa-1961]] and the [[state-auth-2026|State Department authorization acts]] are the
+    main examples here. The two can part ways: an authorized program that gets no appropriation
+    spends nothing, and Congress often funds programs whose authorizations have lapsed, as it
+    has funded [[pepfar-2003|PEPFAR]] since 2025.
+
+- term: Apportionment
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    The Office of Management and Budget's release of an appropriation to an agency in portions,
+    by time period or project.
+  more: >-
+    Congress requires it so that agencies do not run out of money before the year ends (31
+    U.S.C. 1512 and 1513). A reserve may be held back only for contingencies, for savings, or as
+    a law provides. Because apportionment controls when money moves, it is also where many
+    disputes under the [[impoundment-1974]] begin: [[eo-14169|Executive Order 14169]] directed
+    OMB to enforce its 2025 pause on foreign aid this way.
+
+- term: Obligation
+  hover: false
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: A binding commitment to pay, such as a signed contract or an awarded grant.
+  more: >-
+    Money moves in steps: Congress appropriates it, the Office of Management and Budget
+    apportions it, the agency obligates it, and the Treasury pays it out, which is called an
+    outlay. Funds must be obligated before the appropriation expires; the account then closes
+    for good five years later (31 U.S.C. 1552).
+
+- term: Unobligated balance
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: Money an agency has received but not yet committed by contract or grant.
+  more: >-
+    Balances that are still unobligated are what a rescission can cancel and what a pause holds
+    up. The [[rescissions-2025]] cancelled unobligated balances in more than a dozen foreign
+    aid accounts; money already obligated to a grant or contract was not touched.
+
+- term: Rescission
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: A law that cancels money Congress has already provided, before it is obligated.
+  more: >-
+    The President may propose one in a special message under the [[impoundment-1974]] and hold
+    the funds for 45 days of continuous session; if Congress does not pass it, the money must be
+    released. Congress enacted one in July 2025, the [[rescissions-2025]]. A *pocket
+    rescission* is proposed so late in the fiscal year that the funds expire first. GAO says the
+    act does not permit that; in 2025 the Supreme Court let funds be withheld while the question
+    is litigated.
+
+- term: Deferral
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    A temporary hold on spending, allowed only for limited reasons and not past the end of the
+    fiscal year.
+  more: >-
+    The [[impoundment-1974]] allows one only to provide for contingencies, to achieve savings
+    from greater efficiency or changed requirements, or as another law specifically provides (2
+    U.S.C. 684). Disagreeing with the program is not on the list. The President must report each
+    deferral to Congress. A deferral delays spending; a rescission cancels it.
+
+- term: Reprogramming
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: Shifting money from one purpose to another within the same appropriation account.
+  more: >-
+    No new law is needed, because the money stays in its account; the check is notice to
+    Congress. Sec. 634A of the [[faa-1961]] and the general provisions of the
+    [[sfops-approps-annual|State-foreign operations act]] require advance notice to the
+    committees before foreign aid funds are reprogrammed. Moving money between accounts is a
+    transfer, which needs authority in law.
+
+- term: Congressional notification
+  aliases: [congressional notifications]
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    Formal advance notice to Congress before an agency obligates or shifts certain funds, or
+    makes a major arms sale.
+  more: >-
+    The [[sfops-approps-annual|State-foreign operations act]] requires notice to the
+    Appropriations Committees 15 days before funds are obligated beyond justified amounts; for
+    arms sales, Sec. 36 of the [[aeca-1976]] opens a period in which Congress may pass a joint
+    resolution of disapproval. In practice the leaders of the committees can place an informal
+    *hold* on a notification while they ask questions, which delays the money even though no law
+    requires the delay.
+
+- term: Continuing resolution
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    A stopgap law that funds agencies, usually at the prior year's rate, when regular
+    appropriations are late.
+  more: >-
+    It generally bars new programs, so agencies cannot start what the new budget planned.
+    Exceptions written into it, called *anomalies*, can raise funding or extend an expiring law.
+    Fiscal 2025 ran on a full-year continuing resolution (Pub. L. 119-4), which is why the
+    [[rescissions-2025]] cancelled balances "made available by the Full-Year Continuing
+    Appropriations Act, 2025."
+
+- term: Joint explanatory statement
+  source: How foreign aid money moves
+  href: aid-money.qmd
+  definition: >-
+    The negotiators' account of how the final bill settled the differences between the House
+    and Senate, printed with the bill.
+  more: >-
+    For an appropriations act it carries tables of how much each program gets within an account
+    and directions to agencies. It is not law, but agencies generally follow it, and the
+    [[sfops-approps-annual|State-foreign operations act]] often requires that funds be made
+    available in the amounts it lists.
+
+- term: Economic Support Fund
+  definition: >-
+    The foreign aid account for economic assistance that serves U.S. political and security
+    interests, often for countries of strategic importance.
+  more: >-
+    It is authorized in Part II of the [[faa-1961]] but is economic, not military, aid. The
+    Economic Support Fund is appropriated in Title III of the
+    [[sfops-approps-annual|State-foreign operations act]]; aid to Jordan and Egypt from it was
+    protected in the [[rescissions-2025]].
+
+- term: Implementing partner
+  definition: >-
+    A nongovernmental organization, contractor, or international organization that carries out
+    an aid program under a U.S. grant or contract.
+  more: >-
+    Most U.S. foreign aid is delivered this way rather than by government staff. [[eo-14169|Executive
+    Order 14169]] paused new obligations and disbursements to such partners in 2025, and the
+    litigation that followed was brought largely by them.
+
+# programs and diplomacy ---------------------------------------------------------------
+
+- term: Compact
+  definition: >-
+    A grant agreement of up to five years between the Millennium Challenge Corporation and a
+    partner country's government.
+  more: >-
+    Under the [[millennium-challenge-2003]] the partner country negotiates and carries out the
+    program, which must pass the Corporation's board. Countries just short of eligibility can get
+    smaller threshold programs.
+
+- term: Chief of mission
+  definition: >-
+    The ambassador or other head of a U.S. mission abroad, responsible for all executive branch
+    employees in the country except those under a U.S. area military commander.
+  more: >-
+    The authority comes from Sec. 207 of the [[fsa-1980]] (22 U.S.C. 3927). It means aid
+    officers, attaches, and other agencies' staff at an embassy work under the ambassador's
+    direction, and the chief of mission must be kept informed of their activities.
+
+- term: Advice and consent
+  definition: >-
+    The Senate's approval, required for treaties (two thirds of Senators present) and for
+    ambassadors and other senior officers.
+  more: >-
+    It comes from Article II, Section 2 of the [[constitution-foreign-affairs|Constitution]]. The
+    Senate Foreign Relations Committee handles treaties and ambassadors. Most international
+    agreements are not made this way; they are executive agreements, which the
+    [[case-zablocki-1972]] requires to be reported.
+
+- term: Executive agreement
+  definition: >-
+    An international agreement the United States makes without the Senate's advice and consent,
+    on the President's own authority or under a statute.
+  more: >-
+    They far outnumber treaties. The [[case-zablocki-1972]] requires the State Department to
+    send Congress their texts; since 2022 it must also post most of them publicly and state the
+    legal authority for each.
+
+- term: Leahy vetting
+  definition: >-
+    Checking a foreign security unit for credible information of gross human rights violations
+    before it gets U.S. help.
+  more: >-
+    The [[leahy-laws]] bar aid to a unit, not to a country, so the United States can keep
+    working with other units. The State Department's version covers aid under the [[faa-1961]]
+    and the [[aeca-1976]]; the Defense Department's covers its own training and equipment. Aid
+    can resume when the government takes effective steps to bring those responsible to justice.
+
+# sanctions --------------------------------------------------------------------------
+
+- term: Blocking
+  definition: >-
+    Freezing property within U.S. reach and barring any dealing in it. It is the core tool of
+    U.S. sanctions.
+  more: >-
+    The owner keeps title but can do nothing with the property without a license from the
+    Treasury Department's Office of Foreign Assets Control (OFAC). The power comes from Sec. 203
+    of [[ieepa-1977|IEEPA]]; the [[glomag-2016]] uses it for human rights abusers and corrupt
+    officials. OFAC names blocked persons on its Specially Designated Nationals list.
+
+- term: National emergency
+  definition: >-
+    A presidential declaration that unlocks emergency powers Congress has already written into
+    other laws.
+  more: >-
+    Under the National Emergencies Act the President must name the powers being used and renew
+    the declaration every year, or it lapses. Dozens are in effect, most of them sanctions
+    programs under [[ieepa-1977|IEEPA]].
+
+# reading the law --------------------------------------------------------------------
+
+- term: Framework statute
+  definition: >-
+    A standing law that creates an institution or a procedure that later laws and executive
+    actions plug into.
+  more: >-
+    The [[faa-1961]] and the [[state-basic-1956]] created institutions and authorities; the
+    [[impoundment-1974]] and [[ieepa-1977|IEEPA]] set procedures. In this wiki 'framework
+    statute' is also a layer, between the Constitution and laws aimed at a particular program
+    or problem.
+
+- term: Executive order
+  definition: >-
+    A written direction from the President to the executive branch, binding when it rests on the
+    Constitution or a statute.
+  more: >-
+    Orders are numbered and published in the Federal Register. One cannot override a statute,
+    and a later President can revoke an order without Congress. This wiki gives pages to a few
+    that changed how its laws are used, such as [[eo-14169|Executive Order 14169]] on the 2025
+    foreign aid pause.
+
+- term: Signing statement
+  aliases: [signing statements]
+  definition: >-
+    A President's written comment on signing a bill into law, sometimes saying how the
+    administration will read it.
+  more: >-
+    It is not law and cannot change the act. It shows which provisions a President thinks
+    intrude on presidential power and may read narrowly; signing the
+    [[state-auth-2026|2026 State Department authorization]], President Trump objected to
+    sections that he said dictate U.S. positions in foreign affairs. GovInfo publishes the
+    statements.
+
+- term: Statutes at Large
+  definition: >-
+    The official record of every law Congress enacts, in the order passed, cited by volume and
+    page, such as 75 Stat. 424.
+  more: >-
+    It is legal evidence of the law in every court (1 U.S.C. 112). A new law first appears under
+    a public law number, such as Pub. L. 87-195, and is then bound into the Statutes at Large.
+    Use it to see exactly what Congress passed, and the U.S. Code to see the law with later
+    amendments worked in.
+
+- term: Positive law title
+  definition: >-
+    A U.S. Code title that Congress has itself enacted, so the text in the Code is the law.
+  more: >-
+    [[title22-usc|Title 22]], where most foreign affairs law is filed, is not positive law: the
+    Code is only evidence of the law there, and the enacted statutes control if the two differ (1
+    U.S.C. 204(a)). That is why bills amend the [[faa-1961]] by its own section numbers, such as
+    'section 620M of the Foreign Assistance Act of 1961', rather than by Code section.

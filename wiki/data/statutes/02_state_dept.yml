@@ -1,0 +1,138 @@
+# The State Department and the Foreign Service: organic statutes, personnel law, the 1998
+# reorganization, and the latest State Department authorization act. Schema in CLAUDE_README.md.
+
+- id: state-basic-1956
+  title: State Department Basic Authorities Act of 1956
+  short: State Basic Authorities Act
+  year: 1956
+  enacted: "1956-08-01"
+  topics: [state-dept]
+  layer: framework
+  public_law: "84-885"
+  stat: "70 Stat. 890"
+  usc: "22 U.S.C. 2651a et seq."
+  usc_path: "22/2651a"
+  status: in-force
+  status_note: In force and amended by most State Department authorization acts.
+  summary: >-
+    The organic statute of the State Department. It sets out the Secretary's management
+    authorities, the department's senior positions, and a long list of operating powers that
+    have been added over the decades.
+  provisions:
+    - "Sec. 1: organization of the department, including the Secretary, deputies, under secretaries, and coordinators such as the HIV/AIDS coordinator (22 U.S.C. 2651a(f))."
+    - "General authorities to operate posts abroad, protect personnel, and pay for representation and emergencies."
+    - "Sec. 36: the Rewards for Justice program."
+    - "Authority for the Secretary to delegate and reorganize within statutory limits."
+  significance: >-
+    When Congress wants to create, rename, or protect a State Department bureau or office, it
+    usually amends this act. The [[farra-1998]] used it to absorb two independent agencies, the
+    [[pepfar-2003]] used it to create the HIV/AIDS coordinator, and the [[state-auth-2026]]
+    wrote the department's bureaus into it. The [[fsa-1980]] supplies the personnel system that
+    staffs the structure it sets up.
+  tags: [State Department, organization, diplomacy, authorities]
+
+- id: fsa-1980
+  title: Foreign Service Act of 1980
+  short: Foreign Service Act
+  year: 1980
+  enacted: "1980-10-17"
+  topics: [state-dept]
+  layer: framework
+  public_law: "96-465"
+  stat: "94 Stat. 2071"
+  usc: "22 U.S.C. 3901 et seq."
+  usc_path: "22/3901"
+  status: in-force
+  status_note: In force as amended.
+  summary: >-
+    The personnel law for U.S. diplomats. It establishes a career Foreign Service based on
+    merit, with rank held by the person and not the job, competitive promotion, and worldwide
+    availability.
+  provisions:
+    - "Sec. 101 (22 U.S.C. 3901): findings that a career foreign service, characterized by excellence and professionalism, is essential in the national interest."
+    - "Created the Senior Foreign Service and an up-or-out promotion system."
+    - "Sec. 207 (22 U.S.C. 3927): the chief of mission has full responsibility for directing, coordinating, and supervising all executive branch employees in a country, except those under a U.S. area military commander."
+    - "Sec. 304: ambassadors should be chosen for competence, and campaign contributions should not be a factor."
+    - "Labor-management and grievance systems for Foreign Service members."
+  significance: >-
+    Chief of mission authority is the legal basis for an ambassador's control over other
+    agencies' staff in a country, including aid officers. The act sits beside the
+    [[state-basic-1956]], and its personnel system covered the USAID Foreign Service officers
+    affected by the 2025 changes described under the [[farra-1998]].
+  tags: [Foreign Service, diplomacy, chief of mission, personnel]
+
+- id: farra-1998
+  title: Foreign Affairs Reform and Restructuring Act of 1998
+  short: Foreign Affairs Reform Act
+  year: 1998
+  enacted: "1998-10-21"
+  topics: [state-dept, development]
+  layer: framework
+  public_law: "105-277"
+  stat: "112 Stat. 2681-761"
+  usc: "22 U.S.C. 6501 et seq."
+  usc_path: "22/6501"
+  checked: "2026-12-09"
+  status: in-force
+  status_note: >-
+    In force. In 2025 the administration moved USAID's remaining functions into the State
+    Department and wound down most of the agency without new legislation. The statutory
+    provisions on the agency have not been repealed. Lawsuits against the wind-down had not
+    produced a final ruling on the merits, and courts have let it proceed while they continue.
+    Check current status.
+  summary: >-
+    Division G of the FY1999 omnibus appropriations act. It folded the Arms Control and
+    Disarmament Agency and the U.S. Information Agency into the State Department and, for the
+    first time, gave USAID a statutory existence as an independent establishment.
+  provisions:
+    - "Abolished the Arms Control and Disarmament Agency and the U.S. Information Agency and moved their functions to State."
+    - "Sec. 1413 (22 U.S.C. 6563): USAID recognized as an independent establishment, with the Administrator under the foreign policy guidance of the Secretary of State."
+    - "Made international broadcasting independent under the Broadcasting Board of Governors."
+  significance: >-
+    It is the statute at the center of the argument over whether a President can dissolve or
+    absorb USAID without Congress. The pause in [[eo-14169]] began the review that led to the
+    2025 wind-down. The act also amended the [[state-basic-1956]].
+  tags: [USAID, State Department, reorganization, public diplomacy, arms control]
+  sources:
+    - label: "Foreign Policy, Little Clarity on Legality of Trump's Foreign Aid Shutdown One Year After (February 2026)"
+      url: "https://foreignpolicy.com/2026/02/23/trump-foreign-aid-usaid-lawsuits-legal/"
+
+- id: state-auth-2026
+  title: Department of State Authorization Act for Fiscal Year 2026
+  short: State Dept. Authorization (2026)
+  year: 2025
+  enacted: "2025-12-18"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "119-60"
+  stat: "139 Stat. 1560"
+  usc: "22 U.S.C. 2651a"
+  usc_path: "22/2651a"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force. Enacted as Division E of the National Defense Authorization Act for Fiscal Year 2026.
+  summary: >-
+    Division E of the FY2026 defense authorization. It writes the State Department's senior
+    structure into law, establishing in the State Department Basic Authorities Act the Under
+    Secretaries for Management and for Political Affairs and the assistant secretaries and
+    bureaus for each region and major function. It also requires notice to Congress before the
+    Department changes a bureau's jurisdiction or makes deep staff cuts at certain posts.
+  provisions:
+    - "Secs. 5111-5162: the Under Secretaries for Management and Political Affairs, and assistant secretaries and bureaus for administration, consular affairs, human resources, diplomatic technology, and each regional bureau, written into Sec. 1 of the State Department Basic Authorities Act (22 U.S.C. 2651a)."
+    - "Sec. 5142: notice to the appropriate committees 60 days before any change to a bureau's geographic or functional jurisdiction, with a justification."
+    - "Sec. 5177: notice 30 days before a cut of at least 10 percent in U.S. Foreign Service personnel at a covered post, with a certification that it will not harm the ability to compete with China, Iran, or Russia."
+    - "Title V: diplomatic security, including counterintelligence training for some diplomatic security agents and a report on the security conditions required to reopen the embassy in Damascus."
+    - "Sec. 5304: a sense of Congress on commercial spyware; sec. 5404: a strategy to counter foreign information manipulation and interference."
+  significance: >-
+    By putting the Department's senior positions and bureaus in statute, it ties future
+    reorganizations to the law and to notice to Congress. It amended the [[state-basic-1956]],
+    the Department's organic statute. It reached law as a division of the annual defense
+    authorization, as the intelligence and Coast Guard authorizations did the same year.
+  signing:
+    text: >-
+      Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025,
+      President Trump listed Sec. 5143, which creates an ambassador for the Arctic, among
+      sections that 'purport to dictate the position of the United States in external military
+      and foreign affairs'.
+    url: "https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm"
+  tags: [State Department, authorization, reorganization, congressional notification]

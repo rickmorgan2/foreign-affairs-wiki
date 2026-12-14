@@ -1,0 +1,67 @@
+# Foundations: the Constitution's foreign affairs and spending clauses, and the U.S. Code title
+# that holds the foreign relations statutes. Schema in CLAUDE_README.md.
+
+- id: constitution-foreign-affairs
+  title: "U.S. Constitution: Foreign Affairs, Treaty, and Spending Powers"
+  short: Constitution (foreign affairs)
+  year: 1788
+  topics: [foundations, agreements, purse]
+  layer: constitution
+  usc: "U.S. Const. art. I, secs. 8-9; art. II, secs. 2-3; art. VI"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. Practice settles most of the division of foreign affairs powers; the Supreme Court
+    has decided only a few boundary questions, such as the President's exclusive power to
+    recognize foreign governments (Zivotofsky v. Kerry, 2015).
+  summary: >-
+    The Constitution splits foreign affairs powers between Congress and the President. Congress
+    holds the purse, regulates commerce with foreign nations, and defines offenses against the
+    law of nations; the President makes treaties with the Senate's consent, appoints ambassadors
+    with its consent, and receives foreign ambassadors.
+  provisions:
+    - "Art. I, Sec. 8, cl. 1: Congress lays taxes to pay the debts and provide for the common defense and general welfare, the power under which foreign aid is spent."
+    - "Art. I, Sec. 8, cls. 3 and 10: Congress regulates commerce with foreign nations and defines offenses against the law of nations."
+    - "Art. I, Sec. 9, cl. 7: no money may be drawn from the Treasury but in consequence of appropriations made by law."
+    - "Art. II, Sec. 2, cl. 2: the President makes treaties, provided two thirds of the Senators present concur, and appoints ambassadors with the Senate's advice and consent."
+    - "Art. II, Sec. 3: the President receives ambassadors and other public ministers and takes care that the laws be faithfully executed."
+    - "Art. VI, cl. 2: treaties made under the authority of the United States are the supreme law of the land."
+  significance: >-
+    Foreign aid rests on Congress's spending power: no program in this wiki can run without an
+    appropriation, which is why the [[sfops-approps-annual|annual State-foreign operations act]]
+    and the [[impoundment-1974]] matter so much. The Senate's role in treaties led Congress to
+    require notice of the agreements made without it, in the [[case-zablocki-1972]]. The 2025
+    disputes over paused and cancelled foreign aid raised the question of how far the
+    President's foreign affairs powers reach over funds that Congress has appropriated.
+  tags: [Constitution, separation of powers, treaties, appropriations, recognition]
+  sources:
+    - label: "Constitution Annotated (Congress.gov), Article I, Section 8: powers of Congress"
+      url: "https://constitution.congress.gov/browse/article-1/section-8/"
+    - label: "Constitution Annotated (Congress.gov), Article II, Section 2: treaties and appointments"
+      url: "https://constitution.congress.gov/browse/article-2/section-2/"
+
+- id: title22-usc
+  title: "Title 22, U.S. Code: Foreign Relations and Intercourse"
+  short: Title 22 U.S.C.
+  year: 1926
+  topics: [foundations]
+  layer: code
+  code_title: 22
+  usc: "22 U.S.C. 1 et seq."
+  usc_path: "22"
+  status: in-force
+  status_note: In force. It is not positive law, so the underlying acts control.
+  summary: >-
+    The title of the U.S. Code for diplomacy and foreign assistance. It holds the State
+    Department's authorities, the Foreign Service, foreign aid, arms export controls, and most
+    country-specific sanctions and policy statutes.
+  provisions:
+    - "Department of State organization and the Foreign Service, including chief of mission authority (sec. 3927)."
+    - "Foreign assistance (sec. 2151 and following) and arms export control (sec. 2751 and following)."
+    - "Participation in the United Nations (sec. 287) and human rights sanctions (sec. 10101 and following)."
+    - "Program statutes such as global HIV/AIDS (sec. 7601 and following), the Millennium Challenge Corporation (sec. 7701 and following), and development finance (sec. 9601 and following)."
+  significance: >-
+    Most of the laws in this wiki are filed here. Its foundations are the [[faa-1961]], the
+    [[aeca-1976]], the [[state-basic-1956]], and the [[fsa-1980]]. Food aid is the main
+    exception: the [[food-for-peace-1954]] sits in Title 7, Agriculture.
+  tags: [Title 22, foreign relations, U.S. Code]

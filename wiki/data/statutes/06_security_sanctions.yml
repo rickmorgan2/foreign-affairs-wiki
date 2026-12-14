@@ -1,0 +1,108 @@
+# Security assistance and arms transfers; sanctions and economic tools. Schema in CLAUDE_README.md.
+
+- id: aeca-1976
+  title: Arms Export Control Act
+  short: Arms Export Control Act
+  year: 1976
+  enacted: "1976-06-30"
+  topics: [security-assistance]
+  layer: framework
+  public_law: "94-329"
+  stat: "90 Stat. 729"
+  usc: "22 U.S.C. 2751 et seq."
+  usc_path: "22/2751"
+  status: in-force
+  status_note: >-
+    In force. It began as the Foreign Military Sales Act of 1968 (Pub. L. 90-629) and took its
+    present name in 1976.
+  summary: >-
+    Governs U.S. arms exports. It sets the purposes for which American weapons may be sold,
+    requires licenses for commercial sales, and gives Congress advance notice of major sales and
+    a procedure to block them.
+  provisions:
+    - "Secs. 3 and 4: recipients may use U.S. arms only for self-defense, internal security, and similar purposes, and may not retransfer them without consent."
+    - "Sec. 23: the Foreign Military Financing program, grants and loans to buy U.S. defense articles."
+    - "Sec. 36(b) and (c): notification to Congress of government and commercial sales above dollar thresholds, subject to a joint resolution of disapproval."
+    - "Sec. 38: licensing of commercial exports under the U.S. Munitions List and the International Traffic in Arms Regulations."
+    - "Sec. 40A: end-use monitoring."
+  significance: >-
+    Congress has never blocked a sale through a resolution of disapproval that survived a veto,
+    so its influence runs through informal holds and conditions. The act pairs with the
+    [[faa-1961]] on the assistance side and is limited by the [[leahy-laws]]; the
+    [[human-rights-reports|human rights reports]] under Sec. 502B of the Foreign Assistance Act
+    inform its decisions. Foreign Military Financing is paid for in Title IV of the
+    [[sfops-approps-annual|State-foreign operations act]].
+  tags: [arms transfers, arms sales, export controls, congressional review, ITAR]
+
+- id: ieepa-1977
+  title: International Emergency Economic Powers Act
+  short: IEEPA
+  year: 1977
+  enacted: "1977-12-28"
+  topics: [sanctions]
+  layer: framework
+  public_law: "95-223"
+  stat: "91 Stat. 1625"
+  usc: "50 U.S.C. 1701 et seq."
+  usc_path: "50/1701"
+  status: in-force
+  status_note: >-
+    In force. On February 20, 2026 the Supreme Court held 6 to 3 in Learning Resources, Inc. v.
+    Trump that the act does not authorize the President to impose tariffs. Its use for sanctions
+    was not at issue.
+  summary: >-
+    The workhorse of U.S. economic sanctions. After declaring a national emergency over an
+    unusual and extraordinary threat that originates largely abroad, the President may block
+    property and prohibit transactions involving foreign countries, entities, and individuals.
+  provisions:
+    - "Sec. 202: requires a declared national emergency specific to the threat."
+    - "Sec. 203: power to investigate, block, regulate, or prohibit transactions and property subject to U.S. jurisdiction."
+    - "Sec. 203(b): exceptions for personal communications, humanitarian donations, informational materials, and travel."
+    - "Sec. 204: consultation with and reporting to Congress."
+    - "Sec. 206: civil and criminal penalties, raised in 2007."
+  significance: >-
+    Almost every program administered by the Treasury Department's Office of Foreign Assets
+    Control rests on it, each tied to an emergency declared under the National Emergencies Act.
+    Statutory sanctions such as the [[glomag-2016]] are carried out through its machinery, and
+    Sec. 5 of the [[unpa-1945]] is a parallel authority for sanctions the UN Security Council
+    calls for. Its humanitarian exception matters for aid groups working in sanctioned countries.
+  tags: [sanctions, emergency powers, OFAC, asset blocking]
+  sources:
+    - label: "Wikipedia, Learning Resources, Inc. v. Trump (case summary and citations)"
+      url: "https://en.wikipedia.org/wiki/Learning_Resources,_Inc._v._Trump"
+
+- id: glomag-2016
+  title: Global Magnitsky Human Rights Accountability Act
+  short: Global Magnitsky Act
+  year: 2016
+  enacted: "2016-12-23"
+  topics: [sanctions, human-rights]
+  layer: authorizing
+  public_law: "114-328"
+  stat: "130 Stat. 2533"
+  usc: "22 U.S.C. 10101 et seq."
+  usc_path: "22/10102"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. Its original six-year sunset was removed in 2022 by Sec. 6 of the Suspending
+    Normal Trade Relations with Russia and Belarus Act (Pub. L. 117-110).
+  summary: >-
+    Authorizes visa bans and asset freezes against foreign persons responsible for gross
+    violations of human rights or for significant corruption anywhere in the world. It was
+    enacted as Subtitle F of Title XII of the FY2017 defense authorization.
+  provisions:
+    - "Sec. 1263(a) (22 U.S.C. 10102(a)): sanctions on those responsible for extrajudicial killings, torture, or other gross violations of human rights against people exposing government wrongdoing or exercising basic freedoms, and on officials and associates responsible for significant corruption."
+    - "Sec. 1263(b): ineligibility for U.S. visas and blocking of property, using the powers of IEEPA."
+    - "Sec. 1263(d): the chair and ranking member of certain committees may request a determination about a person; the President must answer within 120 days."
+    - "Sec. 1264 (22 U.S.C. 10103): annual report to Congress on the persons sanctioned and the reasons."
+  significance: >-
+    It generalized the Russia-specific Sergei Magnitsky Act of 2012 and has been copied by the
+    European Union, the United Kingdom, Canada, and Australia. It runs on [[ieepa-1977]]
+    authority, and Executive Order 13818 (2017), which carries it out, uses the broader standard
+    of 'serious human rights abuse'. It is a tool of both sanctions policy and human rights
+    policy, alongside the [[leahy-laws]] and the [[human-rights-reports]].
+  tags: [sanctions, human rights, corruption, targeted sanctions]
+  sources:
+    - label: "GovInfo, Pub. L. 117-110, sec. 6 (repeal of the sunset), 136 Stat. 1165"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-117publ110/html/PLAW-117publ110.htm#:~:text=Page%20136%20STAT.%201165"

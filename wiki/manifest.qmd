@@ -1,0 +1,43 @@
+---
+title: "Manifest"
+subtitle: "Every document in the wiki."
+# no table of contents, so the documents table can use the full width
+toc: false
+page-layout: full
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+
+page_link <- function(id, text) {
+  paste0("<a href=\"statutes/", id, ".html\">", text, "</a>")
+}
+```
+
+The manifest is rebuilt from `data/` on every render, so it always matches the pages. The tables are also saved as plain files: [manifest_documents.csv](data/manifest_documents.csv), [manifest_sources.csv](data/manifest_sources.csv), and [all_sources.csv](data/all_sources.csv). Source links are listed on the [Sources](sources.qmd) page.
+
+## Documents
+
+One row per statute or executive order, `r nrow(statutes)` in all.
+
+```{r}
+statutes |>
+  dplyr::transmute(
+    Statute = page_link(id, title),
+    Year = year,
+    Topic = factor(topic_label),
+    Layer = factor(layer_label),
+    Status = factor(status_label),
+    `Public law` = public_law,
+    `Statutes at Large` = stat,
+    `U.S. Code` = usc,
+    `Code titles` = purrr::map_chr(usc_titles, \(x) paste(x, collapse = ", ")),
+    ID = id
+  ) |>
+  DT::datatable(
+    escape = FALSE, rownames = FALSE, filter = "top", extensions = "Buttons", width = "100%",
+    # scrolls sideways on narrow screens rather than squeezing the columns
+    options = list(dom = "Bfrtip", buttons = c("copy", "csv"), pageLength = 20, scrollX = TRUE)
+  )
+```

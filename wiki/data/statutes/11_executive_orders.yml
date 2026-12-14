@@ -1,0 +1,48 @@
+# Executive orders. A short list: only those that carry out a law here, or that changed how one
+# is used. Never write that a law depends on an order; an order draws its power from the
+# Constitution or a statute. They use the statute schema, with `fr` in place of `public_law` and
+# `stat`. Schema in CLAUDE_README.md.
+
+- id: eo-14169
+  title: "Executive Order 14169: Reevaluating and Realigning United States Foreign Aid"
+  short: "EO 14169 (foreign aid pause)"
+  year: 2025
+  enacted: "2025-01-20"
+  topics: [development, purse]
+  layer: order
+  fr: "90 Fed. Reg. 8619"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force; it has not been revoked. Its 90-day pause has ended. On March 5, 2025 the Supreme
+    Court, 5 to 4, declined to set aside a district court order requiring payment for foreign
+    aid work already completed (Department of State v. AIDS Vaccine Advocacy Coalition), and
+    litigation over the wider freeze continued. Check current status.
+  summary: >-
+    Ordered an immediate 90-day pause in new obligations and disbursements of foreign
+    development assistance, pending reviews of each program for efficiency and consistency with
+    the President's foreign policy, and directed the Office of Management and Budget to enforce
+    the pause through its apportionment authority. The Secretary of State could waive the pause,
+    and a program could resume once reviewed.
+  provisions:
+    - "Sec. 2: no further foreign assistance is to be disbursed in a manner not fully aligned with the President's foreign policy."
+    - "Sec. 3(a): pause in new obligations and disbursements of development assistance funds to foreign countries and to nongovernmental organizations, international organizations, and contractors, enforced by OMB through apportionment."
+    - "Secs. 3(b)-(c): reviews under guidelines from the Secretary of State, and determinations within 90 days to continue, modify, or cease each program."
+    - "Secs. 3(d)-(e): resumption after review, approval by the Secretary of any new program, and the Secretary's waiver authority."
+    - "Sec. 4(b): the order is to be carried out consistent with applicable law and subject to the availability of appropriations."
+  significance: >-
+    It cites the President's authority under the Constitution and the laws generally, not a
+    particular foreign aid statute. The funds it paused had been appropriated by Congress in the
+    [[sfops-approps-annual|State-foreign operations acts]] to carry out the [[faa-1961]] and
+    other laws, so it raised questions under the [[impoundment-1974]] and the Constitution's
+    appropriations clause. The reviews it ordered were the first step toward the 2025 wind-down
+    of USAID, whose statutory status rests on the [[farra-1998]], and toward the
+    [[rescissions-2025]].
+  tags: [executive order, foreign aid, apportionment, USAID, impoundment]
+  sources:
+    - label: "Federal Register, Executive Order 14169 (January 30, 2025)"
+      url: "https://www.federalregister.gov/documents/2025/01/30/2025-02091/reevaluating-and-realigning-united-states-foreign-aid"
+    - label: "SCOTUSblog, Department of State v. AIDS Vaccine Advocacy Coalition (March 2025 case file)"
+      url: "https://www.scotusblog.com/cases/case-files/department-of-state-v-aids-vaccine-advocacy-coalition"
+    - label: "ACLU, statement on the Supreme Court's March 5, 2025 order"
+      url: "https://aclu.org/press-releases/aclu-applauds-supreme-court-decision-upholding-congressional-control-of-federal-funding"

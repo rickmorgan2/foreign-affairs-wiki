@@ -1,0 +1,1219 @@
+/*-- scss:defaults --*/
+
+// ink and paper
+$ink:        #1b2a41;
+$ink-soft:   #4a5668;
+$paper:      #f7f8fa;
+$rule:       #d9dde3;
+$link:       #274b7a;
+$official:   #1f5f8b;
+
+// topic colors, matched to topic_colors in R/helpers.R (D-026)
+$t-foundations:         #44505f;
+$t-state-dept:          #b28324;
+$t-purse:               #617209;
+$t-development:         #328173;
+$t-humanitarian:        #c54864;
+$t-security-assistance: #9c1f43;
+$t-sanctions:           #2c5dae;
+$t-human-rights:        #6c4289;
+$t-multilateral:        #6690bb;
+$t-agreements:          #713408;
+
+$body-bg:    $paper;
+$body-color: $ink;
+$link-color: $link;
+$navbar-bg:  $ink;
+$navbar-fg:  #ffffff;
+
+// system fonts only, so the site works offline
+$web-font-path: false;
+$font-family-serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+$font-family-sans-serif: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+
+$topics: (
+  "foundations": $t-foundations,
+  "state-dept": $t-state-dept,
+  "purse": $t-purse,
+  "development": $t-development,
+  "humanitarian": $t-humanitarian,
+  "security-assistance": $t-security-assistance,
+  "sanctions": $t-sanctions,
+  "human-rights": $t-human-rights,
+  "multilateral": $t-multilateral,
+  "agreements": $t-agreements
+);
+
+// serif for reading text, sans for navigation and data
+main.content p,
+main.content li,
+main.content dd {
+  font-family: $font-family-serif;
+  line-height: 1.6;
+}
+
+main.content > p,
+main.content section > p,
+main.content li {
+  max-width: 44rem;
+}
+
+h1.title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  color: $ink-soft;
+  max-width: 46rem;
+}
+
+h2 {
+  border-bottom: 1px solid $rule;
+  padding-bottom: 0.3rem;
+  margin-top: 2.2rem;
+}
+
+// bar under the title of each statute and case page: badges on the first row, then
+// the citations, each linked once to its official text
+.cite-bar {
+  padding: 0.75rem 1rem;
+  margin: 0 0 1.5rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 6px solid $ink;
+  font-family: $font-family-sans-serif;
+  font-size: 0.92rem;
+
+  .cite-badges, .cite-law {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+  }
+  .cite-law {
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid $rule;
+  }
+
+  p {
+    margin: 0;
+    display: contents;
+  }
+}
+
+// outranks the serif rule for reading text (main.content p)
+main.content .cite-bar p { font-family: $font-family-sans-serif; }
+
+.cite-bar .cite,
+.cite-bar a.cite {
+  padding: 0.1rem 0.55rem;
+  border: 1px solid $rule;
+  border-radius: 3px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  color: $ink;
+  text-decoration: none;
+}
+
+// long citations (several Statutes at Large pages) may wrap
+.cite-bar .cite-law .cite { white-space: normal; overflow-wrap: anywhere; }
+
+.cite-bar a.cite-link { border-color: $official; color: $official; }
+.cite-bar a.cite-link:hover,
+.cite-bar a.cite-link:focus-visible { background: $official; color: #ffffff; }
+
+// "Enacted", "Codified", "Opinion"
+.cite-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $ink-soft;
+}
+.cite-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.45rem;
+  align-items: center;
+  margin-right: 0.6rem;
+}
+
+.topic-badge {
+  padding: 0.05rem 0.55rem;
+  border: 1px solid $ink;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@each $name, $color in $topics {
+  .cite-bar.topic-#{$name},
+  .reading-card.topic-#{$name},
+  .topic-block.topic-#{$name},
+  .flux-item.topic-#{$name},
+  .tl-item.topic-#{$name} { border-left-color: $color; }
+  .sf-dot.topic-#{$name} { background: $color; }
+  .topic-badge.topic-#{$name} { color: $color; border-color: $color; }
+}
+
+// status badge
+.status {
+  padding: 0.1rem 0.6rem;
+  border-radius: 3px;
+  font-weight: 600;
+  font-family: $font-family-sans-serif;
+  font-size: 0.85rem;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.status-in-force       { background: #2f6f4f; }
+.status-partly-expired { background: #9a6a12; }
+.status-lapsed         { background: #a8501c; }
+.status-repealed       { background: #8c2f39; }
+.status-superseded     { background: #5c6670; }
+.status-case           { background: $ink; }
+
+.layer-badge {
+  padding: 0.05rem 0.55rem;
+  border-radius: 3px;
+  border: 1px dashed $ink-soft;
+  color: $ink-soft;
+  font-family: $font-family-sans-serif;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+// changes by later laws on statute pages: one card per change
+.change {
+  margin: 0 0 0.9rem;
+  padding: 0.55rem 0.9rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 4px solid $ink-soft;
+  break-inside: avoid;
+
+  p { margin: 0 0 0.4rem; }
+  p:last-child { margin: 0; }
+  p:first-child { font-family: $font-family-sans-serif; font-size: 0.92rem; }
+}
+main.content .change p:first-child { font-family: $font-family-sans-serif; }
+
+.change-year { font-weight: 700; font-variant-numeric: tabular-nums; margin-right: 0.15rem; }
+.change-action {
+  padding: 0.02rem 0.45rem;
+  border-radius: 3px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  background: $ink-soft;
+  white-space: nowrap;
+}
+.action-enacted, .action-codified, .action-restated { background: #2f6f4f; }
+.action-amended, .action-clarified { background: #3b5b92; }
+.action-extended { background: #9a6a12; }
+.action-repealed, .action-superseded { background: #8c2f39; }
+.change-law { color: $ink-soft; }
+// what happened after a signing-statement objection (objections.qmd)
+.obj-not-done { background: #8c2f39; }
+.obj-likely-overdue { background: #9a6a12; }
+.obj-untested { background: $ink-soft; }
+.obj-under-way { background: #3b5b92; }
+.obj-followed { background: #2f6f4f; }
+.obj-card-not-done { border-left-color: #8c2f39; }
+.obj-card-likely-overdue { border-left-color: #9a6a12; }
+.obj-card-under-way { border-left-color: #3b5b92; }
+.obj-card-followed { border-left-color: #2f6f4f; }
+.act-cite { font-family: $font-family-sans-serif; font-size: 0.88rem; color: $ink-soft; }
+.change .change-label { font-family: $font-family-sans-serif; font-size: 0.85rem; font-weight: 600; color: $ink-soft; }
+.change:has(.action-repealed), .change:has(.action-superseded) { border-left-color: #8c2f39; }
+
+// question and holding at the top of each case page
+.case-brief {
+  margin: 0 0 1.25rem;
+  padding: 0.8rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 4px solid $ink;
+
+  p { margin: 0 0 0.6rem; }
+  p:last-child { margin: 0; }
+}
+
+// cases index: keep case names and years on one line
+.cases-table td:nth-child(-n+2) { white-space: nowrap; }
+
+// glossary terms with a definition popup (_includes/site.html)
+.gloss {
+  text-decoration: underline dotted $ink-soft;
+  text-underline-offset: 0.2em;
+  cursor: help;
+
+  &:focus-visible { outline: 2px solid $official; outline-offset: 1px; }
+}
+.tippy-box a { color: $link; }
+
+@media print {
+  .gloss { text-decoration: none; }
+}
+
+// numbered stages, and the divisions of the act, on the NDAA page
+.stage, .division {
+  margin: 0 0 1rem;
+  padding: 0.7rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 4px solid $t-state-dept;
+  break-inside: avoid;
+
+  h3 { margin-top: 0; font-size: 1.1rem; }
+  .stage-when { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; margin: 0 0 0.4rem; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+}
+
+// the titles inside each division: names and section numbers stay together
+.division table {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+
+  td, th { vertical-align: top; }
+  td:nth-child(2), th:nth-child(2) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td em:first-of-type { color: $ink-soft; }
+}
+@media (max-width: 575.98px) {
+  .division {
+    padding: 0.7rem 0.8rem;
+
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { padding: 0.5rem 0; border-top: 1px solid $rule; }
+    td { padding: 0; border: 0; text-align: left !important; }
+    td:nth-child(2) { font-size: 0.85rem; color: $ink-soft; }
+    td:nth-child(2)::before { content: "From section "; }
+  }
+}
+
+// repealed and superseded marking, and the site-wide switch
+a.is-historic::after {
+  content: "\2020";
+  margin-left: 0.15em;
+  font-size: 0.8em;
+  color: $ink-soft;
+}
+
+body.hide-historic .historic-row { display: none !important; }
+
+.historic-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0.8rem 0 0;
+  color: #ffffff;
+  font-family: $font-family-sans-serif;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  cursor: pointer;
+
+  input { accent-color: #9cc3e4; }
+}
+
+.inline-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  color: $ink-soft;
+  cursor: pointer;
+  margin: 0.3rem 0 0.8rem;
+}
+
+.link-button {
+  background: none;
+  border: 1px solid $rule;
+  border-radius: 3px;
+  padding: 0.25rem 0.7rem;
+  color: $link;
+  font-family: $font-family-sans-serif;
+  font-size: 0.88rem;
+  cursor: pointer;
+
+  &:hover { background: #eef1f5; }
+}
+
+// home page: one card per way into the site
+.doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.5rem 0 2rem;
+}
+
+a.door {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.8rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-top: 4px solid $ink;
+  color: $ink;
+  text-decoration: none;
+
+  &:hover, &:focus-visible { border-color: $official; border-top-color: $official; background: #f2f6fa; }
+}
+
+.door-title { font-family: $font-family-sans-serif; font-weight: 700; font-size: 1.1rem; color: $link; }
+.door-count { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
+.door-text { font-size: 0.95rem; line-height: 1.45; }
+
+// home page: what each topic covers
+.topic-block {
+  margin: 0 0 1.2rem;
+  padding: 0.7rem 1rem 0.8rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 6px solid $ink;
+
+  h3 { margin-top: 0.2rem; font-size: 1.15rem; }
+  p { margin-bottom: 0.5rem; }
+}
+
+.topic-links {
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+
+  ul { list-style: none; padding-left: 0; margin: 0; }
+  li { margin: 0.15rem 0; }
+}
+
+// statute list: filters and table (statutes/index.html, assets/statute-table.js)
+.statute-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.6rem 0.9rem;
+  margin: 1rem 0 0.4rem;
+  padding: 0.8rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  font-family: $font-family-sans-serif;
+
+  // min-width 0 lets a menu with a long option shrink instead of widening the page
+  label { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; max-width: 100%; margin: 0; font-size: 0.8rem; font-weight: 600; color: $ink-soft; }
+  input[type="search"], select {
+    max-width: 100%;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid $rule;
+    background: #ffffff;
+    color: $ink;
+    font-size: 0.95rem;
+    font-weight: 400;
+  }
+  .sf-search { flex: 1 1 14rem; }
+  .sf-toggle { flex-direction: row; align-items: center; gap: 0.4rem; padding-bottom: 0.35rem; font-size: 0.9rem; font-weight: 400; color: $ink; }
+}
+
+.sf-count { font-family: $font-family-sans-serif; font-size: 0.9rem; color: $ink-soft; margin: 0.4rem 0; }
+
+.statute-table {
+  font-size: 0.95rem;
+
+  th { white-space: nowrap; font-family: $font-family-sans-serif; vertical-align: bottom; }
+  th button { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: $ink; cursor: pointer; }
+  th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: 0.7em; }
+  th[aria-sort="descending"] button::after { content: " \25BC"; font-size: 0.7em; }
+  td { vertical-align: top; }
+  .sf-name { width: 44%; min-width: 16rem; }
+  .sf-name a { font-weight: 600; }
+  .sf-sum { display: block; margin-top: 0.15rem; color: $ink-soft; font-size: 0.88rem; line-height: 1.4; }
+  .sf-year { font-variant-numeric: tabular-nums; }
+  .sf-topic, .sf-layer { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .sf-also { display: block; margin-top: 0.1rem; color: $ink-soft; font-size: 0.78rem; }
+  .sf-cite { min-width: 9rem; color: $ink-soft; font-size: 0.85rem; }
+}
+
+.sf-dot { display: inline-block; width: 0.6rem; height: 0.6rem; margin-right: 0.35rem; border-radius: 50%; background: $ink; }
+
+@media (max-width: 767.98px) {
+  .statute-filters label:not(.sf-toggle) { flex: 1 1 100%; }
+  .statute-filters select { width: 100%; }
+  .statute-table .sf-layer, .statute-table .sf-cite { display: none; }
+  .statute-table .sf-name { min-width: 12rem; }
+}
+
+// laws in flux
+.flux-item {
+  margin: 0 0 1rem;
+  padding: 0.6rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 6px solid $ink;
+
+  p { margin: 0 0 0.4rem; }
+  p:last-child { margin-bottom: 0; }
+  .flux-name { font-weight: 700; margin-right: 0.4rem; }
+  .flux-date { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; margin-left: 0.4rem; }
+}
+
+// knowledge graph
+.visNetwork {
+  background: #ffffff !important;
+  border: 1px solid $rule;
+  position: relative;
+}
+
+// built-in menus on the member lens graph sit over the top-left corner of the canvas
+.visNetwork select.dropdown {
+  position: absolute;
+  top: 10px;
+  z-index: 2;
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  border: 1px solid $rule;
+  border-radius: 3px;
+  background: #ffffff;
+}
+
+.visNetwork select[id^="nodeSelect"] { left: 10px; }
+.visNetwork select[id^="selectedBy"] { left: calc(10px + min(46%, 260px) + 8px); }
+
+.graph-controls {
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  margin: 1rem 0 0.6rem;
+  display: grid;
+  gap: 0.5rem;
+
+  label { display: inline-flex; align-items: center; gap: 0.35rem; margin-right: 0.6rem; }
+  select { border: 1px solid $rule; border-radius: 3px; padding: 0.2rem 0.3rem; background: #ffffff; max-width: 16rem; }
+}
+
+.graph-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.graph-row-label { font-weight: 600; width: 4.5rem; }
+
+.graph-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid $rule;
+  border-radius: 999px;
+  background: #ffffff;
+  color: $ink;
+  cursor: pointer;
+
+  &:hover { background: #eef1f5; }
+  &.active { border-color: $ink; background: #e9edf3; box-shadow: inset 0 0 0 1px $ink; }
+  .chip-n { color: $ink-soft; font-size: 0.8rem; }
+}
+
+.view-switch {
+  display: inline-flex;
+  border: 1px solid $rule;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-right: 0.6rem;
+
+  button {
+    border: 0;
+    background: #ffffff;
+    padding: 0.25rem 0.7rem;
+    color: $ink;
+    cursor: pointer;
+  }
+
+  button.active { background: $ink; color: #ffffff; }
+}
+
+.graph-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 19rem;
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (max-width: 991px) {
+  .graph-wrap { grid-template-columns: 1fr; }
+}
+
+.graph-info {
+  background: #ffffff;
+  border: 1px solid $rule;
+  padding: 0.9rem 1rem;
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  position: sticky;
+  top: 4.5rem;
+
+  p { font-family: $font-family-serif; font-size: 0.95rem; }
+  .graph-info-empty { color: $ink-soft; font-style: italic; }
+  .graph-info-head { display: flex; gap: 0.5rem; align-items: baseline; font-size: 1.05rem; }
+  .graph-info-meta { color: $ink-soft; margin: 0.3rem 0 0.6rem; }
+  .graph-info-links { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .swatch { flex: none; }
+  .graph-info-hint { margin: 0.6rem 0 0; padding-top: 0.5rem; border-top: 1px solid $rule; color: $ink-soft; font-size: 0.88rem; }
+  .graph-info-hint.is-note { color: $ink; }
+  .graph-picks-label { margin: 0 0 0.35rem; font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
+}
+
+// the laws whose connections are highlighted, when there is more than one
+.graph-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-bottom: 0.7rem;
+}
+
+.graph-pick-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid $rule;
+  border-radius: 999px;
+  background: #ffffff;
+  color: $ink;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &:hover { background: #eef1f5; }
+}
+
+.graph-info-close {
+  float: right;
+  border: 0;
+  background: none;
+  color: $ink-soft;
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 0 0.3rem;
+  margin: -0.35rem -0.5rem 0 0.5rem;
+  cursor: pointer;
+
+  &:hover { color: $ink; }
+}
+
+// an arrow drawn as the graphs draw it, for legends and the picked line
+.rel-arrow {
+  flex: none;
+  width: 3rem;
+  height: 1rem;
+  align-self: center;
+}
+
+// full screen button on the canvas corner
+.graph-canvas { position: relative; }
+
+.graph-full-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 5;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-radius: 4px;
+  padding: 0.3rem 0.65rem;
+  color: $link;
+  font-family: $font-family-sans-serif;
+  font-size: 0.85rem;
+  box-shadow: 0 1px 4px rgba(27, 42, 65, 0.12);
+  cursor: pointer;
+
+  &:hover { background: #eef1f5; }
+}
+
+// the note under a tapped row of the connections table on a phone
+.conn-note {
+  font-family: $font-family-serif;
+  font-size: 0.92rem;
+  white-space: normal;
+  padding: 0.2rem 0 0.3rem;
+}
+
+// full screen graph: controls on top, canvas filling the rest
+.graph-stage.is-full {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  background: $paper;
+  padding: 0.6rem 0.8rem 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  .graph-controls { margin: 0 0 0.4rem; flex: none; }
+  .graph-wrap { flex: 1; min-height: 0; }
+  .graph-info { top: 0; max-height: calc(100vh - 2rem); overflow-y: auto; }
+}
+
+body.graph-full-open { overflow: hidden; }
+
+// caption under the unit and member graphs naming what was picked
+.graph-pick {
+  font-family: $font-family-sans-serif;
+  font-size: 0.88rem;
+  color: $ink-soft;
+  margin: 0.4rem 0 0;
+  min-height: 1.4em;
+
+  strong { color: $ink; }
+}
+
+.conn-status {
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  color: $ink-soft;
+}
+
+.graph-legend {
+  font-family: $font-family-sans-serif;
+  font-size: 0.88rem;
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.4rem;
+
+  // the label sits in a column of its own, and a wrapped line of entries starts beside it
+  > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.2rem 0;
+    padding-left: 6.5rem;
+  }
+
+  strong {
+    width: 6.5rem;
+    margin-left: -6.5rem;
+    flex: none;
+  }
+}
+
+.mini-legend {
+  margin-top: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+
+  > div { padding-left: 10rem; }
+  strong { width: 10rem; margin-left: -10rem; }
+
+  .legend-note {
+    margin: 0.2rem 0 0;
+    color: $ink-soft;
+    font-size: 0.82rem;
+  }
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 0.9rem;
+  white-space: nowrap;
+}
+
+.swatch {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-item .shape {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  background: $ink-soft;
+}
+
+.legend-item .shape-dot { border-radius: 50%; }
+
+.legend-item .shape-diamond {
+  width: 0.62rem;
+  height: 0.62rem;
+  margin: 0 0.1rem;
+  transform: rotate(45deg);
+}
+
+.legend-item .shape-triangle {
+  background: transparent;
+  width: 0;
+  height: 0;
+  border-left: 0.45rem solid transparent;
+  border-right: 0.45rem solid transparent;
+  border-top: 0.8rem solid $ink-soft;
+}
+
+// study guide: the authority stack
+.authority-stack {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.stack-band {
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 8px solid $ink;
+  padding: 0.7rem 1rem 0.8rem;
+}
+
+.stack-constitution { border-left-color: #1b2a41; }
+.stack-framework    { border-left-color: #3d5476; }
+.stack-authorizing  { border-left-color: #6a7f9e; }
+.stack-provision    { border-left-color: #a3b2c7; }
+.stack-order        { border-left-color: #b9a27a; }
+.stack-code         { border-left-color: #cfd6df; background: #fbfbfc; }
+
+.stack-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-family: $font-family-sans-serif;
+
+  .stack-name { font-weight: 700; font-size: 1.05rem; }
+  .stack-count { color: $ink-soft; font-size: 0.85rem; }
+}
+
+main.content p.stack-desc {
+  margin: 0.2rem 0 0.5rem;
+  color: $ink-soft;
+  font-size: 0.93rem;
+  max-width: 60rem;
+}
+
+.stack-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+a.stack-chip {
+  padding: 0.12rem 0.5rem;
+  border: 1px solid $rule;
+  border-left: 4px solid $ink;
+  border-radius: 2px;
+  background: #fafbfc;
+  color: $ink;
+  font-family: $font-family-sans-serif;
+  font-size: 0.82rem;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover { background: #eef1f5; }
+}
+
+// study guide: units table and reading cards
+.unit-table {
+  td { vertical-align: top; }
+  .unit-num { font-weight: 700; font-size: 1.2rem; width: 3rem; }
+  .unit-q { color: $ink-soft; font-family: $font-family-serif; }
+  .unit-n, .unit-progress { white-space: nowrap; font-size: 0.85rem; }
+}
+
+.bar {
+  display: inline-block;
+  width: 5rem;
+  height: 0.45rem;
+  background: $rule;
+  border-radius: 999px;
+  vertical-align: middle;
+  overflow: hidden;
+
+  span { display: block; height: 100%; background: #2f6f4f; }
+}
+
+.reading-card {
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 6px solid $ink;
+  padding: 0.7rem 1rem;
+  margin: 0 0 0.7rem;
+
+  p { margin: 0.2rem 0; }
+  p:first-child a { font-weight: 700; font-family: $font-family-sans-serif; font-size: 1.05rem; }
+  .reading-year { color: $ink-soft; font-family: $font-family-sans-serif; margin: 0 0.3rem; }
+  .reading-links { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .reading-note-label { font-family: $font-family-sans-serif; font-weight: 700; font-size: 0.85rem; color: $ink-soft; margin-right: 0.15rem; }
+  p:has(> .reading-note-label) { margin-top: 0.45rem; }
+}
+
+.read-check {
+  float: right;
+  font-family: $font-family-sans-serif;
+  font-size: 0.85rem;
+  color: $ink-soft;
+  cursor: pointer;
+
+  input { margin-right: 0.3rem; }
+}
+
+.unit-nav {
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  margin: 1rem 0;
+  padding: 0.5rem 0;
+  border-top: 1px solid $rule;
+  border-bottom: 1px solid $rule;
+}
+
+dl dt { font-family: $font-family-sans-serif; margin-top: 0.8rem; }
+
+// glossary page: letters, then each term's short definition and the fuller explanation under it
+.gloss-letters p { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-family: $font-family-sans-serif; font-weight: 600; }
+h2.gloss-letter { font-size: 1.15rem; margin-top: 1.6rem; color: $ink-soft; }
+section:has(> h2.gloss-letter) {
+  dt { font-size: 1.08rem; margin-top: 1.1rem; scroll-margin-top: 4.5rem; }
+  dd { margin-bottom: 0.4rem; }
+  dd p { max-width: 44rem; margin-bottom: 0.45rem; }
+  dt span[id] { scroll-margin-top: 4.5rem; }
+  dd > p:nth-child(2):not(:last-child) { border-left: 3px solid $rule; padding-left: 0.8rem; font-size: 0.98rem; }
+  .gloss-source { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
+}
+
+// flashcards
+.fc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: center;
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+
+  select { border: 1px solid $rule; border-radius: 3px; padding: 0.2rem; background: #ffffff; max-width: 18rem; }
+}
+
+.fc-stage { max-width: 46rem; }
+
+.fc-card {
+  min-height: 16rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-top: 8px solid $ink;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(27, 42, 65, 0.08);
+  padding: 1.6rem 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+
+  &:focus-visible { box-shadow: 0 0 0 3px #9cc3e4; }
+  &.flipped { text-align: left; justify-content: flex-start; }
+  &.is-known { border-top-style: double; }
+
+  .fc-title { font-family: $font-family-sans-serif; font-size: 1.8rem; font-weight: 700; }
+  .fc-hint { color: $ink-soft; margin-top: 0.4rem; font-family: $font-family-sans-serif; }
+  .fc-prompt { margin: 1rem auto 0; max-width: 34rem; font-family: $font-family-serif; font-size: 1.05rem; }
+  .fc-tap { color: #9aa3b0; font-size: 0.8rem; margin-top: 1.5rem; font-family: $font-family-sans-serif; }
+  .fc-back { width: 100%; }
+  .fc-back p { font-family: $font-family-serif; font-size: 1.05rem; margin-bottom: 0.6rem; max-width: none; }
+  .fc-back ul { margin-bottom: 0.6rem; padding-left: 1.2rem; }
+  .fc-back li { font-size: 0.98rem; line-height: 1.5; margin-bottom: 0.25rem; max-width: none; }
+  .fc-back .fc-label {
+    font-family: $font-family-sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: $ink-soft;
+    margin: 0.9rem 0 0.2rem;
+  }
+  .fc-meta {
+    color: $ink-soft;
+    font-size: 0.9rem !important;
+    font-family: $font-family-sans-serif !important;
+    border-top: 1px solid $rule;
+    padding-top: 0.6rem;
+    margin-top: 0.9rem;
+  }
+  .fc-links { font-family: $font-family-sans-serif !important; font-size: 0.9rem !important; }
+}
+
+@each $name, $color in $topics {
+  .fc-card[data-topic="#{$name}"] { border-top-color: $color; }
+}
+
+.fc-buttons {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 0.8rem 0 0.3rem;
+
+  button {
+    border: 1px solid $rule;
+    background: #ffffff;
+    border-radius: 3px;
+    padding: 0.35rem 0.9rem;
+    font-family: $font-family-sans-serif;
+    cursor: pointer;
+  }
+
+  .fc-know { background: #2f6f4f; color: #ffffff; border-color: #2f6f4f; }
+  .fc-again { background: #fff6e8; border-color: #e3c690; }
+}
+
+.fc-status { text-align: center; color: $ink-soft; font-family: $font-family-sans-serif; font-size: 0.88rem; }
+
+// timeline
+.timeline {
+  border-left: 2px solid $rule;
+  margin: 0.5rem 0 1.5rem 0.5rem;
+}
+
+.tl-item {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 0.6rem;
+  padding: 0.45rem 0 0.45rem 0.8rem;
+  border-left: 4px solid $ink;
+  margin-left: -3px;
+  margin-bottom: 0.35rem;
+  background: #ffffff;
+
+  .tl-year { font-family: $font-family-sans-serif; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .tl-body a { text-decoration: none; }
+  .tl-text { font-family: $font-family-serif; color: $ink-soft; font-size: 0.95rem; margin-top: 0.15rem; }
+}
+
+// member lenses
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+}
+
+.member-card {
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-top: 6px solid $ink;
+  padding: 0.6rem 1rem;
+
+  h3 { margin-top: 0.3rem; }
+}
+
+// tables
+.table,
+table.dataTable {
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+  background: #ffffff;
+}
+
+.quarto-listing-table a,
+table.dataTable a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.page-footer {
+  font-family: $font-family-sans-serif;
+  font-size: 0.82rem;
+}
+
+// a statute's own knowledge graph (assets/statute-graph.js), below "Connections"
+.statute-graph {
+  height: 440px;
+  margin: 0.4rem 0 0.2rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+
+  // the full vis-network stylesheet is not loaded on statute pages
+  div.vis-tooltip {
+    position: absolute;
+    visibility: hidden;
+    max-width: 22rem;
+    padding: 0.35rem 0.55rem;
+    white-space: normal;
+    font-family: $font-family-sans-serif;
+    font-size: 0.85rem;
+    color: $ink;
+    background: #ffffff;
+    border: 1px solid $rule;
+    border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+    z-index: 5;
+  }
+}
+@media (max-width: 767.98px) { .statute-graph { height: 340px; } }
+
+// the footer is one block across the page; Quarto's center and right slots stay empty
+.nav-footer .nav-footer-left { flex: 1 1 100%; text-align: left; }
+.nav-footer .nav-footer-center, .nav-footer .nav-footer-right { display: none; }
+
+// wide tables scroll inside their own box rather than widening the page
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 1rem;
+
+  > table { margin-bottom: 0; }
+}
+
+.datatables { overflow-x: auto; }
+
+// phones -------------------------------------------------------------------------
+@media (max-width: 767.98px) {
+  // a short title so the top bar fits on one line
+  .navbar-title { font-size: 0 !important; }
+  .navbar-title::after { content: "U.S. Foreign Affairs Law"; font-size: 1.15rem; }
+
+  // 16px form text stops iOS from zooming the page when a field is tapped
+  main select,
+  main input[type="text"],
+  main input[type="search"] { font-size: 16px !important; }
+
+  // statute list: keep statute, year, and status
+  .quarto-listing-table th:nth-child(3),
+  .quarto-listing-table td:nth-child(3),
+  .quarto-listing-table th:nth-child(4),
+  .quarto-listing-table td:nth-child(4),
+  .quarto-listing-table th:nth-child(6),
+  .quarto-listing-table td:nth-child(6) { display: none; }
+
+  // units table: drop the readings column
+  .unit-table th:nth-child(3),
+  .unit-table td:nth-child(3) { display: none; }
+  .bar { width: 3.2rem; }
+
+  // graph controls: topic chips scroll sideways in one row; filters share a grid
+  .graph-controls { gap: 0.45rem; }
+
+  .graph-row:first-child {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.2rem;
+
+    .graph-row-label { display: none; }
+  }
+
+  .graph-chip { flex: none; white-space: nowrap; padding: 0.35rem 0.7rem; }
+
+  .graph-selects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem;
+
+    label {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.1rem;
+      margin: 0;
+      font-size: 0.8rem;
+      color: $ink-soft;
+    }
+
+    label:last-child { grid-column: 1 / -1; }
+    select { max-width: none; width: 100%; padding: 0.3rem; }
+  }
+
+  .view-switch button,
+  .graph-controls .link-button { padding: 0.4rem 0.7rem; }
+
+  // the top bar already has this switch; full screen covers the top bar, so it shows there
+  .graph-stage:not(.is-full) .graph-controls .inline-toggle:not(.graph-cases-toggle) { display: none; }
+
+  // the details panel slides up from the bottom once something is selected
+  .graph-info.has-selection {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    max-height: 48vh;
+    overflow-y: auto;
+    z-index: 1070;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -4px 16px rgba(27, 42, 65, 0.18);
+    padding-bottom: calc(0.9rem + env(safe-area-inset-bottom));
+  }
+
+  .graph-legend > div, .mini-legend > div { padding-left: 0; }
+  .graph-legend strong, .mini-legend strong { width: 100%; margin-left: 0; }
+
+  // flashcards: roomier card text, two-by-two buttons
+  .fc-card {
+    padding: 1.2rem 1rem;
+    min-height: 14rem;
+
+    .fc-title { font-size: 1.5rem; }
+  }
+
+  .fc-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    button { padding: 0.7rem 0.5rem; }
+    .fc-again { order: 1; }
+    .fc-know { order: 2; }
+    #fc-prev { order: 3; }
+    #fc-next { order: 4; }
+  }
+}
+
+
+// "Last checked" line under a statute's current status
+.checked {
+  font-family: $font-family-sans-serif;
+  font-size: 0.82rem;
+  color: $ink-soft;
+}
+
+// Who's who entries
+.inst-meta {
+  font-family: $font-family-sans-serif;
+  font-size: 0.88rem;
+  color: $ink-soft;
+}
+
+.inst-kind-count {
+  font-family: $font-family-sans-serif;
+  color: $ink-soft;
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+// timeline entries for court cases
+.tl-item.tl-case { background: #f3f4f7; }
+
+// print: a clean study packet or briefing copy -----------------------------------------
+@media print {
+  #quarto-header, .quarto-search, #quarto-margin-sidebar, #quarto-sidebar, nav.page-navigation,
+  .page-footer, .historic-switch, .inline-toggle, .read-check, .graph-controls, .graph-full-btn, .statute-graph,
+  .html-widget, .graph-legend, .graph-pick, .unit-nav, .statute-filters, .doors, .fc-buttons { display: none !important; }
+
+  body { background: #ffffff; font-size: 11pt; }
+  main.content { margin: 0 !important; }
+  main.content > p, main.content section > p, main.content li { max-width: none; }
+
+  // print answers to the check-yourself questions
+  .callout.callout-titled .callout-collapse.collapse { display: block !important; height: auto !important; }
+  .callout { break-inside: avoid; }
+  .reading-card, .tl-item, .member-card { break-inside: avoid; }
+
+  // show where official links go
+  .reading-links a { text-decoration: underline; }
+  a[href^="http"]:not(.cite)::after,
+  a.cite-link[href^="http"]::after { content: " <" attr(href) ">"; font-size: 0.8em; word-break: break-all; color: $ink-soft; }
+}

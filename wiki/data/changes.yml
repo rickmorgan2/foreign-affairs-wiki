@@ -1,0 +1,518 @@
+# Later laws that enacted, changed, extended, restated, repealed, or superseded a statute in
+# this wiki (source of truth). Each statute page lists its records under "Changes by later
+# laws"; the changing law's page lists them under "Changes it made". Most records were checked
+# in the national security wiki against GovInfo (the changing law and the U.S. Code's amendment
+# notes) and carried over here; the PEPFAR and DFC records were checked for this wiki against
+# the Code (uscode.house.gov, current through Pub. L. 119-120) and the public law text.
+#
+#   statute     wiki id of the law that was changed
+#   by          wiki id of the changing law, when it has a page here
+#   law         otherwise, the changing law's name, worded to follow "by the"
+#   public_law, date   for a `law` record: its number and enactment date
+#   section     section(s) of the changing law, as cited
+#   stat        Statutes at Large page where the section begins; the link opens that page
+#   action      enacted, amended, extended, codified, restated, repealed, superseded, clarified
+#   what        one or two sentences on what changed; [[id]] links work
+
+- statute: aeca-1976
+  law: International Security and Development Cooperation Act of 1981
+  public_law: 97-113
+  date: '1981-12-29'
+  section: 101-109
+  stat: 95 Stat. 1519
+  action: amended
+  what: 'Set the sale values that still trigger notice to Congress for most countries: 14 million dollars
+    for major defense equipment and 50 million for other articles and services. It gave NATO members,
+    Japan, Australia, and New Zealand a shorter, 15-day review, and added rules for leasing arms (chapter
+    6) and a fund for buying them ahead of sales (chapter 5).'
+- statute: aeca-1976
+  law: 1986 amendments to the Arms Export Control Act
+  public_law: 99-247
+  date: '1986-02-12'
+  section: '1'
+  stat: 100 Stat. 9
+  action: amended
+  what: Replaced the concurrent resolutions by which Congress could block third-country transfers (Sec.
+    3(d)), government sales (Sec. 36(b)), commercial licenses (Sec. 36(c)), and leases (Sec. 63) with
+    a joint resolution or law prohibiting them, which the President can veto, after the Supreme Court's decision in *INS v. Chadha* (1983).
+- statute: aeca-1976
+  law: Anti-Terrorism and Arms Export Amendments Act of 1989
+  public_law: 101-222
+  date: '1989-12-12'
+  section: '2'
+  stat: 103 Stat. 1892
+  action: amended
+  what: Rewrote section 40, first added in 1986, to bar arms transfers, and financing for them, to countries
+    the Secretary of State finds have repeatedly supported international terrorism.
+- statute: aeca-1976
+  law: National Defense Authorization Act for Fiscal Year 1991
+  public_law: 101-510
+  date: '1990-11-05'
+  section: '1703'
+  stat: 104 Stat. 1745
+  action: amended
+  what: 'Added chapter 7: export licensing rules and sanctions, on both U.S. and foreign persons, aimed
+    at the spread of missile technology.'
+- statute: aeca-1976
+  law: Chemical and Biological Weapons Control and Warfare Elimination Act of 1991
+  public_law: 102-182
+  date: '1991-12-04'
+  section: '305'
+  stat: 105 Stat. 1250
+  action: amended
+  what: 'Added chapter 8: sanctions on foreign companies and people that help other countries acquire
+    chemical or biological weapons.'
+- statute: aeca-1976
+  law: Nuclear Proliferation Prevention Act of 1994
+  public_law: 103-236
+  date: '1994-04-30'
+  section: '826'
+  stat: 108 Stat. 515
+  action: amended
+  what: Added chapter 10, which brought the Symington and Glenn amendments over from the Foreign Assistance
+    Act and toughened them.
+- statute: aeca-1976
+  law: 1996 defense and security assistance amendments
+  public_law: 104-164
+  date: '1996-07-21'
+  section: 141, 150, and 155
+  stat: 110 Stat. 1430
+  action: amended
+  what: Evened out the waiting periods for Congress to review arms transfers, 15 days for close allies
+    and 30 for others; required the government to monitor how buyers use U.S. arms (section 40A); and
+    required notices of proposed sales to be published.
+- statute: aeca-1976
+  law: Foreign Relations Authorization Act, Fiscal Year 2003
+  public_law: 107-228
+  date: '2002-09-30'
+  section: 1205 and 1405
+  stat: 116 Stat. 1456
+  action: amended
+  what: Raised the values that trigger notice to Congress for NATO members, Japan, Australia, and New
+    Zealand to 25 million dollars for major defense equipment and 100 million for other articles and services.
+    It lowered the trigger for commercial exports of firearms to 1 million dollars.
+- statute: aeca-1976
+  law: Naval Vessel Transfer Act of 2008
+  public_law: 110-429
+  date: '2008-10-15'
+  section: 201 and 203
+  stat: 122 Stat. 4843
+  action: amended
+  what: Required each notice of a sale to a Middle Eastern country other than Israel to include a finding
+    that it will not harm Israel's qualitative military edge. It also gave South Korea the shorter review
+    that NATO members get.
+- statute: aeca-1976
+  law: Security Cooperation Act of 2010
+  public_law: 111-266
+  date: '2010-10-08'
+  section: 102 and 301
+  stat: 124 Stat. 2797
+  action: amended
+  what: Allowed license-free exports under defense trade treaties with the United Kingdom and Australia,
+    and gave Israel the shorter review that NATO members get.
+- statute: aeca-1976
+  law: Naval Vessel Transfer Act of 2013
+  public_law: 113-276
+  date: '2014-12-18'
+  section: '201'
+  stat: 128 Stat. 2990
+  action: amended
+  what: Let the chair and ranking member of the Senate Foreign Relations or House Foreign Affairs Committee,
+    acting together, require 30 days' notice before weapons sold by the government are shipped.
+- statute: aeca-1976
+  law: National Defense Authorization Act for Fiscal Year 2024
+  public_law: 118-31
+  date: '2023-12-22'
+  section: '1343'
+  stat: 137 Stat. 510
+  action: amended
+  what: 'Added section 38(l), the AUKUS exemption: once the President certifies that the export controls
+    of Australia or the United Kingdom are comparable to U.S. controls, most defense exports to it need
+    no license.'
+- statute: aeca-1976
+  law: National Defense Authorization Act for Fiscal Year 2026
+  public_law: 119-60
+  date: '2025-12-18'
+  section: '1085'
+  stat: 139 Stat. 1054
+  action: amended
+  what: Widened the AUKUS exemption. Commercial exports under it need no notice to Congress, and the British
+    and Australian governments and cleared companies may pass U.S. defense items among themselves without
+    asking U.S. consent each time.
+- statute: build-act-2018
+  law: DFC Modernization and Reauthorization Act of 2025 (title LXXXVII of division H of the National
+    Defense Authorization Act for Fiscal Year 2026)
+  public_law: 119-60
+  date: '2025-12-18'
+  section: 8711-8744
+  stat: 139 Stat. 1946
+  action: extended
+  what: Extended the Corporation's authorities, which were to end seven years after the BUILD Act's enactment,
+    to December 31, 2031 (sec. 8744), and added definitions of advancing income and high-income countries
+    and a list of countries of concern to guide where it invests (sec. 8711).
+- statute: case-zablocki-1972
+  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+  public_law: 117-263
+  date: '2022-12-23'
+  section: '5947'
+  stat: 136 Stat. 3476
+  action: amended
+  what: 'Rewrote 1 U.S.C. 112b: the State Department must send Congress the text of international agreements,
+    and of certain non-binding instruments, with supporting documents, and publish the agreements.'
+- statute: faa-1961
+  law: Foreign Assistance Act of 1973
+  public_law: 93-189
+  date: '1973-12-17'
+  section: '2'
+  stat: 87 Stat. 714
+  action: amended
+  what: Reorganized development aid around basic needs, with separate authorities for food and nutrition,
+    population and health, and education.
+- statute: faa-1961
+  law: Foreign Assistance Act of 1974
+  public_law: 93-559
+  date: '1974-12-30'
+  section: 30 and 46
+  stat: 88 Stat. 1803
+  action: amended
+  what: Banned aid to foreign police and prisons, with exceptions (section 660), and added section 502B,
+    on human rights and security assistance. The same law carried the Hughes-Ryan Amendment.
+- statute: faa-1961
+  law: International Development and Food Assistance Act of 1975
+  public_law: 94-161
+  date: '1975-12-20'
+  section: '310'
+  stat: 89 Stat. 860
+  action: amended
+  what: Added section 116, which bars development aid to a government that engages in a consistent pattern
+    of gross violations of human rights, unless the aid directly helps needy people.
+- statute: faa-1961
+  law: International Security Assistance Act of 1978
+  public_law: 95-384
+  date: '1978-09-26'
+  section: 6, 10, and 12
+  stat: 92 Stat. 731
+  action: amended
+  what: 'Made section 502B binding: with exceptions, no security aid to a government that engages in a
+    consistent pattern of gross violations of human rights, where the section had only stated U.S. policy.
+    It also created the Economic Support Fund and Peacekeeping Operations.'
+- statute: faa-1961
+  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1997
+  public_law: 104-208
+  date: '1996-09-30'
+  section: '559'
+  stat: 110 Stat. 3009-161
+  action: amended
+  what: Added section 620I, which bars assistance under the 1961 act or the Arms Export Control Act to
+    a country whose government restricts the delivery of U.S. humanitarian aid, unless the President finds
+    that providing it is in the national security interest.
+- statute: faa-1961
+  law: National Defense Authorization Act for Fiscal Year 2024
+  public_law: 118-31
+  date: '2023-12-22'
+  section: '6307'
+  stat: 137 Stat. 990
+  action: amended
+  what: Added a fund for helping foreign partners with cybersecurity, internet access, and related technology
+    (chapter 10 of part II).
+- statute: faa-1961
+  by: pepfar-2003
+  section: '301'
+  stat: 117 Stat. 728
+  action: amended
+  what: Added section 104A, the aid authority behind the President's Emergency Plan for AIDS Relief (PEPFAR).
+- statute: faa-1961
+  by: build-act-2018
+  section: '1464'
+  stat: 132 Stat. 3513
+  action: amended
+  what: Repealed the sections that created the Overseas Private Investment Corporation and moved its work
+    to a new agency, the U.S. International Development Finance Corporation.
+- statute: farra-1998
+  law: National Defense Authorization Act for Fiscal Year 2017
+  public_law: 114-328
+  date: '2016-12-23'
+  section: '1288'
+  stat: 130 Stat. 2548
+  action: amended
+  what: Put a chief executive confirmed by the Senate in charge of the broadcasting agency the 1998 act
+    had made independent, in place of its nine-member bipartisan board. The agency has been called the
+    U.S. Agency for Global Media since 2018.
+- statute: fsa-1980
+  law: Federal Employees' Retirement System Act of 1986
+  public_law: 99-335
+  date: '1986-06-06'
+  section: Title IV
+  stat: 100 Stat. 609
+  action: amended
+  what: Created the Foreign Service Pension System, the retirement plan for members hired after 1983.
+- statute: fsa-1980
+  law: Foreign Relations Authorization Act, Fiscal Year 2003
+  public_law: 107-228
+  date: '2002-09-30'
+  section: '314'
+  stat: 116 Stat. 1378
+  action: amended
+  what: Reset the rules for firing a member for misconduct. The member goes on unpaid leave and has a
+    right to a hearing before the Foreign Service Grievance Board, unless convicted of a crime punishable
+    by more than a year in prison.
+- statute: fsa-1980
+  law: National Defense Authorization Act for Fiscal Year 2022
+  public_law: 117-81
+  date: '2021-12-27'
+  section: '5317'
+  stat: 135 Stat. 2367
+  action: amended
+  what: Tightened the rules on suspending members over a lost security clearance or a suspected crime,
+    a power added in 2016 (Pub. L. 114-323). The State Department must explain to Congress any clearance
+    suspension that lasts more than a year, and may withhold pay over a suspected crime only after a final
+    written decision.
+- statute: fsa-1980
+  by: farra-1998
+  section: 1335 and 1422
+  stat: 112 Stat. 2681-786
+  action: amended
+  what: 'Adjusted the act to the end of the U.S. Information Agency: the Broadcasting Board of Governors
+    and the head of USAID took their places among the agencies that use the Foreign Service personnel
+    system.'
+- statute: glomag-2016
+  law: Suspending Normal Trade Relations with Russia and Belarus Act
+  public_law: 117-110
+  date: '2022-04-08'
+  section: '6'
+  stat: 136 Stat. 1165
+  action: amended
+  what: Repealed Sec. 1265, the act's six-year sunset, making the sanctions program permanent.
+- statute: ieepa-1977
+  law: Omnibus Trade and Competitiveness Act of 1988
+  public_law: 100-418
+  date: '1988-08-23'
+  section: '2502'
+  stat: 102 Stat. 1371
+  action: amended
+  what: 'Added the informational materials exception, the Berman amendment: the President may not regulate
+    imports or exports of publications, films, recordings, and similar materials.'
+- statute: ieepa-1977
+  law: USA PATRIOT Act
+  public_law: 107-56
+  date: '2001-10-26'
+  section: '106'
+  stat: 115 Stat. 277
+  action: amended
+  what: Let the President block property while an investigation is pending; when the United States is
+    in armed hostilities or has been attacked, confiscate property of the foreign persons, organizations,
+    or countries that planned, authorized, aided, or engaged in them; and give a reviewing court classified
+    evidence ex parte and in camera.
+- statute: ieepa-1977
+  law: International Emergency Economic Powers Enhancement Act
+  public_law: 110-96
+  date: '2007-10-16'
+  section: '2'
+  stat: 121 Stat. 1011
+  action: amended
+  what: 'Rewrote Sec. 206, the penalties: attempts, conspiracies, and causing a violation are unlawful
+    too; civil penalties of up to the greater of 250,000 dollars or twice the transaction; criminal penalties
+    of up to 1 million dollars and 20 years.'
+- statute: impoundment-1974
+  law: Balanced Budget and Emergency Deficit Control Reaffirmation Act of 1987
+  public_law: 100-119
+  date: '1987-09-29'
+  section: 206-207
+  stat: 101 Stat. 785
+  action: amended
+  what: 'Limited deferrals to three purposes: providing for contingencies, achieving savings from changed
+    requirements or greater efficiency, and doing what another law specifically provides. Before, a deferral
+    for any reason stood unless either chamber voted to disapprove it. Funds released after a rescission
+    proposal fails may not be proposed for rescission again.'
+- statute: impoundment-1974
+  law: Line Item Veto Act
+  public_law: 104-130
+  date: '1996-04-09'
+  section: '2'
+  stat: 110 Stat. 1200
+  action: amended
+  what: Added a Part C letting the President cancel individual spending items and certain tax breaks in
+    a newly signed law, unless Congress passed another law to restore them. The Supreme Court held it
+    unconstitutional in Clinton v. City of New York (1998), and it expired at the start of 2005.
+- statute: leahy-laws
+  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1998
+  public_law: 105-118
+  date: '1997-11-26'
+  section: '570'
+  stat: 111 Stat. 2429
+  action: enacted
+  what: Barred the year's foreign operations funds from any foreign security unit that the Secretary of
+    State had credible evidence had committed gross violations of human rights, unless its government
+    was acting to bring those responsible to justice.
+- statute: leahy-laws
+  law: Consolidated Appropriations Act, 2008
+  public_law: 110-161
+  date: '2007-12-26'
+  section: '651'
+  stat: 121 Stat. 2341
+  action: codified
+  what: Made the State Department Leahy law permanent by adding it to the Foreign Assistance Act, where
+    it is now section 620M.
+- statute: leahy-laws
+  law: Consolidated Appropriations Act, 2012
+  public_law: 112-74
+  date: '2011-12-23'
+  section: 7034(k)
+  stat: 125 Stat. 1216
+  action: amended
+  what: Lowered the bar for cutting off a unit under the State Department law to credible information
+    of a single gross violation, from credible evidence of gross violations. It also required vetting
+    procedures and, as far as practicable, public lists of barred units.
+- statute: leahy-laws
+  law: Carl Levin and Howard P. 'Buck' McKeon National Defense Authorization Act for Fiscal Year 2015
+  public_law: 113-291
+  date: '2014-12-19'
+  section: '1204'
+  stat: 128 Stat. 3531
+  action: codified
+  what: 'Made the Defense Department Leahy law permanent as 10 U.S.C. 2249e: no Defense training, equipment,
+    or other assistance to a foreign security unit if the Secretary has credible information that it committed
+    a gross violation of human rights.'
+- statute: leahy-laws
+  law: National Defense Authorization Act for Fiscal Year 2017
+  public_law: 114-328
+  date: '2016-12-23'
+  section: 1241(l)
+  stat: 130 Stat. 2509
+  action: amended
+  what: Moved the Defense Department Leahy law into the new security cooperation chapter as 10 U.S.C.
+    362 and amended it.
+- statute: leahy-laws
+  law: Consolidated Appropriations Act, 2022
+  public_law: 117-103
+  date: '2022-03-15'
+  section: 7035(b)(6)
+  stat: 136 Stat. 629
+  action: amended
+  what: Reached aid whose final users are not known in advance. The State Department must give the government
+    a list of barred units, and the government must agree in writing to keep the aid from them.
+- statute: pepfar-2003
+  law: Further Consolidated Appropriations Act, 2024
+  public_law: 118-47
+  date: '2024-03-23'
+  section: '7072'
+  stat: 138 Stat. 852
+  action: extended
+  what: Extended the act's time-limited requirements, among them the Inspectors General's coordinated
+    oversight plans (22 U.S.C. 7611) and terms of U.S. participation in the Global Fund (22 U.S.C. 7622),
+    through March 25, 2025. Congress did not extend them again, and they lapsed.
+- statute: state-auth-2026
+  law: National Defense Authorization Act for Fiscal Year 2026
+  public_law: 119-60
+  date: '2025-12-18'
+  section: 5001-5608
+  stat: 139 Stat. 1560
+  action: enacted
+  what: Enacted the Department of State Authorization Act for Fiscal Year 2026 as Division E. It wrote
+    the Department's senior officers and bureaus into law, and it requires notice to Congress before a
+    bureau's jurisdiction changes or staff at certain posts are cut deeply.
+- statute: state-basic-1956
+  law: Foreign Missions Act
+  public_law: 97-241
+  date: '1982-08-24'
+  section: '202'
+  stat: 96 Stat. 282
+  action: amended
+  what: Added Title II, which lets the Secretary regulate foreign embassies and consulates in the United
+    States, including what property they acquire, with an eye to how the other country treats U.S. missions.
+- statute: state-basic-1956
+  law: 1984 Act to Combat International Terrorism
+  public_law: 98-533
+  date: '1984-10-19'
+  section: '102'
+  stat: 98 Stat. 2708
+  action: amended
+  what: Created the State Department's rewards for information about terrorism, now section 36 and known
+    as Rewards for Justice.
+- statute: state-basic-1956
+  law: Foreign Relations Authorization Act, Fiscal Years 1994 and 1995
+  public_law: 103-236
+  date: '1994-04-30'
+  section: '161'
+  stat: 108 Stat. 402
+  action: amended
+  what: Rewrote section 1 as the department's organization chart in law. It vested nearly all of the department's
+    authorities in the Secretary, who may delegate them, and capped the number of under secretaries and
+    assistant secretaries.
+- statute: state-basic-1956
+  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+  public_law: 117-263
+  date: '2022-12-23'
+  section: '9502'
+  stat: 136 Stat. 3898
+  action: amended
+  what: Created the Bureau of Cyberspace and Digital Policy, headed by a Senate-confirmed official with
+    the rank of ambassador, to lead U.S. cyber diplomacy.
+- statute: state-basic-1956
+  by: farra-1998
+  action: amended
+  what: Restructured the State Department to absorb the Arms Control and Disarmament Agency and the U.S.
+    Information Agency.
+- statute: state-basic-1956
+  by: state-auth-2026
+  section: 5111-5162
+  stat: 139 Stat. 1562
+  action: amended
+  what: 'Wrote the Department''s senior structure into Sec. 1 (22 U.S.C. 2651a): the Under Secretaries
+    for Management and for Political Affairs, and assistant secretaries and bureaus for administration,
+    consular affairs, human resources, diplomatic technology, and each regional bureau.'
+- statute: unpa-1945
+  law: Act of October 10, 1949
+  public_law: 81-341
+  date: '1949-10-10'
+  section: '5'
+  stat: 63 Stat. 735
+  action: amended
+  what: 'Added section 7: at the United Nations'' request, the President may detail up to 1,000 members
+    of the armed forces as observers, guards, or other noncombatants, and lend supplies, for work to settle
+    disputes peacefully.'
+- statute: unpa-1945
+  law: Act of March 18, 1977
+  public_law: 95-12
+  date: '1977-03-18'
+  section: '1'
+  stat: 91 Stat. 22
+  action: amended
+  what: Let the President enforce United Nations sanctions on Southern Rhodesia despite any other law,
+    ending imports of Rhodesian chrome that Congress had allowed since 1971.
+- statute: unpa-1945
+  law: Admiral James W. Nance and Meg Donovan Foreign Relations Authorization Act, Fiscal Years 2000 and
+    2001
+  public_law: 106-113
+  date: '1999-11-29'
+  section: 723-724
+  stat: 113 Stat. 1501A-463
+  action: amended
+  what: Added section 10, which requires the President to seek repayment from the United Nations for U.S.
+    support to its peacekeeping operations, and expanded reports to Congress on peacekeeping.
+- statute: unpa-1945
+  law: Foreign Relations Authorization Act, Fiscal Year 2003
+  public_law: 107-228
+  date: '2002-09-30'
+  section: '403'
+  stat: 116 Stat. 1389
+  action: amended
+  what: Added section 11, which caps the U.S. share of the United Nations' regular budget at 22 percent.
+- statute: unpa-1945
+  law: Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010
+  public_law: 111-195
+  date: '2010-07-01'
+  section: '107'
+  stat: 124 Stat. 1337
+  action: amended
+  what: Raised the criminal penalties for violating sanctions orders issued under section 5 to fines of
+    up to $1 million and up to 20 years in prison, from $10,000 and 10 years.
+- statute: unpa-1945
+  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+  public_law: 117-263
+  date: '2022-12-23'
+  section: '9703'
+  stat: 136 Stat. 3914
+  action: amended
+  what: Added section 12, which bars using peacekeeping funds under the act for any operation the Security
+    Council has not expressly authorized.

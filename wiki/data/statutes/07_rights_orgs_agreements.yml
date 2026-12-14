@@ -1,0 +1,126 @@
+# Human rights and democracy; international organizations; treaties and international
+# agreements. Schema in CLAUDE_README.md.
+
+- id: leahy-laws
+  title: Leahy Laws
+  short: Leahy Laws
+  year: 1997
+  topics: [human-rights, security-assistance]
+  layer: provision
+  usc: "22 U.S.C. 2378d; 10 U.S.C. 362"
+  usc_path: "22/2378d"
+  status: in-force
+  status_note: >-
+    In force. The State Department version is Section 620M of the Foreign Assistance Act; the
+    Defense Department version was made permanent in Title 10 in 2014.
+  summary: >-
+    Two parallel provisions that bar U.S. assistance to any unit of a foreign security force when
+    there is credible information that the unit committed a gross violation of human rights.
+    They began as an appropriations rider sponsored by Senator Patrick Leahy.
+  provisions:
+    - "22 U.S.C. 2378d: no assistance under the Foreign Assistance Act or Arms Export Control Act to a tainted unit."
+    - "10 U.S.C. 362: no Defense Department training, equipment, or other assistance to a tainted unit."
+    - "Assistance can resume if the foreign government is taking effective steps to bring those responsible to justice."
+    - "Requires a vetting process and, for the State Department law, notice to the foreign government."
+  significance: >-
+    They operate at the level of the unit, which lets the United States keep working with a
+    country while excluding specific battalions. They constrain assistance under the
+    [[faa-1961]] and the [[aeca-1976]], as well as Defense Department programs under Title 10.
+    The [[human-rights-reports]] are one source of the information vetting relies on.
+    Consistency of application across recipients is the usual criticism.
+  tags: [human rights, security assistance, vetting, conditionality]
+
+- id: human-rights-reports
+  title: "Country Reports on Human Rights Practices (Foreign Assistance Act secs. 116(d) and 502B(b))"
+  short: Human rights reports
+  year: 1974
+  enacted: "1974-12-30"
+  topics: [human-rights]
+  layer: provision
+  stat: "88 Stat. 1815"
+  usc: "22 U.S.C. 2151n(d), 2304(b)"
+  usc_path: "22/2304"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. Sec. 502B was added to the Foreign Assistance Act in 1974 (Pub. L. 93-559, sec.
+    46) and Sec. 116 in 1975 (Pub. L. 94-161, sec. 310); both have been amended many times to
+    add subjects the reports must cover.
+  summary: >-
+    Require the Secretary of State to send Congress, by February 25 each year, a full report on
+    human rights in every country that receives U.S. development aid and in every other UN
+    member state, and a report on the practices of each proposed security assistance recipient.
+    The reports are the factual basis for the human rights conditions on aid and arms sales.
+  provisions:
+    - "Sec. 116(d) (22 U.S.C. 2151n(d)): an annual report, by February 25, to the Speaker of the House and the Senate Foreign Relations Committee, on human rights in countries that receive development assistance and in all other UN member states not otherwise covered."
+    - "Sec. 502B(b) (22 U.S.C. 2304(b)): a report on the practices of each country proposed for security assistance, sent with the security assistance budget materials."
+    - "Sec. 502B(b) requires the report to be prepared with the assistance of the Assistant Secretary of State for Democracy, Human Rights, and Labor and the Ambassador at Large for International Religious Freedom."
+    - "Secs. 116(a) and 502B(a): no development or security assistance to a government that engages in a consistent pattern of gross violations of internationally recognized human rights, with exceptions."
+  significance: >-
+    They are sections of the [[faa-1961]]. Congress, courts, immigration judges, and other
+    governments draw on them, and they feed the vetting under the [[leahy-laws]], arms sale decisions under the
+    [[aeca-1976]], and designations under the [[glomag-2016]].
+  tags: [human rights, reporting, State Department, conditionality]
+
+- id: unpa-1945
+  title: United Nations Participation Act of 1945
+  short: UN Participation Act
+  year: 1945
+  enacted: "1945-12-20"
+  topics: [multilateral, sanctions]
+  layer: framework
+  public_law: "79-264"
+  stat: "59 Stat. 619"
+  usc: "22 U.S.C. 287-287e"
+  usc_path: "22/287"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. U.S. contributions to the UN and to UN peacekeeping are paid from accounts in the
+    annual State-foreign operations act; the Rescissions Act of 2025 cancelled part of those
+    balances.
+  summary: >-
+    Governs U.S. participation in the United Nations: how the U.S. representative and other
+    delegates are appointed, how the United States carries out Security Council decisions, and
+    the terms on which U.S. forces may be made available to the Council.
+  provisions:
+    - "Sec. 2 (22 U.S.C. 287): the President appoints the U.S. representative to the UN, with the rank of ambassador, with the Senate's advice and consent."
+    - "Sec. 5 (22 U.S.C. 287c): the President may carry out Security Council measures not involving armed force, such as sanctions, with criminal penalties for violations."
+    - "Sec. 6 (22 U.S.C. 287d): agreements to place forces at the Council's disposal under Article 43 of the Charter require approval by Congress. No such agreement has ever been concluded."
+    - "Sec. 7 (added 1949): allows detail of up to 1,000 personnel to UN activities in noncombatant roles."
+  significance: >-
+    It is the main statute for U.S. membership in the UN system. Section 5 is a sanctions
+    authority that operates next to [[ieepa-1977]]. Contributions under it are funded in the
+    [[sfops-approps-annual|State-foreign operations act]] and were among the balances cut by the
+    [[rescissions-2025]].
+  tags: [United Nations, Security Council, sanctions, international organizations]
+
+- id: case-zablocki-1972
+  title: Case-Zablocki Act
+  short: Case-Zablocki Act
+  year: 1972
+  enacted: "1972-08-22"
+  topics: [agreements]
+  layer: provision
+  public_law: "92-403"
+  stat: "86 Stat. 619"
+  usc: "1 U.S.C. 112b"
+  usc_path: "1/112b"
+  status: in-force
+  status_note: >-
+    In force, substantially rewritten by section 5947 of the FY2023 National Defense
+    Authorization Act (Pub. L. 117-263).
+  summary: >-
+    Requires the Secretary of State to send Congress the text of international agreements other
+    than treaties. It was a response to secret executive agreements, including basing and
+    security commitments, discovered in the late 1960s.
+  provisions:
+    - "Transmission of executive agreements to Congress, originally within 60 days of entry into force."
+    - "Classified agreements go to the foreign relations committees under an injunction of secrecy."
+    - "2022 amendments: monthly reporting, public posting of texts, a statement of the legal authority for each agreement, and coverage of certain non-binding instruments."
+  significance: >-
+    It is the main transparency check on executive agreements, which far outnumber treaties made
+    with the Senate's consent under the [[constitution-foreign-affairs|Treaty Clause]]. It
+    belongs with the War Powers Resolution and the National Emergencies Act as part of the 1970s
+    effort to restore congressional visibility into foreign commitments.
+  tags: [executive agreements, treaties, transparency, congressional oversight]

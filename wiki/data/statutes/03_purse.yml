@@ -1,0 +1,142 @@
+# The power of the purse: the annual State-foreign operations act, the Impoundment Control
+# Act, and the 2025 rescission law. Schema in CLAUDE_README.md. No dollar amounts for
+# programs (D-011 in the national security wiki); statutory caps and thresholds are fine.
+
+- id: sfops-approps-annual
+  title: State, Foreign Operations, and Related Programs Appropriations Act (annual series)
+  short: State-foreign ops appropriations
+  year: 1961
+  topics: [purse, development, security-assistance]
+  layer: authorizing
+  public_law: "119-75"
+  stat: "140 Stat. 513"
+  usc_titles: [22]
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    The most recent full-year act is for fiscal year 2026, enacted as Division F of Pub. L.
+    119-75 under the House's name for the bill, the National Security, Department of State,
+    and Related Programs Appropriations Act, 2026. Fiscal year 2027 began under the continuing
+    resolution in Pub. L. 119-103, which ran through December 11, 2026. On December 11 the
+    Senate passed a further stopgap, already passed by the House, to continue funding through
+    March 19, 2027; it had not been reported signed when this entry was checked. Check current
+    status.
+  summary: >-
+    The annual law that funds the State Department and foreign assistance, including
+    development aid, global health, humanitarian aid, contributions to international
+    organizations, and security assistance. Its general provisions, numbered from Sec. 7001,
+    carry many of the standing conditions on foreign aid. Foreign assistance has had its own
+    annual appropriation since the first one under the [[faa-1961]], the Foreign Assistance and
+    Related Agencies Appropriation Act, 1962 (Pub. L. 87-329).
+  provisions:
+    - "Title I: Department of State and related programs. Title II: administration of foreign assistance. Title III: bilateral economic assistance, including Development Assistance, Global Health Programs, International Disaster Assistance, the Economic Support Fund, and Migration and Refugee Assistance."
+    - "Title IV: international security assistance, including International Military Education and Training, the Foreign Military Financing Program, and Peacekeeping Operations."
+    - "Titles V and VI: multilateral assistance, and export and investment assistance."
+    - "Title VII general provisions: notification of the Appropriations Committees 15 days before obligating funds beyond justified amounts, the coup restriction in Sec. 7008, and country-specific conditions."
+  significance: >-
+    Much foreign policy is made here rather than in authorizing law. Congress has not enacted a
+    comprehensive foreign assistance authorization in decades, so the annual act, through its
+    accounts, earmarks, notification rules, and conditions, is the main way it shapes aid. The
+    [[leahy-laws]] began as a rider to this act. Its accounts pay for the
+    [[millennium-challenge-2003|Millennium Challenge Corporation]], [[pepfar-2003|PEPFAR]],
+    [[mraa-1962|refugee assistance]], and [[unpa-1945|UN contributions]]. Funds it provides can
+    be cancelled only as the [[impoundment-1974]] allows, as in the [[rescissions-2025]]. For
+    staff, the act's general provisions and the joint explanatory statement are usually the
+    controlling text for how a program may be run in a given year.
+  tags: [appropriations, foreign assistance, legislative vehicle, annual, power of the purse]
+  sources:
+    - label: "GovInfo, Pub. L. 119-75 (Division F is the FY2026 act)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/75"
+    - label: "GovInfo, Pub. L. 87-329 (Foreign Assistance and Related Agencies Appropriation Act, 1962), 75 Stat. 717"
+      url: "https://www.govinfo.gov/link/statute/75/717"
+    - label: "CRS R48624, Department of State, Foreign Operations, and Related Programs: FY2026 Budget and Appropriations"
+      url: "https://www.congress.gov/crs-product/R48624"
+    - label: "Government Executive, Stopgap funding bill to avert government shutdown clears early Senate vote (December 2026)"
+      url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+
+- id: impoundment-1974
+  title: Impoundment Control Act of 1974
+  short: Impoundment Control Act
+  year: 1974
+  enacted: "1974-07-12"
+  topics: [purse]
+  layer: framework
+  public_law: "93-344"
+  stat: "88 Stat. 332"
+  usc: "2 U.S.C. 681-688"
+  usc_path: "2/683"
+  checked: "2026-12-09"
+  status: in-force
+  status_note: >-
+    In force and contested. In July 2025 Congress enacted a rescission bill the President
+    proposed under the act (Rescissions Act of 2025, Pub. L. 119-28), which cancelled foreign
+    assistance and other funds. In August 2025 the President proposed rescinding further foreign
+    assistance funds so late in the fiscal year that they would expire before the 45-day period
+    ran out, a so-called pocket rescission. GAO has said the act does not permit this; in
+    September 2025 the Supreme Court, on an emergency application (No. 25A269), allowed the funds
+    to be withheld while litigation continued, without deciding whether pocket rescissions are
+    lawful. In September 2026 the President sent a second pocket rescission, and GAO again said
+    it was unlawful. Check current status.
+  summary: >-
+    Title X of the Congressional Budget and Impoundment Control Act of 1974. It requires the
+    President to spend appropriated funds unless Congress agrees otherwise. A proposal to cancel
+    funds (a rescission) must go to Congress, and the funds must be released if Congress does
+    not pass a rescission bill within 45 days of continuous session; delays (deferrals) are
+    allowed only for limited reasons and not past the end of the fiscal year.
+  provisions:
+    - "Sec. 1001: the act does not concede or assert the constitutional powers of either branch."
+    - "Sec. 1012: special message proposing a rescission; funds must be made available unless Congress completes a rescission bill within 45 days."
+    - "Sec. 1013: deferrals only for contingencies, savings from efficiency, or as specifically provided by law, and not beyond the fiscal year."
+    - "Secs. 1014-1015: reports to Congress and the Comptroller General, who reports impoundments the President has not."
+    - "Sec. 1016: the Comptroller General may sue to release withheld funds after notice to Congress."
+  significance: >-
+    Passed after the Nixon administration withheld billions in appropriated funds, the act is the
+    main statutory check on the executive declining to spend. It works alongside the
+    apportionment rules of the Antideficiency Act: reserves set aside in apportionment must be
+    reported under this act. Its procedures have become central again since 2025, especially for
+    foreign assistance funded in the [[sfops-approps-annual|State-foreign operations act]]: the
+    pause in [[eo-14169]] was to be enforced through apportionment, and the
+    [[rescissions-2025]] was passed under Sec. 1012.
+  tags: [appropriations, impoundment, rescission, GAO, separation of powers, power of the purse]
+  sources:
+    - label: "Supreme Court docket No. 25A269, Department of State v. AIDS Vaccine Advocacy Coalition"
+      url: "https://www.supremecourt.gov/docket/docketfiles/html/public/25A269.html"
+    - label: "GAO WatchBlog, 'What Is a Pocket Rescission and Is It Legal?'"
+      url: "https://www.gao.gov/blog/what-pocket-rescission-and-it-legal"
+    - label: "The Hill, GAO reasserts pocket rescissions' illegality (September 2026)"
+      url: "https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful/"
+
+- id: rescissions-2025
+  title: Rescissions Act of 2025
+  short: Rescissions Act of 2025
+  year: 2025
+  enacted: "2025-07-24"
+  topics: [purse, development]
+  layer: authorizing
+  public_law: "119-28"
+  stat: "139 Stat. 467"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. Its rescissions took effect on enactment, July 24, 2025; the act does nothing
+    further.
+  summary: >-
+    Cancelled unobligated foreign assistance and international organization funds, and the
+    Corporation for Public Broadcasting's advance appropriations, that the President had
+    proposed to rescind in a special message of June 3, 2025 under Sec. 1012 of the
+    [[impoundment-1974]].
+  provisions:
+    - "Sec. 2(a): the rescissions take effect on enactment, under the President's special message of June 3, 2025."
+    - "Sec. 2(b)(1)-(4): contributions to international organizations and to international peacekeeping activities, from the FY2024 State-foreign operations act and the FY2025 full-year continuing resolution."
+    - "Sec. 2(b)(5)-(18): bilateral economic assistance from the FY2025 continuing resolution, including Global Health Programs, Migration and Refugee Assistance, Development Assistance, the Economic Support Fund, International Disaster Assistance, and USAID operating expenses."
+    - "Provisos protect HIV/AIDS, tuberculosis, malaria, nutrition, and maternal and child health funds in Global Health Programs; aid to Jordan and Egypt; the Countering PRC Influence Fund; Feed the Future Innovation Labs; and commodity food aid under Food for Peace and McGovern-Dole."
+    - "Sec. 2(b)(19)-(20): the U.S. Institute of Peace, and the Corporation for Public Broadcasting's funds for fiscal years 2026 and 2027."
+  significance: >-
+    It shows the rescission route working as the [[impoundment-1974]] intends: the President
+    proposes, and the funds are cancelled only because Congress passes a bill. It reduced
+    balances in [[sfops-approps-annual|State-foreign operations]] accounts that carry out the
+    [[faa-1961]], the [[mraa-1962]], and [[unpa-1945|UN contributions]], while protecting the
+    HIV/AIDS funds that pay for [[pepfar-2003|PEPFAR]] and the commodity aid of the
+    [[food-for-peace-1954]]. The later proposals of 2025 and 2026 to cancel funds by letting
+    them expire, called pocket rescissions, did not go through a bill.
+  tags: [rescission, appropriations, foreign assistance, impoundment, power of the purse]

@@ -1,0 +1,118 @@
+# Development assistance: the Foreign Assistance Act, the Millennium Challenge Corporation, and
+# development finance. Schema in CLAUDE_README.md.
+
+- id: faa-1961
+  title: Foreign Assistance Act of 1961
+  short: Foreign Assistance Act
+  year: 1961
+  enacted: "1961-09-04"
+  topics: [development, security-assistance, human-rights]
+  layer: framework
+  public_law: "87-195"
+  stat: "75 Stat. 424"
+  usc: "22 U.S.C. 2151 et seq."
+  usc_path: "22/2151"
+  status: in-force
+  status_note: >-
+    In force. It has not had a comprehensive reauthorization since 1985, so foreign aid policy
+    is mostly set through annual appropriations acts.
+  summary: >-
+    The basic law of U.S. foreign aid. It separated economic from military assistance, set the
+    purposes and conditions of each, and led President Kennedy to create the U.S. Agency for
+    International Development by executive order two months later.
+  provisions:
+    - "Part I: development assistance, including health, education, democracy, and disaster relief authorities."
+    - "Part II: security assistance, including the Economic Support Fund, military education and training, peacekeeping, and Section 506 drawdown authority."
+    - "Secs. 116 and 502B: human rights conditions on economic and security assistance, and the annual human rights reports."
+    - "Sec. 620 and following: country and conduct restrictions, including the Cuba embargo authority in Sec. 620(a) and the Leahy law in Sec. 620M."
+    - "Sec. 634A: advance notice to Congress before funds are reprogrammed."
+  significance: >-
+    Most later aid law is written as an amendment or companion to this act. The [[leahy-laws]]
+    and the [[human-rights-reports]] are sections of it, its military sales side became the
+    [[aeca-1976]], and the [[pepfar-2003]] added its HIV/AIDS, tuberculosis, and malaria
+    sections. The investment agency it gained in 1969, the Overseas Private Investment
+    Corporation, was merged into a new agency by the [[build-act-2018]]. Programs under it are
+    paid for in the [[sfops-approps-annual|annual State-foreign operations act]]. Its age and
+    accumulated amendments are a common argument for rewriting it.
+  tags: [foreign aid, USAID, security assistance, human rights, development]
+
+- id: millennium-challenge-2003
+  title: Millennium Challenge Act of 2003
+  short: Millennium Challenge Act
+  year: 2004
+  enacted: "2004-01-23"
+  topics: [development]
+  layer: authorizing
+  public_law: "108-199"
+  stat: "118 Stat. 211"
+  usc: "22 U.S.C. 7701 et seq."
+  usc_path: "22/7701"
+  checked: "2026-12-09"
+  status: in-force
+  status_note: >-
+    In force. The Millennium Challenge Corporation continues to operate. A 2025 review of
+    foreign assistance slated more than half of its programs for cancellation. It has signed 50
+    compacts in 33 countries since it was created. Check current status of the agency and its
+    compacts.
+  summary: >-
+    Created the Millennium Challenge Corporation, a small government corporation that gives
+    large, multi-year grants to poor countries that pass a scorecard of governance, economic
+    freedom, and social investment indicators. It was enacted as Title VI of Division D of the
+    Consolidated Appropriations Act, 2004.
+  provisions:
+    - "Eligibility determined by a board using published third-party indicators."
+    - "Compacts of up to five years negotiated with and implemented by the partner country."
+    - "Threshold programs for countries that fall just short of eligibility."
+  significance: >-
+    It was designed as an alternative to the model in the [[faa-1961]]: selective, country-led,
+    and insulated from short-term foreign policy uses of aid. It is the standard example in
+    debates about aid selectivity. Its funds come from the
+    [[sfops-approps-annual|State-foreign operations act]].
+  tags: [foreign aid, development, governance indicators, selectivity]
+  sources:
+    - label: "CRS IF12850, Millennium Challenge Corporation (updated September 2026)"
+      url: "https://www.congress.gov/crs-product/IF12850"
+    - label: "Devex, Millennium Challenge Corporation will survive, but half its programs won't (July 2025)"
+      url: "https://www.devex.com/news/millennium-challenge-corporation-will-survive-but-half-its-programs-won-t-110602"
+
+- id: build-act-2018
+  title: Better Utilization of Investments Leading to Development Act of 2018 (BUILD Act)
+  short: BUILD Act
+  year: 2018
+  enacted: "2018-10-05"
+  topics: [development]
+  layer: authorizing
+  public_law: "115-254"
+  stat: "132 Stat. 3485"
+  usc: "22 U.S.C. 9601 et seq."
+  usc_path: "22/9601"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. The DFC Modernization and Reauthorization Act of 2025, enacted in the FY2026
+    defense authorization (Pub. L. 119-60, title LXXXVII of division H), extended the
+    Corporation's authorities, which were due to end seven years after enactment, to December
+    31, 2031 (sec. 8744), and added rules on investing in higher-income countries and in
+    countries of concern.
+  summary: >-
+    Division F of the FAA Reauthorization Act of 2018, a Federal Aviation Administration bill.
+    It created the U.S. International
+    Development Finance Corporation (DFC), a wholly owned government corporation that took over
+    the Overseas Private Investment Corporation and certain USAID functions, and it gave the new
+    agency authority to make equity investments as well as loans, guaranties, and insurance.
+  provisions:
+    - "Sec. 1402 (22 U.S.C. 9601): definitions; the 2025 act added categories of countries by income and a list of countries of concern."
+    - "Sec. 1412 (22 U.S.C. 9612): establishes the Corporation in the executive branch."
+    - "Sec. 1421 (22 U.S.C. 9621): loans and guaranties, equity investments, insurance and reinsurance, and technical assistance."
+    - "Sec. 1424 (22 U.S.C. 9624): the Corporation's authorities terminate on December 31, 2031."
+    - "Title VI (22 U.S.C. 9681 and following): transfer of OPIC and USAID functions to the Corporation, and repeal of OPIC's title of the Foreign Assistance Act."
+  significance: >-
+    It moved U.S. development finance toward taking equity stakes and working at larger scale;
+    supporters presented it as an alternative to state-directed lending by China and other
+    governments. It works beside grant aid under the [[faa-1961]] and the
+    [[millennium-challenge-2003]]. Because it sunsets, its renewal is a recurring decision for
+    the foreign affairs committees.
+  tags: [development finance, DFC, OPIC, equity, sunset]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 9624 (Termination), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s9624/"

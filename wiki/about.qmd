@@ -1,0 +1,94 @@
+---
+title: "About this wiki"
+subtitle: "Who it is for, what it covers, how entries are organized and checked, and how to report an error or cite it."
+---
+
+## Who it is for
+
+The wiki is open to anyone who wants a guide to the laws behind U.S. diplomacy and foreign assistance, and it is written with congressional staff, interns, and newcomers in mind. Statute pages are written for practitioners: the bottom line first, citations precise enough to draft from, and contested questions described without taking a side. The glossary defines the terms of art.
+
+## What it covers
+
+The federal statutes that most shape U.S. diplomacy, foreign aid, sanctions, arms transfers, and participation in international organizations, and the appropriations that fund them. The [home page](index.qmd#what-this-guide-covers) describes the ten topics and links to the laws in each. A law can sit under several topics; the first, its lead topic, sets its color.
+
+This is a first edition. It has 22 statutes and one executive order, chosen as the core of the field; other laws, court cases, and a study guide are to follow. Some entries are single provisions rather than whole acts, where the provision matters more than the act that carried it, such as the Leahy laws and the human rights reports. Entries do not track dollar amounts for programs.
+
+It has a companion, [U.S. National Security Legislation](https://rickmorgan2.github.io/NatSecLaw/), on war powers, intelligence, defense organization, and the annual defense authorization. Laws that both cover, such as the Foreign Assistance Act, the Arms Export Control Act, and the State-foreign operations appropriations, have an entry in each, written for each wiki's readers. [How foreign aid money moves](aid-money.qmd) follows aid from the budget request to a payment overseas, and [Who's who](whos-who.qmd) covers the committees and agencies that recur across the wiki.
+
+## Reading a statute page
+
+Each page has the same parts. A bar under the title gives the law's lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. GovInfo's copies of laws from before 1995 are scanned pages, marked "scan", so most laws also have a link to text that is easier to read. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for a few laws, what the President said on signing it; the main changes by later laws, each with the changing law and section and what it did (GovInfo's notes after each section of the U.S. Code list every amendment); on a law that changed others, the changes it made; where it sits (topics, layer, what it builds on, code title, era, who is involved); its connections to other entries; its own knowledge graph of those connections, with a link into the full graph; and its other sources.
+
+A repealed or superseded law's page names the law that repealed or superseded it, in the notice at the top. Links to repealed and superseded statutes are marked with a dagger (†). Terms with a dotted underline show a definition when you hover over or tap them; all of them are in the [glossary](study/glossary.qmd).
+
+## Layers
+
+Every statute is placed in one layer, from the Constitution down to a single code section. Layer assignments are editorial judgments, not legal categories.
+
+| Layer | Meaning |
+|---|---|
+| Constitution | The grants and limits every statute draws on. |
+| Framework statute | A standing law that creates an institution or a general procedure other laws plug into. |
+| Specific authorization | A law aimed at a particular program, country, or problem, usually working through a framework statute. The annual appropriations series is listed here. |
+| Targeted provision | A single section that grants a narrow authority, imposes a condition, or requires a report. |
+| Executive order | A President's written direction for using powers the Constitution or a statute grants. A later President can change or revoke it. |
+| Code title overview | The subject shelf where enacted law is filed. |
+
+## Orders and signing statements
+
+An executive order directs the executive branch; it is not a statute. Every order rests on powers that the Constitution or a statute already grants, so orders depend on the laws, not the other way around. An order cannot override a statute, and a later President can change or revoke it without Congress. This wiki gives a page only to orders that changed how one of its laws is used, such as [Executive Order 14169](statutes/eo-14169.qmd) on the 2025 foreign aid pause.
+
+A signing statement is what a President writes on signing a bill. It is not law and cannot change the act, but it shows which provisions the President thinks intrude on presidential power and may read narrowly. Statements that speak to a law here are quoted on its page.
+
+## Status labels
+
+| Status | Meaning |
+|---|---|
+| In force | The statute is current law. It may have been amended. |
+| Partly expired | Core provisions are current, but significant authorities have lapsed or depend on short extensions. |
+| Lapsed | The central authority expired, or a funding limit applied only to past appropriations. |
+| Repealed | Congress repealed the statute. |
+| Superseded | A later statute replaced it. |
+
+## Relationship types
+
+Connections between entries are directional and use a fixed vocabulary.
+
+| Relationship | Meaning |
+|---|---|
+| amends | The first statute changed the text of the second. |
+| repeals | The first statute repealed the second, in whole or in part. |
+| succeeds | The first statute took over the role of the second. |
+| relies on | The first statute operates through authority or machinery in the second. |
+| constrains | The first statute limits how the second may be used. |
+| enacted in | The first statute was passed as part of the second. |
+| part of | The first entry is a section within the second act. |
+| funded through | The first entry's program is paid for by the second, an appropriations act. |
+| related to | A thematic or historical link without a direct legal dependency. |
+| ruled on | A court case decided a question about the statute. |
+
+Amends, relies on, enacted in, succeeds, part of, and funded through count as dependencies: they make up a statute's "builds on" and "built upon by" lists.
+
+## How this was made
+
+I researched and wrote this wiki with the help of Claude, an AI model made by Anthropic, which drafted much of the text and code under my direction. I chose what to cover and how, and I am responsible for the result. All errors remain mine.
+
+*Rick Morgan*
+
+## Accuracy and limits
+
+Each statute page shows when it was last checked. Entries carried over from the national security wiki were checked there against GovInfo between November 10 and December 10, 2026. The entries new to this wiki were checked on December 11, 2026 against the current U.S. Code from the Office of the Law Revision Counsel (current through Pub. L. 119-120), the first pages of the laws in the Statutes at Large on GovInfo, the enacted text of recent public laws, and the Federal Register. Other details were written from reference knowledge and have not each been checked against the primary text.
+
+Laws whose status was changing were last rechecked on December 11, 2026. Their status notes end with "Check current status," cite their sources, which for recent events include news reports, the Congressional Research Service, and KFF, and are collected on [Laws in flux](in-flux.qmd).
+
+Treat the wiki as a map for finding and relating the law. Before citing a provision in a memo, letter, or bill, confirm it in the official text linked on each page. This is a reference tool and not legal advice.
+
+## Corrections
+
+To report an error or suggest an addition, open an issue on the project's [GitHub page](https://github.com/rickmorgan2/foreign-affairs-wiki/issues). Corrections that point to an official source are the easiest to act on.
+
+## License
+
+The text of this wiki is © 2026 Rick Morgan and licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The code that builds the site is under the [MIT License](https://github.com/rickmorgan2/foreign-affairs-wiki/blob/main/LICENSE).
+
+The statutes and other U.S. government works the wiki summarizes and links to are in the public domain; the license covers only the wiki's own writing and arrangement.
