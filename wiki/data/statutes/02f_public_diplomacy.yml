@@ -1,0 +1,177 @@
+# Public diplomacy, exchanges, and international broadcasting (coverage plan batch 5, D-008).
+# Checked on December 14, 2026 against the Statutes at Large on GovInfo (62 Stat. 6, 75 Stat.
+# 527, 108 Stat. 432, read with pdftotext), the current U.S. Code at uscode.house.gov (through
+# Pub. L. 119-120), and the Federal Register for Executive Order 14238. smith-mundt-1948 is
+# shared with the national security wiki (D-003). Schema in CLAUDE_README.md.
+
+- id: smith-mundt-1948
+  title: U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)
+  short: Smith-Mundt Act
+  year: 1948
+  enacted: "1948-01-27"
+  topics: [state-dept]
+  layer: framework
+  public_law: "80-402"
+  stat: "62 Stat. 6"
+  usc: "22 U.S.C. 1431 et seq."
+  usc_path: "22/1431"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended by the Smith-Mundt Modernization Act of 2012 (FY2013 National Defense
+    Authorization Act, section 1078).
+  summary: >-
+    The legal foundation of U.S. public diplomacy. It authorized the government to promote a
+    better understanding of the United States in other countries through an information
+    service abroad and through exchanges of persons, knowledge, and skills. Its information
+    programs are now run by the State Department and the U.S. Agency for Global Media.
+  provisions:
+    - "Sec. 2 (22 U.S.C. 1431): the objectives are to promote a better understanding of the United States in other countries and to increase mutual understanding between Americans and the people of other countries."
+    - "Sec. 501(a) (22 U.S.C. 1461(a)): the Secretary of State and the international broadcasting agency may prepare and disseminate information about the United States for foreign audiences abroad, through press, publications, radio, film, the Internet, social media, and other means."
+    - "Sec. 501(b): material disseminated abroad may be made available in the United States on request and at cost; until 2013 the act barred its dissemination at home."
+  significance: >-
+    It draws the line between informing foreign publics and propagandizing Americans. The
+    [[fraa-1972]] wrote the domestic dissemination ban and the [[fraa-1985]] tightened it;
+    the 2012 modernization opened the material to domestic requests. The agency that long
+    ran these programs, the U.S. Information Agency, was folded into the State Department by
+    the [[farra-1998]].
+  tags: [public diplomacy, information programs, exchanges, propaganda]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 1461, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s1461/"
+
+- id: fulbright-hays-1961
+  title: Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays Act)
+  short: Fulbright-Hays Act
+  year: 1961
+  enacted: "1961-09-21"
+  topics: [state-dept]
+  layer: framework
+  public_law: "87-256"
+  stat: "75 Stat. 527"
+  usc: "22 U.S.C. 2451 et seq."
+  usc_path: "22/2451"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as amended.
+  summary: >-
+    The basic authority for U.S. government educational and cultural exchanges, including
+    the Fulbright program. It consolidated the earlier exchange authorities, including the
+    1946 Fulbright program and the exchange provisions of the Smith-Mundt Act, into one law.
+  provisions:
+    - "Sec. 101 (22 U.S.C. 2451): the purpose is to increase mutual understanding between the people of the United States and other countries by educational and cultural exchange."
+    - "Sec. 102 (22 U.S.C. 2452): the Director of the U.S. Information Agency, whose functions the [[farra-1998]] moved to the State Department, may provide by grant or contract for educational exchanges of students, trainees, teachers, and professors, and for cultural exchanges."
+    - "Sec. 106 (22 U.S.C. 2456): the J. William Fulbright Foreign Scholarship Board, twelve members appointed by the President, selects participants and supervises the exchange programs."
+    - "Sec. 111: repealed sec. 32(b)(2) of the Surplus Property Act of 1944, the 1946 Fulbright authority, and the exchange paragraph of the [[smith-mundt-1948]]."
+  significance: >-
+    The [[farra-1998]] moved these programs from the U.S. Information Agency to the State
+    Department. The [[fraa-1985]] kept them outside the ban on domestic activities that applied to the
+    agency's information programs.
+  tags: [exchanges, Fulbright, public diplomacy, education]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2451 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2451/"
+
+- id: intl-broadcasting-1994
+  title: United States International Broadcasting Act of 1994
+  short: International Broadcasting Act
+  year: 1994
+  enacted: "1994-04-30"
+  topics: [state-dept]
+  layer: framework
+  public_law: "103-236"
+  stat: "108 Stat. 432"
+  usc: "22 U.S.C. 6201 et seq."
+  usc_path: "22/6201"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. Executive Order 14238 of March 14, 2025 directed the U.S. Agency for
+    Global Media to reduce its statutory functions and personnel to the minimum presence and
+    function required by law. Check current status.
+  summary: >-
+    Title III of the [[fraa-1994]]. It consolidated U.S. government international
+    broadcasting, the Voice of America and the grantee networks such as Radio Free Europe/
+    Radio Liberty, under a Broadcasting Board of Governors, and set standards for it. Its agency is now the U.S. Agency for Global Media,
+    headed by a Chief Executive Officer.
+  provisions:
+    - "Sec. 303 (22 U.S.C. 6202): broadcasting must be consistent with U.S. foreign policy objectives, not duplicate private U.S. broadcasters or other democracies' government broadcasters, and meet the highest professional standards."
+    - "Sec. 304 (22 U.S.C. 6203): the U.S. Agency for Global Media continues to exist in the executive branch as an independent establishment under 5 U.S.C. 104; the 2016 defense authorization (Pub. L. 114-328, sec. 1288) replaced its Broadcasting Board of Governors with a Chief Executive Officer."
+    - "Sec. 305 (22 U.S.C. 6204): the Chief Executive Officer supervises all broadcasting under the act and the Cuba broadcasting acts, and may change the agency's name after 60 days' notice to Congress."
+  significance: >-
+    Under this authority the Broadcasting Board of Governors became the U.S. Agency for
+    Global Media, by notice effective August 22, 2018; the fiscal 2021 defense authorization
+    (Pub. L. 116-283) wrote the new name into the act. The [[farra-1998]] made the agency
+    independent of the U.S. Information Agency when that agency was abolished, and its
+    material may be made available at home under the [[smith-mundt-1948]].
+  tags: [international broadcasting, Voice of America, U.S. Agency for Global Media, public diplomacy]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 6203 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s6203/"
+    - label: "Federal Register, Executive Order 14238, Continuing the Reduction of the Federal Bureaucracy (90 FR 13043)"
+      url: "https://www.federalregister.gov/documents/2025/03/20/2025-04868/continuing-the-reduction-of-the-federal-bureaucracy"
+
+- id: gec-2016
+  title: Global Engagement Center (FY2017 National Defense Authorization Act, sec. 1287)
+  short: Global Engagement Center
+  year: 2016
+  enacted: "2016-12-23"
+  topics: [state-dept]
+  layer: provision
+  public_law: "114-328"
+  stat: "130 Stat. 2546"
+  usc: "22 U.S.C. 2656 note"
+  usc_path: "22/2656"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    Terminated. The provision ended the center eight years after enactment, on December 23,
+    2024, and the Law Revision Counsel lists it as terminated.
+  summary: >-
+    Established a Global Engagement Center in the State Department to direct, lead,
+    synchronize, integrate, and coordinate federal efforts to recognize, understand, expose,
+    and counter foreign state and non-state propaganda and disinformation aimed at the United
+    States and its allies and partners. An earlier Global Engagement Center, for
+    counterterrorism communications directed abroad, had been set up by Executive Order 13721
+    (2016).
+  provisions:
+    - "Sec. 1287: the center's mission to counter foreign state and non-state propaganda and disinformation, with termination eight years after enactment."
+    - "Amended by the FY2019 National Defense Authorization Act (Pub. L. 115-232, sec. 1284)."
+  significance: >-
+    It is an example of a State Department office created by statute and ended by a sunset
+    clause rather than by repeal or reorganization.
+  tags: [Global Engagement Center, disinformation, public diplomacy, sunset]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2656 notes (Global Engagement Center), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2656/"
+
+- id: eo-14238
+  title: "Executive Order 14238: Continuing the Reduction of the Federal Bureaucracy"
+  short: "EO 14238 (USAGM reduction)"
+  year: 2025
+  enacted: "2025-03-14"
+  topics: [state-dept]
+  layer: order
+  fr: "90 Fed. Reg. 13043"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force; it has not been revoked. Check current status.
+  summary: >-
+    Ordered the non-statutory components and functions of seven entities, including the U.S.
+    Agency for Global Media, eliminated to the maximum extent consistent with law, and their
+    statutory functions and personnel reduced to the minimum presence and function required
+    by law.
+  provisions:
+    - "Sec. 2(a)(ii): applies to the United States Agency for Global Media."
+    - "Sec. 2(b): within 7 days, each entity reports to the Director of OMB which of its functions are statutorily required."
+    - "Sec. 2(c): OMB and grant reviewers reject funding requests inconsistent with the order, to the extent consistent with law."
+    - "Sec. 3(b): to be implemented consistent with applicable law and subject to the availability of appropriations."
+  significance: >-
+    It cites the President's authority under the Constitution and the laws generally. Its
+    reach is set by what the [[intl-broadcasting-1994]] requires the agency to do, and the
+    funds involved were appropriated in the [[sfops-approps-annual|State-foreign operations
+    acts]].
+  tags: [U.S. Agency for Global Media, reorganization, executive order, international broadcasting]
+  sources:
+    - label: "Federal Register, 90 FR 13043 (March 20, 2025)"
+      url: "https://www.federalregister.gov/documents/2025/03/20/2025-04868/continuing-the-reduction-of-the-federal-bureaucracy"

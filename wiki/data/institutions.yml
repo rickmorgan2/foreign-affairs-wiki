@@ -93,7 +93,7 @@
     Conducts diplomacy, runs U.S. embassies and consulates, and since 2025 manages most of the
     foreign assistance USAID used to run. Its organization and authorities are set by the State
     Department Basic Authorities Act and its staff by the Foreign Service Act.
-  statutes: [foreign-affairs-dept-1789, state-basic-1956, fsa-1980, fraa-1972, state-auth-1974, fraa-1994, farra-1998, state-auth-2021, state-auth-2022, state-auth-2023, state-auth-2024, state-auth-2026, foreign-missions-1982, passport-act-1926, foreign-service-buildings-1926, acda-1961, diplomatic-security-1986, secca-1999, state-inspector-general, human-rights-reports, mraa-1962, pepfar-2003, aeca-1976]
+  statutes: [foreign-affairs-dept-1789, state-basic-1956, fsa-1980, smith-mundt-1948, fulbright-hays-1961, fraa-1972, state-auth-1974, fraa-1994, farra-1998, state-auth-2021, state-auth-2022, state-auth-2023, state-auth-2024, state-auth-2026, foreign-missions-1982, passport-act-1926, foreign-service-buildings-1926, acda-1961, diplomatic-security-1986, secca-1999, state-inspector-general, human-rights-reports, mraa-1962, pepfar-2003, aeca-1976]
   source: {label: "GovInfo, 22 U.S.C. 2651a", url: "https://www.govinfo.gov/link/uscode/22/2651a?link-type=html"}
 
 - id: usaid
@@ -150,3 +150,15 @@
     2025.
   statutes: [food-for-peace-1954, mcgovern-dole-2002, food-for-progress-1985, section-416b-1949, food-aid-local-procurement-2008, emerson-trust-1980]
   source: {label: "Foreign Agricultural Service", url: "https://www.fas.usda.gov"}
+
+- id: usagm
+  name: U.S. Agency for Global Media
+  short: USAGM
+  kind: executive
+  role: >-
+    The independent agency for U.S. government international broadcasting, including the
+    Voice of America and the grantee networks, headed by a Chief Executive Officer. It was the
+    Broadcasting Board of Governors until 2018. Executive Order 14238 (2025) directed it to cut
+    its functions and staff to the minimum the law requires.
+  statutes: [intl-broadcasting-1994, smith-mundt-1948, eo-14238, farra-1998]
+  source: {label: "Office of the Law Revision Counsel, 22 U.S.C. 6203", url: "https://uscode.house.gov/us/usc/119-120/t22/s6203/"}

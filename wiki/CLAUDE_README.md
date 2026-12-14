@@ -51,7 +51,7 @@ To change content, edit YAML or CSV and render. The statute entry schema, offici
 
 ## Shared laws (D-003)
 
-These entries also exist in the national security wiki, where their citations and change records were first verified: `faa-1961`, `aeca-1976`, `ieepa-1977`, `leahy-laws`, `sfops-approps-annual`, `impoundment-1974`, `state-basic-1956`, `fsa-1980`, `farra-1998`, `state-auth-2026`, `millennium-challenge-2003`, `glomag-2016`, `unpa-1945`, `case-zablocki-1972`, `title22-usc`, `state-auth-1983`, and `fraa-1985`. Keep facts in step: when a status, citation, or change record changes in one wiki, change it in the other. The text (summary, significance, topics) is written for each wiki's readers and may differ.
+These entries also exist in the national security wiki, where their citations and change records were first verified: `faa-1961`, `aeca-1976`, `ieepa-1977`, `leahy-laws`, `sfops-approps-annual`, `impoundment-1974`, `state-basic-1956`, `fsa-1980`, `farra-1998`, `state-auth-2026`, `millennium-challenge-2003`, `glomag-2016`, `unpa-1945`, `case-zablocki-1972`, `title22-usc`, `state-auth-1983`, `fraa-1985`, `fraa-1972`, and `smith-mundt-1948`. Keep facts in step: when a status, citation, or change record changes in one wiki, change it in the other. The text (summary, significance, topics) is written for each wiki's readers and may differ.
 
 ## Controlled vocabularies
 
@@ -214,6 +214,7 @@ Each starts with a short plan for the owner's approval (`CLAUDE.md`).
 - `sfops-approps-annual`: the continuing resolution (Pub. L. 119-103) ran through December 11, 2026; the Senate passed a further stopgap through March 19, 2027 that day. It was not among the laws published on GovInfo by December 14 (the newest was Pub. L. 119-143, November 20). Update the status note when it is law, and when a full-year fiscal 2027 act passes.
 - Farm bill food aid (`food-for-peace-1954`, `mcgovern-dole-2002`, `food-for-progress-1985`, `food-aid-local-procurement-2008`, `emerson-trust-1980`): the 2018 farm bill's authorities were continued through September 30, 2026 (Pub. L. 119-37, div. E, sec. 5002) and not further; Food for Peace's sec. 408 date was moved to December 11, 2026 (Pub. L. 119-103, sec. 2003). Check the December stopgap for farm bill or sec. 408 extensions, and any new farm bill.
 - `farra-1998`, `eo-14169`: USAID wind-down litigation and any law on USAID's status.
+- `intl-broadcasting-1994`, `eo-14238`: the reduction of the U.S. Agency for Global Media under the March 2025 order, and any litigation or legislation on it (no court ruling is cited in the entries yet).
 - `impoundment-1974`, `rescissions-2025`: pocket rescission litigation and GAO decisions.
 - `pepfar-2003`: reauthorization bills.
 - `food-for-peace-1954`: the farm bill (House H.R. 7567 would move Title II to the Agriculture Department); the interagency agreement covers fiscal 2025 and 2026 only.
@@ -228,7 +229,7 @@ The aim is every law that shapes the structure, organization, operations, and st
 2. **The Department's organic and structural laws: done December 14, 2026** (`data/statutes/02b_state_structure.yml`): `foreign-affairs-dept-1789` (with the September 1789 renaming as a change record), `rogers-act-1924`, `fsa-1946`, `foreign-service-buildings-1926`, `passport-act-1926`, `diplomatic-relations-1978`, `foreign-missions-1982` (NS candidate; Title II of the [[state-basic-1956]]), and `acda-1961`. Each checked against its enacted text in the Statutes at Large on GovInfo and the current Code at uscode.house.gov.
 3. **Security and oversight: done December 14, 2026** (`data/statutes/02c_security_oversight.yml`): `diplomatic-security-1986` (Accountability Review Boards, renamed Security Review Committees in 2022), `secca-1999` (title VI of the Nance-Donovan act in Pub. L. 106-113; cited by its Statutes at Large page because an existing change record names that public law), `state-inspector-general` (Foreign Service Act sec. 209), and `ig-act-1978` (restated as 5 U.S.C. chapter 4 in 2022). The 2022 amendments (the Secure Embassy Construction and Counterterrorism Act of 2022 and the Diplomatic Support and Security Act of 2022, in Pub. L. 117-263, div. I) are change records.
 4. **Authorization acts: done December 14, 2026, the full run since 1972** (`data/statutes/02d_authorization_acts.yml` and `02e_authorization_run.yml`), one entry per act: `fraa-1972`, `state-auth-1973`, `state-auth-1974`, `fraa-1975`, `fraa-1976`, `fraa-1977`, `fraa-1978`, `state-auth-1979`, `state-auth-1982`, `state-auth-1983` and `fraa-1985` (shared), `fraa-1987`, `fraa-1990`, `fraa-1991`, `fraa-1994`, `fraa-1998` (subdivision B of the [[farra-1998]] division), `fraa-1999` (Nance-Donovan), `fraa-2002`, `state-authorities-2006`, `state-authorities-2016`, `state-authorities-2017`, and the five carried in defense authorizations: `state-auth-2021` (Pub. L. 117-81, div. E), `state-auth-2022` (117-263, div. I), `state-auth-2023` (118-31, div. F), `state-auth-2024` (118-159, div. G), and [[state-auth-2026]] (119-60, div. E). The run starts in 1972 because Pub. L. 92-226 (February 7, 1972) made authorization by law a condition of the Department's appropriations (22 U.S.C. 2680). The list was built from the short-title notes under 22 U.S.C. 2651 and checked act by act on GovInfo; no act was found for fiscal 1996-97 or for 2003-2005 and 2008-2015, but that absence was not separately confirmed. `R/build_pages.R` lets records for the other divisions of the five defense authorizations keep `law:`.
-5. **Public diplomacy, exchanges, and broadcasting:** the Smith-Mundt Act of 1948 and its 2012 modernization; the Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays); the United States International Broadcasting Act of 1994 (the U.S. Agency for Global Media); the Global Engagement Center provision (FY2017 NDAA, sec. 1287) and its end.
+5. **Public diplomacy, exchanges, and broadcasting: done December 14, 2026** (`data/statutes/02f_public_diplomacy.yml`): `smith-mundt-1948` (shared; its 2012 modernization is a change record, as in the national security wiki), `fulbright-hays-1961`, `intl-broadcasting-1994` (title III of the [[fraa-1994]]; USAGM), `gec-2016` (FY2017 NDAA sec. 1287; terminated December 23, 2024, so marked lapsed), and `eo-14238` (March 2025, USAGM cut to its statutory minimum). New Who's who entry `usagm`. Not added: the Board for International Broadcasting Act of 1973 and the Radio and Television Broadcasting to Cuba Acts.
 6. **Offices created by subject-matter laws:** the International Religious Freedom Act of 1998; the Trafficking Victims Protection Act of 2000; the Global Anti-Semitism Review Act of 2004; the Global Health Security Act of 2022; the provisions creating the Bureau of Cyberspace and Digital Policy and the Office of Sanctions Coordination; other offices found in the Phase 6 search of the organization section (D-005).
 7. **The other foreign affairs agencies and elements at post:** the Agricultural Trade Act of 1978 (the Foreign Agricultural Service abroad; moved from batch 1); the Peace Corps Act (1961); the Inter-American Foundation (1969) and the U.S. African Development Foundation (1980); the U.S. Trade and Development Agency (Foreign Assistance Act sec. 661); the Export Enhancement Act of 1988 (the Commercial Service); the Taiwan Relations Act (1979; the American Institute in Taiwan); the Marine Security Guard program (10 U.S.C. 8183); NSDD-38 staffing review (22 U.S.C. 3927a); shared administrative services (ICASS).
 8. **Personnel and staffing law that reaches the Department:** the Federal Vacancies Reform Act of 1998; the Executive Schedule (5 U.S.C. 5313-5315); reduction in force (5 U.S.C. 3502, 5 CFR Part 351) beside the Foreign Service Act's own rules; Foreign Service family and benefits legislation (such as the Foreign Service Families Act of 2021).
@@ -237,7 +238,7 @@ The aim is every law that shapes the structure, organization, operations, and st
 
 ## Current inventory
 
-65 statutes, 1 executive order, 110 edges, 13 Who's who entries, 89 change records (December 14, 2026).
+69 statutes, 2 executive orders, 120 edges, 14 Who's who entries, 98 change records (December 14, 2026).
 
 | id | title | year | layer | status | topics |
 |---|---|---|---|---|---|
@@ -248,8 +249,10 @@ The aim is every law that shapes the structure, organization, operations, and st
 | `foreign-service-buildings-1926` | Foreign Service Buildings Act, 1926 | 1926 | authorizing | in-force | state-dept |
 | `passport-act-1926` | Passport Act of 1926 (Act of July 3, 1926) | 1926 | authorizing | in-force | state-dept |
 | `fsa-1946` | Foreign Service Act of 1946 | 1946 | framework | superseded | state-dept |
+| `smith-mundt-1948` | U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt) | 1948 | framework | in-force | state-dept |
 | `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force | state-dept |
 | `acda-1961` | Arms Control and Disarmament Act | 1961 | framework | in-force | state-dept, agreements |
+| `fulbright-hays-1961` | Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays Act) | 1961 | framework | in-force | state-dept |
 | `fraa-1972` | Foreign Relations Authorization Act of 1972 | 1972 | authorizing | in-force | state-dept |
 | `state-auth-1973` | Department of State Appropriations Authorization Act of 1973 | 1973 | authorizing | in-force | state-dept |
 | `state-auth-1974` | State Department/USIA Authorization Act, Fiscal Year 1975 | 1974 | authorizing | in-force | state-dept |
@@ -271,6 +274,7 @@ The aim is every law that shapes the structure, organization, operations, and st
 | `fraa-1990` | Foreign Relations Authorization Act, Fiscal Years 1990 and 1991 | 1990 | authorizing | in-force | state-dept |
 | `fraa-1991` | Foreign Relations Authorization Act, Fiscal Years 1992 and 1993 | 1991 | authorizing | in-force | state-dept |
 | `fraa-1994` | Foreign Relations Authorization Act, Fiscal Years 1994 and 1995 | 1994 | authorizing | in-force | state-dept |
+| `intl-broadcasting-1994` | United States International Broadcasting Act of 1994 | 1994 | framework | in-force | state-dept |
 | `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force | state-dept, development |
 | `fraa-1998` | Foreign Relations Authorization Act, Fiscal Years 1998 and 1999 | 1998 | authorizing | in-force | state-dept |
 | `fraa-1999` | Admiral James W. Nance and Meg Donovan Foreign Relations Authorization Act, Fiscal Years 2000 and 2001 | 1999 | authorizing | in-force | state-dept, multilateral |
@@ -278,12 +282,14 @@ The aim is every law that shapes the structure, organization, operations, and st
 | `fraa-2002` | Foreign Relations Authorization Act, Fiscal Year 2003 | 2002 | authorizing | in-force | state-dept, security-assistance |
 | `state-authorities-2006` | Department of State Authorities Act of 2006 | 2007 | authorizing | in-force | state-dept |
 | `state-authorities-2016` | Department of State Authorities Act, Fiscal Year 2017 | 2016 | authorizing | in-force | state-dept |
+| `gec-2016` | Global Engagement Center (FY2017 National Defense Authorization Act, sec. 1287) | 2016 | provision | lapsed | state-dept |
 | `state-authorities-2017` | Department of State Authorities Act, Fiscal Year 2017, Improvements Act | 2017 | authorizing | in-force | state-dept |
 | `state-auth-2021` | Department of State Authorization Act of 2021 | 2021 | authorizing | in-force | state-dept |
 | `state-auth-2022` | Department of State Authorization Act of 2022 | 2022 | authorizing | in-force | state-dept |
 | `state-auth-2023` | Department of State Authorization Act of 2023 | 2023 | authorizing | in-force | state-dept |
 | `state-auth-2024` | Department of State Authorization Act for Fiscal Year 2025 | 2024 | authorizing | in-force | state-dept |
 | `state-auth-2026` | Department of State Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force | state-dept |
+| `eo-14238` | Executive Order 14238: Continuing the Reduction of the Federal Bureaucracy | 2025 | order | in-force | state-dept |
 | `sfops-approps-annual` | State, Foreign Operations, and Related Programs Appropriations Act (annual series) | 1961 | authorizing | in-force | purse, development, security-assistance |
 | `impoundment-1974` | Impoundment Control Act of 1974 | 1974 | framework | in-force | purse |
 | `rescissions-2025` | Rescissions Act of 2025 | 2025 | authorizing | in-force | purse, development |

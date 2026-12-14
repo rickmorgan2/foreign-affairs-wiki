@@ -63,7 +63,7 @@ Added section 11, which caps the U.S. share of the United Nations' regular budge
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 41 statutes) and [Security assistance and arms transfers](index.html?topic=security-assistance) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 46 statutes) and [Security assistance and arms transfers](index.html?topic=security-assistance) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Arms Export Control Act](aeca-1976.qmd), [Foreign Service Act](fsa-1980.qmd), [UN Participation Act](unpa-1945.qmd).
 - **Era.** Global health and the post-9/11 surge ([timeline](../study/timeline.qmd)).

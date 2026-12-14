@@ -6,7 +6,33 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Coverage batch 4: State Department authorization acts, the full run since 1972 (uncommitted; D-008, D-003)
+### Coverage batch 5: public diplomacy, exchanges, and broadcasting (uncommitted; D-008, D-003)
+
+**Task:** Add the laws behind the State Department's public diplomacy and exchanges and U.S. international broadcasting.
+
+**What changed**
+- New file `data/statutes/02f_public_diplomacy.yml`: `smith-mundt-1948` (shared with the national security wiki; same citation, status, and change records), `fulbright-hays-1961`, `intl-broadcasting-1994` (title III of `fraa-1994`), `gec-2016` (status lapsed), and the order `eo-14238`.
+- Shared `fraa-1972` aligned with the national security wiki's entry (its 22 U.S.C. 1461 cite, status note, and sec. 204 provision); `fraa-1985` gains its sec. 208 domestic-ban provision.
+- 9 change records (98 in all), including the four Smith-Mundt records the national security wiki has (1972, 1985, 1998, and the 2012 modernization) and a new one for Fulbright-Hays sec. 111; 10 edges (120); readable-text links for the three scanned laws; a new Who's who entry `usagm` (14 in all); the State Department entry, the state-dept topic summary, About's counts, the watch list, the shared-laws list, the coverage plan, and the inventory.
+- Verified on December 14: the enacted text of Pub. L. 80-402 (62 Stat. 6) and 87-256 (75 Stat. 527, sec. 111) and the 1972 and 1985 amendments (86 Stat. 494, 99 Stat. 431) on GovInfo; the current text and source credits of 22 U.S.C. 1431, 1461, 2451, 2452, 2456, 6201 to 6204, and the 2656 notes (Global Engagement Center, terminated eight years after December 23, 2016; the 2018 renaming to USAGM, effective August 22, 2018); Executive Order 14238 in the Federal Register (90 FR 13043, March 14, 2025).
+- Build: 69 statute pages, 2 executive order pages, 0 case pages, 14 who's who entries, 4 study units, 120 edges, 271 source links (256 official). Check: 88 pages, 0 broken links; 12 phone pages, 0 problems.
+
+**Why / decisions**
+- The 2012 Smith-Mundt Modernization Act stays a change record, as in the national security wiki, rather than an entry.
+- `eo-14238` gets a page because it is the instrument that cut USAGM, as `eo-14169` is for foreign aid; its status note asks to check current status, and no lawsuit is named because none was read.
+- Corrected before the build: 22 U.S.C. 2452 still names the Director of the U.S. Information Agency (whose functions passed to State), not the President; a Global Engagement Center "Coordinator" and the Bureau of Educational and Cultural Affairs were cut as not read in the text. About's count was first written as 70 and fixed to 69.
+
+**Open threads**
+- Commit and publish this batch.
+- The national security wiki's `smith-mundt-1948` could take the Fulbright-Hays sec. 111 record added here (D-003); `fraa-1972` there could note the Deputy Secretary (sec. 103).
+- `state-auth-2026` (shared): reword "wrote ... consular affairs" in both wikis (the bureau came in 2021, sec. 5103).
+- Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
+- Study units 5 to 8; the build lists more than 50 statutes in no unit, most of them authorization acts.
+- `topics.yml` has `units: []` for every topic.
+- `foreign-missions-1982` and `diplomatic-security-1986` are national security wiki candidates (D-003).
+- Batches 6 to 10 of the coverage plan; DoS Phase 1 plan; D-007.
+
+### Coverage batch 4: State Department authorization acts, the full run since 1972 (committed in d89b7da, published in bc5fad9; D-008, D-003)
 
 **Task:** Add the authorization acts that shaped the Department's structure, beside `state-auth-2026`.
 
@@ -31,7 +57,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - Long regular-expression searches over the two defense authorization texts (2 to 3 MB on one line) timed out; a small R helper that slices around a fixed-string match was fast.
 
 **Open threads**
-- Commit and publish this batch.
 - The national security wiki's `state-auth-1983` and `fraa-1985` entries could note the structural provisions found here (Foreign Missions Amendments, sec. 150); optional, since their facts already agree.
 - Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
 - Study units 5 to 8; the build now lists 49 statutes in no unit, most of them authorization acts (a unit on the Department's legislative history, or reading lists, would place them).

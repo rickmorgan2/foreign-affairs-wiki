@@ -95,7 +95,7 @@ Repealed the 1946 act as part of a general revision of the laws on the Foreign S
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (41 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Foreign Service Act of 1946](fsa-1946.qmd).
 - **Built upon by.** [Foreign Affairs Reform Act](farra-1998.qmd), [State Inspector General](state-inspector-general.qmd), [Foreign Relations Auth. (1994)](fraa-1994.qmd), [Foreign Relations Auth. (2002)](fraa-2002.qmd), [State Dept. Authorization (1982)](state-auth-1982.qmd), [State Dept. Authorization (2021)](state-auth-2021.qmd).

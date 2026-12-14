@@ -65,7 +65,7 @@ Added Title II, which lets the Secretary regulate foreign embassies and consulat
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (41 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd), [State Dept. Authorization (1982)](state-auth-1982.qmd).
 - **Built upon by.** [Foreign Relations Auth. (1994)](fraa-1994.qmd), [State Dept. Authorization (1983)](state-auth-1983.qmd), [Foreign Relations Auth. (1990)](fraa-1990.qmd).

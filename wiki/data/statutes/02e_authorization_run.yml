@@ -15,9 +15,13 @@
   layer: authorizing
   public_law: "92-352"
   stat: "86 Stat. 489"
+  usc: "22 U.S.C. 1461"
+  usc_path: "22/1461"
   checked: "2026-12-14"
   status: in-force
-  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  status_note: >-
+    Its authorizations of appropriations are long spent. The domestic dissemination ban it
+    added to the Smith-Mundt Act was rewritten in 2012.
   summary: >-
     Enacted five months after Congress made authorization by law a condition of the State
     Department's appropriations (Pub. L. 92-226, February 1972). It authorized the Department
@@ -26,6 +30,7 @@
   provisions:
     - "Sec. 102: permanent appropriations, trust funds, and similar accounts are exempt from the authorization requirement of sec. 15 of the [[state-basic-1956]] (22 U.S.C. 2680)."
     - "Sec. 103: a Deputy Secretary of State, Under Secretaries for Political Affairs and for Economic Affairs, a Deputy Under Secretary, and eleven Assistant Secretaries; the duties of the Under Secretary of State passed to the new Deputy Secretary, effective July 1, 1972."
+    - "Sec. 204: amended sec. 501 of the [[smith-mundt-1948]] so that information prepared for foreign audiences was not to be disseminated within the United States, though it remained available on request for examination by the press, scholars, and members of Congress."
     - "Title VI: a twelve-member Commission on the Organization of the Government for the Conduct of Foreign Policy, four members each appointed by the President, the President of the Senate, and the Speaker."
   significance: >-
     It begins the run of State Department authorization acts and created the Department's

@@ -47,7 +47,7 @@ Added a Coordinator for Counterterrorism to section 1, and raised the caps on Un
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (41 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Foreign Affairs Reform Act](farra-1998.qmd), [State Basic Authorities Act](state-basic-1956.qmd).
 - **Era.** Reform and the end of the Cold War ([timeline](../study/timeline.qmd)).

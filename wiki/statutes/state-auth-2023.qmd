@@ -56,7 +56,7 @@ Added a Chief Artificial Intelligence Officer (subsec. (n)) and a Special Envoy 
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (41 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd), [Foreign Assistance Act](faa-1961.qmd).
 - **Era.** Reorganization and great-power rivalry ([timeline](../study/timeline.qmd)).

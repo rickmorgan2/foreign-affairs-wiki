@@ -45,11 +45,14 @@ In force. It is not positive law, so the underlying acts control.
 | [Foreign Service Buildings Act](foreign-service-buildings-1926.qmd){.subj} | 1926 | 22 U.S.C. 292 et seq. | In force |
 | [Passport Act](passport-act-1926.qmd){.subj} | 1926 | 22 U.S.C. 211a | In force |
 | [UN Participation Act](unpa-1945.qmd){.subj} | 1945 | 22 U.S.C. 287-287e | In force |
+| [Smith-Mundt Act](smith-mundt-1948.qmd){.subj} | 1948 | 22 U.S.C. 1431 et seq. | In force |
 | [State Basic Authorities Act](state-basic-1956.qmd){.subj} | 1956 | 22 U.S.C. 2651a et seq. | In force |
 | [Arms Control and Disarmament Act](acda-1961.qmd){.subj} | 1961 | 22 U.S.C. 2551 et seq. | In force |
 | [Foreign Assistance Act](faa-1961.qmd){.subj} | 1961 | 22 U.S.C. 2151 et seq. | In force |
+| [Fulbright-Hays Act](fulbright-hays-1961.qmd){.subj} | 1961 | 22 U.S.C. 2451 et seq. | In force |
 | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | 1961 | NA | In force |
 | [Migration and Refugee Assistance Act](mraa-1962.qmd){.subj} | 1962 | 22 U.S.C. 2601 et seq. | In force |
+| [Foreign Relations Auth. (1972)](fraa-1972.qmd){.subj} | 1972 | 22 U.S.C. 1461 | In force |
 | [Human rights reports](human-rights-reports.qmd){.subj} | 1974 | 22 U.S.C. 2151n(d), 2304(b) | In force |
 | [Arms Export Control Act](aeca-1976.qmd){.subj} | 1976 | 22 U.S.C. 2751 et seq. | In force |
 | [Diplomatic Relations Act](diplomatic-relations-1978.qmd){.subj} | 1978 | 22 U.S.C. 254a-254e | In force |
@@ -59,11 +62,13 @@ In force. It is not positive law, so the underlying acts control.
 | [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | 1983 | 50 U.S.C. 1546a; 22 U.S.C. 4411-4416 | In force |
 | [Diplomatic Security Act](diplomatic-security-1986.qmd){.subj} | 1986 | 22 U.S.C. 4801 et seq. | In force |
 | [Foreign Relations Auth. (1994)](fraa-1994.qmd){.subj} | 1994 | 22 U.S.C. 2651a | In force |
+| [International Broadcasting Act](intl-broadcasting-1994.qmd){.subj} | 1994 | 22 U.S.C. 6201 et seq. | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1996 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |
 | [Secure Embassy Construction Act](secca-1999.qmd){.subj} | 1999 | 22 U.S.C. 4865 | In force |
 | [PEPFAR Act](pepfar-2003.qmd){.subj} | 2003 | 22 U.S.C. 7601 et seq. | Partly expired |
 | [Millennium Challenge Act](millennium-challenge-2003.qmd){.subj} | 2004 | 22 U.S.C. 7701 et seq. | In force |
+| [Global Engagement Center](gec-2016.qmd){.subj} | 2016 | 22 U.S.C. 2656 note | Lapsed |
 | [Global Magnitsky Act](glomag-2016.qmd){.subj} | 2016 | 22 U.S.C. 10101 et seq. | In force |
 | [BUILD Act](build-act-2018.qmd){.subj} | 2018 | 22 U.S.C. 9601 et seq. | In force |
 | [State Dept. Authorization (2026)](state-auth-2026.qmd){.subj} | 2025 | 22 U.S.C. 2651a | In force |
