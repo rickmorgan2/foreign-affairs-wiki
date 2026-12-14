@@ -28,116 +28,165 @@
     "text": "Executive branch 7\n\nOffice of Management and Budget (OMB)\nPrepares the President’s budget and apportions appropriated funds to agencies, which makes it the point where impoundment disputes usually begin. Executive Order 14169 directed it to enforce the 2025 pause on foreign aid through apportionment.\nLaws in this wiki: Impoundment Control Act, EO 14169 (foreign aid pause).\nOfficial source: GovInfo, 31 U.S.C. 501\n\n\nDepartment of State (State Department)\nConducts diplomacy, runs U.S. embassies and consulates, and since 2025 manages most of the foreign assistance USAID used to run. Its organization and authorities are set by the State Department Basic Authorities Act and its staff by the Foreign Service Act.\nLaws in this wiki: State Basic Authorities Act, Foreign Service Act, Foreign Affairs Reform Act, State Dept. Authorization (2026), Human rights reports, Migration and Refugee Assistance Act, PEPFAR Act, Arms Export Control Act.\nOfficial source: GovInfo, 22 U.S.C. 2651a\n\n\nU.S. Agency for International Development (USAID)\nCreated by executive order in 1961 to carry out the Foreign Assistance Act and recognized in statute as an independent establishment in 1998. In 2025 the administration moved its remaining functions into the State Department and wound down most of the agency; the statutory provisions on it have not been repealed.\nLaws in this wiki: Foreign Assistance Act, Foreign Affairs Reform Act, EO 14169 (foreign aid pause), Food for Peace Act.\nOfficial source: GovInfo, 22 U.S.C. 6563\n\n\nMillennium Challenge Corporation (MCC)\nA government corporation, governed by a board chaired by the Secretary of State, that makes multi-year compact grants to countries that pass its eligibility scorecard.\nLaws in this wiki: Millennium Challenge Act.\nOfficial source: GovInfo, 22 U.S.C. 7703\n\n\nU.S. International Development Finance Corporation (DFC)\nA wholly owned government corporation that makes loans, guaranties, equity investments, and insurance available for private investment in developing countries. Its authorities run to December 31, 2031.\nLaws in this wiki: BUILD Act.\nOfficial source: Office of the Law Revision Counsel, 22 U.S.C. 9612\n\n\nOffice of Foreign Assets Control, Department of the Treasury (OFAC)\nAdministers and enforces most U.S. sanctions programs, including those under IEEPA and the Global Magnitsky Act, and maintains the Specially Designated Nationals list.\nLaws in this wiki: IEEPA, Global Magnitsky Act, UN Participation Act.\nOfficial source: Office of Foreign Assets Control\n\n\nForeign Agricultural Service, Department of Agriculture (USDA)\nRuns the Agriculture Department’s food aid and trade programs. Under an interagency agreement it administers Title II of the Food for Peace Act for fiscal years 2025 and 2026, which USAID ran before 2025.\nLaws in this wiki: Food for Peace Act.\nOfficial source: Foreign Agricultural Service"
   },
   {
-    "objectID": "study/glossary.html",
-    "href": "study/glossary.html",
-    "title": "Glossary",
+    "objectID": "study/units/purse.html",
+    "href": "study/units/purse.html",
+    "title": "Unit 3: Paying for foreign policy",
     "section": "",
-    "text": "Each entry starts with a short definition, the one that pops up when you hover over or tap an underlined term elsewhere on the site. The paragraph under it explains how the term works in practice."
+    "text": "Previous: Unit 2. Running the State Department and the Foreign Service | All units | Next: Unit 4. Development assistance\nAn authorization says what may be done; an appropriation provides the money. Most foreign aid runs on the annual State-foreign operations act, because Congress has not passed a comprehensive foreign aid authorization since 1985. The act provides money account by account, and its general provisions carry standing conditions, from notification rules to the coup restriction. The Impoundment Control Act sets the rules for an executive that does not want to spend: a deferral only for limited reasons, and a cancellation only if Congress passes a rescission bill. Events since 2025 have tested those rules: a pause enforced through apportionment, an enacted rescission, and two pocket rescissions.\nRead the appropriations act first and learn its titles, then the Impoundment Control Act. The 2025 rescission law and the executive order that paused aid show the act’s routes in practice. The How foreign aid money moves page walks through all nine steps from the budget request to a payment overseas."
   },
   {
-    "objectID": "study/glossary.html#letter-a",
-    "href": "study/glossary.html#letter-a",
-    "title": "Glossary",
-    "section": "A",
-    "text": "A\n\nAdvice and consent\n\nThe Senate’s approval, required for treaties (two thirds of Senators present) and for ambassadors and other senior officers.\nIt comes from Article II, Section 2 of the Constitution. The Senate Foreign Relations Committee handles treaties and ambassadors. Most international agreements are not made this way; they are executive agreements, which the Case-Zablocki Act requires to be reported.\n\nApportionment\n\nThe Office of Management and Budget’s release of an appropriation to an agency in portions, by time period or project.\nCongress requires it so that agencies do not run out of money before the year ends (31 U.S.C. 1512 and 1513). A reserve may be held back only for contingencies, for savings, or as a law provides. Because apportionment controls when money moves, it is also where many disputes under the Impoundment Control Act begin: Executive Order 14169 directed OMB to enforce its 2025 pause on foreign aid this way.\nWhere it comes up: How foreign aid money moves\n\nAppropriation\n\nA law that provides money: the authority to commit funds and make payments for stated purposes.\nThe Constitution bars drawing money from the Treasury without one (Article I, Section 9). Each sets three limits: the purpose (31 U.S.C. 1301(a)), the amount, and how long the money is available. The Antideficiency Act enforces them. Nearly all foreign affairs money comes through one annual act, the State-foreign operations act.\nWhere it comes up: How foreign aid money moves\n\nAuthorization\n\nA law that creates or continues a program or agency and may recommend funding for it. It does not provide money.\nThe Foreign Assistance Act and the State Department authorization acts are the main examples here. The two can part ways: an authorized program that gets no appropriation spends nothing, and Congress often funds programs whose authorizations have lapsed, as it has funded PEPFAR since 2025.\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/purse.html#what-you-should-be-able-to-do",
+    "href": "study/units/purse.html#what-you-should-be-able-to-do",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "What you should be able to do",
+    "text": "What you should be able to do\n\nDistinguish an authorization from an appropriation, and explain why the annual act carries so much aid policy.\nName the titles of the State-foreign operations act and what its general provisions do.\nExplain the Impoundment Control Act’s rules for rescissions and deferrals, and what a pocket rescission is.\nTrace the 2025 aid pause from the executive order through apportionment, rescission, and the courts."
   },
   {
-    "objectID": "study/glossary.html#letter-b",
-    "href": "study/glossary.html#letter-b",
-    "title": "Glossary",
-    "section": "B",
-    "text": "B\n\nBlocking\n\nFreezing property within U.S. reach and barring any dealing in it. It is the core tool of U.S. sanctions.\nThe owner keeps title but can do nothing with the property without a license from the Treasury Department’s Office of Foreign Assets Control (OFAC). The power comes from Sec. 203 of IEEPA; the Global Magnitsky Act uses it for human rights abusers and corrupt officials. OFAC names blocked persons on its Specially Designated Nationals list."
+    "objectID": "study/units/purse.html#reading-path",
+    "href": "study/units/purse.html#reading-path",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "Reading path",
+    "text": "Reading path\nRead these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.\n\nState-foreign ops appropriations 1961 In force Specific authorization\nThe annual law that funds the State Department and foreign assistance, including development aid, global health, humanitarian aid, contributions to international organizations, and security assistance. Its general provisions, numbered from Sec. 7001, carry many of the standing conditions on foreign aid. Foreign assistance has had its own annual appropriation since the first one under the Foreign Assistance Act, the Foreign Assistance and Related Agencies Appropriation Act, 1962 (Pub. L. 87-329).\nStudy note. Learn the titles: State Department operations (I), administration of foreign assistance (II), bilateral economic assistance (III), security assistance (IV), multilateral assistance (V), export and investment assistance (VI), and the general provisions numbered from Sec. 7001 (VII), including the notification rules and the coup restriction in Sec. 7008. In the fiscal 2026 act, Title III’s main accounts are Global Health Programs, International Humanitarian Assistance, and National Security Investment Programs.\nRead it: enacted text, readable text  I have read this\n\n\nImpoundment Control Act 1974 In force Framework statute\nTitle X of the Congressional Budget and Impoundment Control Act of 1974. It requires the President to spend appropriated funds unless Congress agrees otherwise. A proposal to cancel funds (a rescission) must go to Congress, and the funds must be released if Congress does not pass a rescission bill within 45 days of continuous session; delays (deferrals) are allowed only for limited reasons and not past the end of the fiscal year.\nStudy note. Read Secs. 1012 and 1013 for the two kinds of impoundment, rescissions and deferrals, and Sec. 1016 for the Comptroller General’s power to sue. Then read the status note on the pocket rescissions of 2025 and 2026, and GAO’s view that the act does not permit them.\nRead it: enacted text (scan), readable text, current code  I have read this\n\n\nRescissions Act of 2025 2025 In force Specific authorization\nCancelled unobligated foreign assistance and international organization funds, and the Corporation for Public Broadcasting’s advance appropriations, that the President had proposed to rescind in a special message of June 3, 2025 under Sec. 1012 of the Impoundment Control Act.\nStudy note. Read Sec. 2 for the accounts it cut and the provisos that protected funds for HIV/AIDS, tuberculosis, malaria, nutrition, and maternal and child health, aid to Jordan and Egypt, and commodity food aid. It is the rescission route working as the Impoundment Control Act intends: the President proposed, and Congress passed a bill.\nRead it: enacted text, readable text  I have read this\n\n\nEO 14169 (foreign aid pause) 2025 In force Executive order\nOrdered an immediate 90-day pause in new obligations and disbursements of foreign development assistance, pending reviews of each program for efficiency and consistency with the President’s foreign policy, and directed the Office of Management and Budget to enforce the pause through its apportionment authority. The Secretary of State could waive the pause, and a program could resume once reviewed.\nStudy note. Read Sec. 3(a) for the 90-day pause and its enforcement by OMB through apportionment, and Sec. 4(b), which says the order is carried out consistent with applicable law and subject to the availability of appropriations. Note that it cites no particular foreign aid statute.\nRead it: the order  I have read this\n\nAlso read: How foreign aid money moves."
   },
   {
-    "objectID": "study/glossary.html#letter-c",
-    "href": "study/glossary.html#letter-c",
-    "title": "Glossary",
-    "section": "C",
-    "text": "C\n\nChief of mission\n\nThe ambassador or other head of a U.S. mission abroad, responsible for all executive branch employees in the country except those under a U.S. area military commander.\nThe authority comes from Sec. 207 of the Foreign Service Act (22 U.S.C. 3927). It means aid officers, attaches, and other agencies’ staff at an embassy work under the ambassador’s direction, and the chief of mission must be kept informed of their activities.\n\nCompact\n\nA grant agreement of up to five years between the Millennium Challenge Corporation and a partner country’s government.\nUnder the Millennium Challenge Act the partner country negotiates and carries out the program, which must pass the Corporation’s board. Countries just short of eligibility can get smaller threshold programs.\n\nCongressional notification\n\nFormal advance notice to Congress before an agency obligates or shifts certain funds, or makes a major arms sale.\nThe State-foreign operations act requires notice to the Appropriations Committees 15 days before funds are obligated beyond justified amounts; for arms sales, Sec. 36 of the Arms Export Control Act opens a period in which Congress may pass a joint resolution of disapproval. In practice the leaders of the committees can place an informal hold on a notification while they ask questions, which delays the money even though no law requires the delay.\nWhere it comes up: How foreign aid money moves\n\nContinuing resolution\n\nA stopgap law that funds agencies, usually at the prior year’s rate, when regular appropriations are late.\nIt generally bars new programs, so agencies cannot start what the new budget planned. Exceptions written into it, called anomalies, can raise funding or extend an expiring law. Fiscal 2025 ran on a full-year continuing resolution (Pub. L. 119-4), which is why the Rescissions Act of 2025 cancelled balances “made available by the Full-Year Continuing Appropriations Act, 2025.”\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/purse.html#how-they-connect",
+    "href": "study/units/purse.html#how-they-connect",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "How they connect",
+    "text": "How they connect\nCore and further readings with the relationships recorded between them. Select a statute to highlight its links and get a link to its page; select a line to see why the two laws connect.\n\n\n\n\n\n\n\n\nLead topic (color)Constitution and Code State Department Power of the purse Development Health and humanitarian\n\n\nStatus (shape)In force or partly lapsed\n\n\nRelationship (arrow)amends relies on constrains funded through related to\n\n\nRead an arrow as a sentence: the law at the tail amends, relies on (and so on) the law at the head. Select a line for the details."
   },
   {
-    "objectID": "study/glossary.html#letter-d",
-    "href": "study/glossary.html#letter-d",
-    "title": "Glossary",
-    "section": "D",
-    "text": "D\n\nDeferral\n\nA temporary hold on spending, allowed only for limited reasons and not past the end of the fiscal year.\nThe Impoundment Control Act allows one only to provide for contingencies, to achieve savings from greater efficiency or changed requirements, or as another law specifically provides (2 U.S.C. 684). Disagreeing with the program is not on the list. The President must report each deferral to Congress. A deferral delays spending; a rescission cancels it.\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/purse.html#further-reading",
+    "href": "study/units/purse.html#further-reading",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "Further reading",
+    "text": "Further reading\n\nConstitution (foreign affairs): The Constitution splits foreign affairs powers between Congress and the President. Congress holds the purse, regulates commerce with foreign nations, and defines offenses against the law of nations; the President makes treaties with the Senate’s consent, appoints ambassadors with its consent, and receives foreign ambassadors.\nForeign Assistance Act: The basic law of U.S. foreign aid. It separated economic from military assistance, set the purposes and conditions of each, and led President Kennedy to create the U.S. Agency for International Development by executive order two months later.\nForeign Affairs Reform Act: Division G of the FY1999 omnibus appropriations act. It folded the Arms Control and Disarmament Agency and the U.S. Information Agency into the State Department and, for the first time, gave USAID a statutory existence as an independent establishment.\nFood for Peace Act: The law behind U.S. food aid. Its Title II donates U.S. agricultural commodities to respond to famine and emergencies and to support development; other titles cover economic assistance and food security agreements and a farmer-to-farmer volunteer program.\nPEPFAR Act: The law behind the President’s Emergency Plan for AIDS Relief (PEPFAR). It required a five-year global strategy against HIV/AIDS, created a Global AIDS Coordinator at the State Department to lead all U.S. international HIV/AIDS programs, and added HIV/AIDS, tuberculosis, and malaria authorities to the Foreign Assistance Act."
   },
   {
-    "objectID": "study/glossary.html#letter-e",
-    "href": "study/glossary.html#letter-e",
-    "title": "Glossary",
-    "section": "E",
-    "text": "E\n\nEconomic Support Fund\n\nThe foreign aid account for economic assistance that serves U.S. political and security interests, often for countries of strategic importance.\nIt is authorized in Part II of the Foreign Assistance Act but is economic, not military, aid. It is funded in Title III of the State-foreign operations act: under its own heading through fiscal 2025, and since fiscal 2026 within the National Security Investment Programs account. Aid to Jordan and Egypt from it was protected in the Rescissions Act of 2025.\n\nExecutive agreement\n\nAn international agreement the United States makes without the Senate’s advice and consent, on the President’s own authority or under a statute.\nThey far outnumber treaties. The Case-Zablocki Act requires the State Department to send Congress their texts; since 2022 it must also post most of them publicly and state the legal authority for each.\n\nExecutive order\n\nA written direction from the President to the executive branch, binding when it rests on the Constitution or a statute.\nOrders are numbered and published in the Federal Register. One cannot override a statute, and a later President can revoke an order without Congress. This wiki gives pages to a few that changed how its laws are used, such as Executive Order 14169 on the 2025 foreign aid pause."
+    "objectID": "study/units/purse.html#key-terms",
+    "href": "study/units/purse.html#key-terms",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "Key terms",
+    "text": "Key terms\nEach term links to a fuller explanation in the glossary.\n\nGeneral provisions\n\nThe sections at the end of an appropriations act that set conditions on how its money may be used, numbered from Sec. 7001 in the State-foreign operations act.\n\nSpecial message\n\nThe President’s message to Congress proposing a rescission or reporting a deferral under the Impoundment Control Act.\n\nPocket rescission\n\nA rescission proposal sent so late in the fiscal year that the funds expire before the 45-day review period ends.\n\n653(a) report\n\nThe President’s report to Congress, due 30 days after a foreign aid appropriation becomes law, of how much each country and international organization will get."
   },
   {
-    "objectID": "study/glossary.html#letter-f",
-    "href": "study/glossary.html#letter-f",
-    "title": "Glossary",
-    "section": "F",
-    "text": "F\n\nFramework statute\n\nA standing law that creates an institution or a procedure that later laws and executive actions plug into.\nThe Foreign Assistance Act and the State Basic Authorities Act created institutions and authorities; the Impoundment Control Act and IEEPA set procedures. In this wiki ‘framework statute’ is also a layer, between the Constitution and laws aimed at a particular program or problem."
+    "objectID": "study/units/purse.html#issues-for-congress",
+    "href": "study/units/purse.html#issues-for-congress",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "Issues for Congress",
+    "text": "Issues for Congress\nQuestions that recur in oversight and legislation, with the main arguments on each side. There is no answer key; they are for discussion and briefing preparation.\n\n1. How should Congress respond to impoundments and pocket rescissions?\nSince 2025 the Impoundment Control Act has been tested by an enacted rescission of foreign assistance and by pocket rescissions in 2025 and 2026 that let funds expire.\n\nSome propose tightening the act, for example by barring rescission proposals late in the fiscal year or adding enforcement tools and reporting requirements.\nOthers argue the President needs room to avoid wasteful spending and that the act already provides the right channel, an enacted rescission, for doing so with Congress’s consent.\n\n\n\n2. Should foreign aid be appropriated in fewer, broader accounts?\nThe fiscal 2026 act merged International Disaster Assistance and Migration and Refugee Assistance into one International Humanitarian Assistance account, and funded development assistance and the Economic Support Fund under a single National Security Investment Programs heading.\n\nSupporters argue broad accounts let the executive respond to changing needs and simplify the management of aid.\nOthers argue separate accounts tied to specific authorities give Congress more control over how aid is spent, and that consolidation moves decisions to the executive."
   },
   {
-    "objectID": "study/glossary.html#letter-i",
-    "href": "study/glossary.html#letter-i",
-    "title": "Glossary",
-    "section": "I",
-    "text": "I\n\nImplementing partner\n\nA nongovernmental organization, contractor, or international organization that carries out an aid program under a U.S. grant or contract.\nMost U.S. foreign aid is delivered this way rather than by government staff. Executive Order 14169 paused new obligations and disbursements to such partners in 2025, and the litigation that followed was brought largely by them."
+    "objectID": "study/units/purse.html#check-yourself",
+    "href": "study/units/purse.html#check-yourself",
+    "title": "Unit 3: Paying for foreign policy",
+    "section": "Check yourself",
+    "text": "Check yourself\nTry to answer each question before opening it.\n\n\n\n\n\n\nTip1. Why does so much foreign aid policy live in the annual appropriations act?\n\n\n\n\n\nCongress has not enacted a comprehensive foreign assistance authorization since 1985, so the State-foreign operations act, through its accounts, earmarks, notification rules, and conditions, is the main way it shapes aid each year.\n\n\n\n\n\n\n\n\n\nTip2. What must happen for funds the President proposes to rescind to be cancelled?\n\n\n\n\n\nCongress must pass a rescission bill. Under the Impoundment Control Act, the President may hold the funds for 45 days of continuous session; if no bill is enacted, they must be released. In July 2025 Congress passed one, the Rescissions Act of 2025.\n\n\n\n\n\n\n\n\n\nTip3. How did Executive Order 14169 propose to enforce its pause?\n\n\n\n\n\nIt directed the Office of Management and Budget to enforce the 90-day pause in new obligations and disbursements of development assistance through its apportionment authority. See EO 14169 (foreign aid pause).\n\n\n\n\n\n\n\n\n\nTip4. What did the Rescissions Act of 2025 protect from its cuts?\n\n\n\n\n\nHIV/AIDS, tuberculosis, malaria, nutrition, and maternal and child health funds in Global Health Programs; aid to Jordan and Egypt; the Countering PRC Influence Fund; Feed the Future Innovation Labs; and commodity food aid under Food for Peace and McGovern-Dole. See Rescissions Act of 2025.\n\n\n\n\nPrevious: Unit 2. Running the State Department and the Foreign Service | All units | Next: Unit 4. Development assistance"
   },
   {
-    "objectID": "study/glossary.html#letter-j",
-    "href": "study/glossary.html#letter-j",
-    "title": "Glossary",
-    "section": "J",
-    "text": "J\n\nJoint explanatory statement\n\nThe negotiators’ account of how the final bill settled the differences between the House and Senate, printed with the bill.\nFor an appropriations act it carries tables of how much each program gets within an account and directions to agencies. It is not law, but agencies generally follow it, and the State-foreign operations act often requires that funds be made available in the amounts it lists.\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/development.html",
+    "href": "study/units/development.html",
+    "title": "Unit 4: Development assistance",
+    "section": "",
+    "text": "Previous: Unit 3. Paying for foreign policy | All units\nThe Foreign Assistance Act of 1961 is the basic law of U.S. foreign aid. It separated economic from military assistance, set the purposes and conditions of each, and led President Kennedy to create USAID by executive order two months later. Two newer laws added different models beside it. The Millennium Challenge Act of 2003 created a small corporation that gives large, multi-year grants, called compacts, to poor countries that pass a scorecard of indicators. The BUILD Act of 2018 created the U.S. International Development Finance Corporation, which lends, guarantees, insures, and takes equity stakes.\nRead the Foreign Assistance Act first for its architecture, then the two newer models: selective grants by compact, and development finance. Each changed in 2025 and 2026: USAID was wound down, a 2025 review slated more than half of the Millennium Challenge Corporation’s programs for cancellation, and the finance corporation was reauthorized through 2031 with new rules on where it may invest."
   },
   {
-    "objectID": "study/glossary.html#letter-l",
-    "href": "study/glossary.html#letter-l",
-    "title": "Glossary",
-    "section": "L",
-    "text": "L\n\nLeahy vetting\n\nChecking a foreign security unit for credible information of gross human rights violations before it gets U.S. help.\nThe Leahy Laws bar aid to a unit, not to a country, so the United States can keep working with other units. The State Department’s version covers aid under the Foreign Assistance Act and the Arms Export Control Act; the Defense Department’s covers its own training and equipment. Aid can resume when the government takes effective steps to bring those responsible to justice."
+    "objectID": "study/units/development.html#what-you-should-be-able-to-do",
+    "href": "study/units/development.html#what-you-should-be-able-to-do",
+    "title": "Unit 4: Development assistance",
+    "section": "What you should be able to do",
+    "text": "What you should be able to do\n\nDescribe the structure of the Foreign Assistance Act and the conditions it places on aid.\nCompare grant aid under the Foreign Assistance Act, Millennium Challenge compacts, and development finance.\nExplain what changed for each model in 2025 and 2026."
   },
   {
-    "objectID": "study/glossary.html#letter-n",
-    "href": "study/glossary.html#letter-n",
-    "title": "Glossary",
-    "section": "N",
-    "text": "N\n\nNational emergency\n\nA presidential declaration that unlocks emergency powers Congress has already written into other laws.\nUnder the National Emergencies Act the President must name the powers being used and renew the declaration every year, or it lapses. Dozens are in effect, most of them sanctions programs under IEEPA."
+    "objectID": "study/units/development.html#reading-path",
+    "href": "study/units/development.html#reading-path",
+    "title": "Unit 4: Development assistance",
+    "section": "Reading path",
+    "text": "Reading path\nRead these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.\n\nForeign Assistance Act 1961 In force Framework statute\nThe basic law of U.S. foreign aid. It separated economic from military assistance, set the purposes and conditions of each, and led President Kennedy to create the U.S. Agency for International Development by executive order two months later.\nStudy note. Skim the architecture: Part I for development assistance, including health, education, democracy, and disaster relief; Part II for security assistance, including the Economic Support Fund. Then find the conditions: human rights in Secs. 116 and 502B, country and conduct restrictions from Sec. 620, and advance notice to Congress in Sec. 634A. The act has not had a comprehensive reauthorization since 1985.\nRead it: enacted text (scan), readable text, current code  I have read this\n\n\nMillennium Challenge Act 2004 In force Specific authorization\nCreated the Millennium Challenge Corporation, a small government corporation that gives large, multi-year grants to poor countries that pass a scorecard of governance, economic freedom, and social investment indicators. It was enacted as Title VI of Division D of the Consolidated Appropriations Act, 2004.\nStudy note. Read for the model: a board decides eligibility using published third-party indicators, compacts of up to five years are negotiated with and carried out by the partner country, and threshold programs serve countries just short of eligibility. Then read the status note on the 2025 review.\nRead it: enacted text, readable text, current code  I have read this\n\n\nBUILD Act 2018 In force Specific authorization\nDivision F of the FAA Reauthorization Act of 2018, a Federal Aviation Administration bill. It created the U.S. International Development Finance Corporation (DFC), a wholly owned government corporation that took over the Overseas Private Investment Corporation and certain USAID functions, and it gave the new agency authority to make equity investments as well as loans, guaranties, and insurance.\nStudy note. Read Sec. 1421 (22 U.S.C. 9621) for the tools: loans and guaranties, equity investments, insurance and reinsurance, and technical assistance. Then Sec. 1424 for the sunset, December 31, 2031 after the 2025 reauthorization, which also added rules on investing in higher-income countries and in countries of concern.\nRead it: enacted text, readable text, current code  I have read this"
   },
   {
-    "objectID": "study/glossary.html#letter-o",
-    "href": "study/glossary.html#letter-o",
-    "title": "Glossary",
-    "section": "O",
-    "text": "O\n\nObligation\n\nA binding commitment to pay, such as a signed contract or an awarded grant.\nMoney moves in steps: Congress appropriates it, the Office of Management and Budget apportions it, the agency obligates it, and the Treasury pays it out, which is called an outlay. Funds must be obligated before the appropriation expires; the account then closes for good five years later (31 U.S.C. 1552).\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/development.html#how-they-connect",
+    "href": "study/units/development.html#how-they-connect",
+    "title": "Unit 4: Development assistance",
+    "section": "How they connect",
+    "text": "How they connect\nCore and further readings with the relationships recorded between them. Select a statute to highlight its links and get a link to its page; select a line to see why the two laws connect.\n\n\n\n\n\n\n\n\nLead topic (color)State Department Power of the purse Development Health and humanitarian\n\n\nStatus (shape)In force or partly lapsed\n\n\nRelationship (arrow)amends funded through related to\n\n\nRead an arrow as a sentence: the law at the tail amends, relies on (and so on) the law at the head. Select a line for the details."
   },
   {
-    "objectID": "study/glossary.html#letter-p",
-    "href": "study/glossary.html#letter-p",
-    "title": "Glossary",
-    "section": "P",
-    "text": "P\n\nPositive law title\n\nA U.S. Code title that Congress has itself enacted, so the text in the Code is the law.\nTitle 22, where most foreign affairs law is filed, is not positive law: the Code is only evidence of the law there, and the enacted statutes control if the two differ (1 U.S.C. 204(a)). That is why bills amend the Foreign Assistance Act by its own section numbers, such as ‘section 620M of the Foreign Assistance Act of 1961’, rather than by Code section."
+    "objectID": "study/units/development.html#further-reading",
+    "href": "study/units/development.html#further-reading",
+    "title": "Unit 4: Development assistance",
+    "section": "Further reading",
+    "text": "Further reading\n\nForeign Affairs Reform Act: Division G of the FY1999 omnibus appropriations act. It folded the Arms Control and Disarmament Agency and the U.S. Information Agency into the State Department and, for the first time, gave USAID a statutory existence as an independent establishment.\nEO 14169 (foreign aid pause): Ordered an immediate 90-day pause in new obligations and disbursements of foreign development assistance, pending reviews of each program for efficiency and consistency with the President’s foreign policy, and directed the Office of Management and Budget to enforce the pause through its apportionment authority.\nState-foreign ops appropriations: The annual law that funds the State Department and foreign assistance, including development aid, global health, humanitarian aid, contributions to international organizations, and security assistance.\nFood for Peace Act: The law behind U.S. food aid. Its Title II donates U.S. agricultural commodities to respond to famine and emergencies and to support development; other titles cover economic assistance and food security agreements and a farmer-to-farmer volunteer program.\nRescissions Act of 2025: Cancelled unobligated foreign assistance and international organization funds, and the Corporation for Public Broadcasting’s advance appropriations, that the President had proposed to rescind in a special message of June 3, 2025 under Sec. 1012 of the Impoundment Control Act."
   },
   {
-    "objectID": "study/glossary.html#letter-r",
-    "href": "study/glossary.html#letter-r",
-    "title": "Glossary",
-    "section": "R",
-    "text": "R\n\nReprogramming\n\nShifting money from one purpose to another within the same appropriation account.\nNo new law is needed, because the money stays in its account; the check is notice to Congress. Sec. 634A of the Foreign Assistance Act and the general provisions of the State-foreign operations act require advance notice to the committees before foreign aid funds are reprogrammed. Moving money between accounts is a transfer, which needs authority in law.\nWhere it comes up: How foreign aid money moves\n\nRescission\n\nA law that cancels money Congress has already provided, before it is obligated.\nThe President may propose one in a special message under the Impoundment Control Act and hold the funds for 45 days of continuous session; if Congress does not pass it, the money must be released. Congress enacted one in July 2025, the Rescissions Act of 2025. A pocket rescission is proposed so late in the fiscal year that the funds expire first. GAO says the act does not permit that; in 2025 the Supreme Court let funds be withheld while the question is litigated.\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/development.html#key-terms",
+    "href": "study/units/development.html#key-terms",
+    "title": "Unit 4: Development assistance",
+    "section": "Key terms",
+    "text": "Key terms\nEach term links to a fuller explanation in the glossary.\n\nDevelopment finance\n\nLoans, loan guaranties, insurance, and equity investments that support private projects in developing countries, as distinct from grants.\n\nAid selectivity\n\nGiving aid mainly to countries that already meet standards of governance and policy, rather than for short-term foreign policy reasons.\n\nThreshold program\n\nMillennium Challenge Corporation assistance for a country that falls just short of eligibility for a compact."
   },
   {
-    "objectID": "study/glossary.html#letter-s",
-    "href": "study/glossary.html#letter-s",
-    "title": "Glossary",
-    "section": "S",
-    "text": "S\n\nSigning statement\n\nA President’s written comment on signing a bill into law, sometimes saying how the administration will read it.\nIt is not law and cannot change the act. It shows which provisions a President thinks intrude on presidential power and may read narrowly; signing the 2026 State Department authorization, President Trump objected to sections that he said dictate U.S. positions in foreign affairs. GovInfo publishes the statements.\n\nStatutes at Large\n\nThe official record of every law Congress enacts, in the order passed, cited by volume and page, such as 75 Stat. 424.\nIt is legal evidence of the law in every court (1 U.S.C. 112). A new law first appears under a public law number, such as Pub. L. 87-195, and is then bound into the Statutes at Large. Use it to see exactly what Congress passed, and the U.S. Code to see the law with later amendments worked in."
+    "objectID": "study/units/development.html#issues-for-congress",
+    "href": "study/units/development.html#issues-for-congress",
+    "title": "Unit 4: Development assistance",
+    "section": "Issues for Congress",
+    "text": "Issues for Congress\nQuestions that recur in oversight and legislation, with the main arguments on each side. There is no answer key; they are for discussion and briefing preparation.\n\n1. Should Congress rewrite the Foreign Assistance Act?\nThe Foreign Assistance Act has not had a comprehensive reauthorization since 1985, and most later aid law is written as an amendment or companion to it. Its age and accumulated amendments are a common argument for rewriting it.\n\nSupporters argue a new law would replace decades of piecemeal amendments, set clearer priorities, and return policy decisions to the authorizing committees.\nOthers argue the annual appropriations act already lets Congress adjust aid each year, and that a comprehensive rewrite has not passed in four decades of attempts and amendments.\n\n\n\n2. How should U.S. development aid be divided between grants and development finance?\nThe BUILD Act moved U.S. development finance toward equity stakes and larger scale; supporters presented it as an alternative to state-directed lending by China and other governments.\n\nSupporters of finance argue it draws in private capital, can recover its costs, and offers countries an alternative to state-directed lending by other governments.\nSupporters of grants argue the poorest countries, and sectors such as health and education, attract little private investment and depend on grant aid."
   },
   {
-    "objectID": "study/glossary.html#letter-u",
-    "href": "study/glossary.html#letter-u",
-    "title": "Glossary",
-    "section": "U",
-    "text": "U\n\nUnobligated balance\n\nMoney an agency has received but not yet committed by contract or grant.\nBalances that are still unobligated are what a rescission can cancel and what a pause holds up. The Rescissions Act of 2025 cancelled unobligated balances in more than a dozen foreign aid accounts; money already obligated to a grant or contract was not touched.\nWhere it comes up: How foreign aid money moves"
+    "objectID": "study/units/development.html#check-yourself",
+    "href": "study/units/development.html#check-yourself",
+    "title": "Unit 4: Development assistance",
+    "section": "Check yourself",
+    "text": "Check yourself\nTry to answer each question before opening it.\n\n\n\n\n\n\nTip1. How did USAID come into being?\n\n\n\n\n\nThe Foreign Assistance Act led President Kennedy to create it by executive order two months after the act became law. The Foreign Affairs Reform Act later gave it a statutory existence as an independent establishment.\n\n\n\n\n\n\n\n\n\nTip2. What makes the Millennium Challenge Corporation’s model different from aid under the Foreign Assistance Act?\n\n\n\n\n\nIt is selective and country-led. A board chooses eligible countries by published indicators, and the partner country negotiates and carries out a compact of up to five years. It was designed to be insulated from short-term foreign policy uses of aid. See the Millennium Challenge Act.\n\n\n\n\n\n\n\n\n\nTip3. What could the Development Finance Corporation do that the Overseas Private Investment Corporation it replaced did not?\n\n\n\n\n\nMake equity investments, as well as loans, guaranties, and insurance. See the BUILD Act.\n\n\n\n\n\n\n\n\n\nTip4. Why does the Foreign Assistance Act’s status note say aid policy is mostly set through appropriations?\n\n\n\n\n\nThe act has not had a comprehensive reauthorization since 1985, so Congress shapes aid mainly through the annual State-foreign operations act.\n\n\n\n\nPrevious: Unit 3. Paying for foreign policy | All units"
+  },
+  {
+    "objectID": "study/index.html",
+    "href": "study/index.html",
+    "title": "Study guide",
+    "section": "",
+    "text": "This guide is for anyone learning the foreign affairs and foreign assistance portfolio, from interns to staff taking on a new committee or issue. It answers two questions: how the laws fit together, and in what order to learn them. Work through the units in order, or go straight to the one you need before a hearing, markup, or meeting. Each unit has a reading path, key terms, Issues for Congress, and questions to check yourself. Progress you tick off is saved in your own browser only."
+  },
+  {
+    "objectID": "study/index.html#is-there-a-hierarchy",
+    "href": "study/index.html#is-there-a-hierarchy",
+    "title": "Study guide",
+    "section": "Is there a hierarchy?",
+    "text": "Is there a hierarchy?\nYes, in three senses, and each part of the site shows one of them.\n\nAuthority. Every statute draws on a constitutional power, and many work only through another statute. Sanctions under the Global Magnitsky Act use the blocking powers of IEEPA, and no aid program can spend a dollar without an appropriation. The authority stack below sorts every law in the wiki by its place in that chain. The knowledge graph’s Authority layers view draws the same stack with its connections, and each statute page lists what it builds on and what is built upon it.\nCodification. Enacted laws are filed by subject into titles of the U.S. Code. Most of the laws here are in Title 22, Foreign Relations and Intercourse; food aid is in Title 7, the budget and impoundment laws in Title 2, and IEEPA in Title 50.\nTime. Each generation of law answered the problems of the one before: the postwar order and the United Nations, the Foreign Assistance Act of 1961 and the reforms of the 1970s, the reorganization of 1998, the global health programs of the 2000s, and the reorganization and funding disputes since 2025. The timeline groups the statutes by era.\n\nTwo things cut across all three. Money: almost every authority here depends on an annual appropriation, and the State-foreign operations act is where Congress shapes most aid (Unit 3, and How foreign aid money moves). The courts: this edition has no court case pages yet, but the status notes on the statute pages cite the main decisions, such as the Supreme Court’s 2025 orders on withheld foreign aid funds."
+  },
+  {
+    "objectID": "study/index.html#the-authority-stack",
+    "href": "study/index.html#the-authority-stack",
+    "title": "Study guide",
+    "section": "The authority stack",
+    "text": "The authority stack\nRead from the top down. Chips are colored by lead topic; select one to open it (on a computer, hover for the year and status). Repealed and superseded laws are marked with a dagger and disappear when the Current law only switch is on.\n\n\n\nConstitution1\n\n\nThe grants and limits every statute below draws on: Congress’s powers over money, foreign commerce, and the law of nations in Article I, the Senate’s role in treaties and appointments, and the President’s power to make treaties, appoint and receive ambassadors, and conduct diplomacy under Article II.\n\n\nConstitution (foreign affairs)\n\n\n\n\nFramework statute8\n\n\nStanding laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA.\n\n\nUN Participation ActState Basic Authorities ActForeign Assistance ActImpoundment Control ActArms Export Control ActIEEPAForeign Service ActForeign Affairs Reform Act\n\n\n\n\nSpecific authorization9\n\n\nLaws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts.\n\n\nFood for Peace ActState-foreign ops appropriationsMigration and Refugee Assistance ActPEPFAR ActMillennium Challenge ActGlobal Magnitsky ActBUILD ActState Dept. Authorization (2026)Rescissions Act of 2025\n\n\n\n\nTargeted provision3\n\n\nSingle sections that grant a narrow authority, impose a condition, or require a report, often carried in an appropriations act or the Foreign Assistance Act itself: the Leahy laws, the human rights reports. Small in text, often decisive in practice.\n\n\nCase-Zablocki ActHuman rights reportsLeahy Laws\n\n\n\n\nExecutive order1\n\n\nThe President’s written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or that changed how one is used.\n\n\nEO 14169 (foreign aid pause)\n\n\n\n\nCode title overview1\n\n\nNot a layer of authority but the shelf where enacted law is filed by subject. Title 22 (Foreign Relations and Intercourse) is a compilation, not enacted law.\n\n\nTitle 22 U.S.C.\n\n\n\n\n\nLead topic Constitution and Code State Department Power of the purse Development Health and humanitarian Security assistance Sanctions Human rights International organizations Treaties and agreements\n\n\nLayer assignments are editorial judgments recorded in each statute’s layer field, not legal categories. Some laws straddle two layers: the annual State-foreign operations appropriations act is listed as a specific authorization, though its general provisions carry many standing conditions on aid."
+  },
+  {
+    "objectID": "study/index.html#the-units",
+    "href": "study/index.html#the-units",
+    "title": "Study guide",
+    "section": "The units",
+    "text": "The units\n\n\n\n\nUnit\n\n\nTopic and guiding question\n\n\nReadings\n\n\nYour progress\n\n\n\n\n\n\n1\n\n\nWhere foreign affairs powers come fromHow does the Constitution divide foreign affairs powers, and where does the law that carries them out sit?\n\n\n2 core, 4 further\n\n\n\n\n\n\n2\n\n\nRunning the State Department and the Foreign ServiceWhich laws set up the State Department, staff it, and limit how it may be reorganized?\n\n\n4 core, 4 further\n\n\n\n\n\n\n3\n\n\nPaying for foreign policyHow does money for diplomacy and aid move from Congress to the field, and how can the executive slow or stop it?\n\n\n4 core, 5 further\n\n\n\n\n\n\n4\n\n\nDevelopment assistanceThrough which laws and agencies does the United States fund development abroad, and how do their models differ?\n\n\n3 core, 5 further"
+  },
+  {
+    "objectID": "study/index.html#study-tools",
+    "href": "study/index.html#study-tools",
+    "title": "Study guide",
+    "section": "Study tools",
+    "text": "Study tools\n\nFlashcards. Every statute and key term, with what it does, why it matters, and where it stands; filterable by unit or topic, with spaced review that brings back the cards you miss.\nHow foreign aid money moves. The path from the budget request to a payment overseas, and the points where Congress can see it, shape it, or stop it.\nTimeline. The statutes in order, grouped by era.\nWho’s who. The committees and agencies you will meet, and the laws behind each.\nGlossary. Every key term from the units: a short definition, then how it works in practice.\nKnowledge graph. Switch to Authority layers to see the stack with its connections; click a topic to isolate it.\nLaws in flux. The statutes whose status was changing when last checked.\nPrint. Any unit or statute page prints as a clean packet, with answers expanded and official links written out."
+  },
+  {
+    "objectID": "study/index.html#using-this-guide-in-an-office",
+    "href": "study/index.html#using-this-guide-in-an-office",
+    "title": "Study guide",
+    "section": "Using this guide in an office",
+    "text": "Using this guide in an office\n\nOnboarding. Assign a new staffer or intern the units that match the office’s committees. Foreign Affairs or Foreign Relations: all units, starting with 1, 2, and 4. Appropriations (the State-foreign operations subcommittee): Units 3, 4, 5, and 6. Agriculture, for food aid: Unit 5. Financial Services or Banking, for sanctions: Unit 7. Armed Services, for the overlap on security assistance: Unit 6, then the companion national security wiki.\nBriefing preparation. Before a hearing or markup, read the “Current status” sections of the statute pages involved, then the unit’s Issues for Congress, which set out the main arguments on each side without taking one.\nTrace a chain. Take a current event, such as an aid pause, a sanctions designation, an arms sale, or a new State Department bureau, and trace its legal basis down the stack: which constitutional power, which framework statute, which specific authorization, which provision, and which appropriation pays for it. The graph’s Authority layers view helps.\nCheck yourself. Each unit ends with questions whose answers are hidden. They work for self-study or as a short quiz for an intern cohort.\nRead the primary text. Every reading card links to the official text. Before quoting a provision in a memo, letter, or bill, confirm it there.\nWatch the moving parts. Statutes whose status note ends “Check current status” are where the law is changing, and each page shows when it was last checked."
+  },
+  {
+    "objectID": "study/flashcards.html",
+    "href": "study/flashcards.html",
+    "title": "Flashcards",
+    "section": "",
+    "text": "Deck Everything Statutes Key terms Unit All units Unit 1: Where foreign affairs powers come fromUnit 2: Running the State Department and the Foreign ServiceUnit 3: Paying for foreign policyUnit 4: Development assistance  Topic All topics Constitution and the CodeThe State Department and the Foreign ServiceThe power of the purseDevelopment assistanceGlobal health and humanitarian aidSecurity assistance and arms transfersSanctions and economic toolsHuman rights and democracyInternational organizationsTreaties and international agreements   Only cards due for review Shuffle\n\n\n\n\n\n\n\nPrevious\n\n\nStill learning\n\n\nI know this\n\n\nNext\n\n\n\n\n\n\n\nHow review works. Each card sits in one of five boxes. Marking a card I know this moves it up a box and schedules it further out: 1, 3, 7, 14, then 30 days. Still learning sends it back to the first box, due again tomorrow. Tick Only cards due for review for a daily session. Your record is saved in this browser only.\nOn a phone, swipe the card left or right to move. On a keyboard, space flips and the arrow keys move."
   },
   {
     "objectID": "statutes/title22-usc.html",
@@ -179,7 +228,7 @@
     "href": "statutes/title22-usc.html#where-it-sits",
     "title": "Title 22, U.S. Code: Foreign Relations and Intercourse",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. Constitution and the Code (2 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Title 22 (Foreign Relations and Intercourse) is a compilation, not enacted law. (How the layers work)\nCodified in. Title 22 U.S.C..\nEra. Civil War to the Second World War (timeline)."
+    "text": "Where it sits\n\nTopic. Constitution and the Code (2 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Title 22 (Foreign Relations and Intercourse) is a compilation, not enacted law. (How the layers work)\nCodified in. Title 22 U.S.C..\nEra. Civil War to the Second World War (timeline).\nStudy. Unit 1: Where foreign affairs powers come from (core reading); Unit 2: Running the State Department and the Foreign Service (further reading)."
   },
   {
     "objectID": "statutes/title22-usc.html#connections",
@@ -249,7 +298,7 @@
     "href": "statutes/state-auth-2026.html#where-it-sits",
     "title": "Department of State Authorization Act for Fiscal Year 2026",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. The State Department and the Foreign Service (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. State Basic Authorities Act.\nCodified in. Title 22 U.S.C..\nEra. Reorganization and great-power rivalry (timeline).\nWho’s involved. HFAC, SFRC, State Department."
+    "text": "Where it sits\n\nTopic. The State Department and the Foreign Service (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. State Basic Authorities Act.\nCodified in. Title 22 U.S.C..\nEra. Reorganization and great-power rivalry (timeline).\nStudy. Unit 2: Running the State Department and the Foreign Service (core reading).\nWho’s involved. HFAC, SFRC, State Department."
   },
   {
     "objectID": "statutes/state-auth-2026.html#connections",
@@ -305,7 +354,7 @@
     "href": "statutes/rescissions-2025.html#where-it-sits",
     "title": "Rescissions Act of 2025",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. The power of the purse (lead topic, 5 statutes) and Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. Impoundment Control Act.\nEra. Reorganization and great-power rivalry (timeline).\nWho’s involved. House Appropriations, Senate Appropriations."
+    "text": "Where it sits\n\nTopics. The power of the purse (lead topic, 5 statutes) and Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. Impoundment Control Act.\nEra. Reorganization and great-power rivalry (timeline).\nStudy. Unit 3: Paying for foreign policy (core reading); Unit 4: Development assistance (further reading).\nWho’s involved. House Appropriations, Senate Appropriations."
   },
   {
     "objectID": "statutes/rescissions-2025.html#connections",
@@ -494,7 +543,7 @@
     "href": "statutes/impoundment-1974.html#where-it-sits",
     "title": "Impoundment Control Act of 1974",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. The power of the purse (5 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilt upon by. Rescissions Act of 2025.\nEra. The Foreign Assistance Act era (timeline).\nWho’s involved. House Appropriations, Senate Appropriations, GAO, OMB."
+    "text": "Where it sits\n\nTopic. The power of the purse (5 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilt upon by. Rescissions Act of 2025.\nEra. The Foreign Assistance Act era (timeline).\nStudy. Unit 3: Paying for foreign policy (core reading).\nWho’s involved. House Appropriations, Senate Appropriations, GAO, OMB."
   },
   {
     "objectID": "statutes/impoundment-1974.html#connections",
@@ -620,7 +669,7 @@
     "href": "statutes/fsa-1980.html#where-it-sits",
     "title": "Foreign Service Act of 1980",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. The State Department and the Foreign Service (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilt upon by. Foreign Affairs Reform Act.\nCodified in. Title 22 U.S.C..\nEra. Reform and the end of the Cold War (timeline).\nWho’s involved. HFAC, SFRC, State Department."
+    "text": "Where it sits\n\nTopic. The State Department and the Foreign Service (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilt upon by. Foreign Affairs Reform Act.\nCodified in. Title 22 U.S.C..\nEra. Reform and the end of the Cold War (timeline).\nStudy. Unit 2: Running the State Department and the Foreign Service (core reading).\nWho’s involved. HFAC, SFRC, State Department."
   },
   {
     "objectID": "statutes/fsa-1980.html#connections",
@@ -690,7 +739,7 @@
     "href": "statutes/farra-1998.html#where-it-sits",
     "title": "Foreign Affairs Reform and Restructuring Act of 1998",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. The State Department and the Foreign Service (lead topic, 4 statutes) and Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State Basic Authorities Act, Foreign Service Act.\nCodified in. Title 22 U.S.C..\nEra. Reform and the end of the Cold War (timeline).\nWho’s involved. State Department, USAID."
+    "text": "Where it sits\n\nTopics. The State Department and the Foreign Service (lead topic, 4 statutes) and Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State Basic Authorities Act, Foreign Service Act.\nCodified in. Title 22 U.S.C..\nEra. Reform and the end of the Cold War (timeline).\nStudy. Unit 2: Running the State Department and the Foreign Service (core reading); Unit 3: Paying for foreign policy (further reading); Unit 4: Development assistance (further reading).\nWho’s involved. State Department, USAID."
   },
   {
     "objectID": "statutes/farra-1998.html#connections",
@@ -746,7 +795,7 @@
     "href": "statutes/eo-14169.html#where-it-sits",
     "title": "Executive Order 14169: Reevaluating and Realigning United States Foreign Aid",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. Development assistance (lead topic, 8 statutes) and The power of the purse (5 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Executive order. The President’s written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or that changed how one is used. (How the layers work)\nEra. Reorganization and great-power rivalry (timeline).\nWho’s involved. OMB, USAID."
+    "text": "Where it sits\n\nTopics. Development assistance (lead topic, 8 statutes) and The power of the purse (5 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Executive order. The President’s written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or that changed how one is used. (How the layers work)\nEra. Reorganization and great-power rivalry (timeline).\nStudy. Unit 2: Running the State Department and the Foreign Service (further reading); Unit 3: Paying for foreign policy (core reading); Unit 4: Development assistance (further reading).\nWho’s involved. OMB, USAID."
   },
   {
     "objectID": "statutes/eo-14169.html#connections",
@@ -809,7 +858,7 @@
     "href": "statutes/case-zablocki-1972.html#where-it-sits",
     "title": "Case-Zablocki Act",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. Treaties and international agreements (2 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often carried in an appropriations act or the Foreign Assistance Act itself: the Leahy laws, the human rights reports. Small in text, often decisive in practice. (How the layers work)\nEra. The Foreign Assistance Act era (timeline).\nWho’s involved. SFRC."
+    "text": "Where it sits\n\nTopic. Treaties and international agreements (2 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often carried in an appropriations act or the Foreign Assistance Act itself: the Leahy laws, the human rights reports. Small in text, often decisive in practice. (How the layers work)\nEra. The Foreign Assistance Act era (timeline).\nStudy. Unit 1: Where foreign affairs powers come from (further reading).\nWho’s involved. SFRC."
   },
   {
     "objectID": "statutes/case-zablocki-1972.html#connections",
@@ -991,7 +1040,7 @@
     "href": "about.html#what-it-covers",
     "title": "About this wiki",
     "section": "What it covers",
-    "text": "What it covers\nThe federal statutes that most shape U.S. diplomacy, foreign aid, sanctions, arms transfers, and participation in international organizations, and the appropriations that fund them. The home page describes the ten topics and links to the laws in each. A law can sit under several topics; the first, its lead topic, sets its color.\nThis is a first edition. It has 22 statutes and one executive order, chosen as the core of the field; other laws, court cases, and a study guide are to follow. Some entries are single provisions rather than whole acts, where the provision matters more than the act that carried it, such as the Leahy laws and the human rights reports. Entries do not track dollar amounts for programs.\nIt has a companion, U.S. National Security Legislation, on war powers, intelligence, defense organization, and the annual defense authorization. Laws that both cover, such as the Foreign Assistance Act, the Arms Export Control Act, and the State-foreign operations appropriations, have an entry in each, written for each wiki’s readers. How foreign aid money moves follows aid from the budget request to a payment overseas, and Who’s who covers the committees and agencies that recur across the wiki."
+    "text": "What it covers\nThe federal statutes that most shape U.S. diplomacy, foreign aid, sanctions, arms transfers, and participation in international organizations, and the appropriations that fund them. The home page describes the ten topics and links to the laws in each. A law can sit under several topics; the first, its lead topic, sets its color.\nThis is a first edition. It has 22 statutes and one executive order, chosen as the core of the field. A study guide is being added unit by unit; other laws and court cases are to follow. Some entries are single provisions rather than whole acts, where the provision matters more than the act that carried it, such as the Leahy laws and the human rights reports. Entries do not track dollar amounts for programs.\nIt has a companion, U.S. National Security Legislation, on war powers, intelligence, defense organization, and the annual defense authorization. Laws that both cover, such as the Foreign Assistance Act, the Arms Export Control Act, and the State-foreign operations appropriations, have an entry in each, written for each wiki’s readers. How foreign aid money moves follows aid from the budget request to a payment overseas, and Who’s who covers the committees and agencies that recur across the wiki."
   },
   {
     "objectID": "about.html#reading-a-statute-page",
@@ -1187,7 +1236,7 @@
     "href": "statutes/build-act-2018.html#where-it-sits",
     "title": "Better Utilization of Investments Leading to Development Act of 2018 (BUILD Act)",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. Foreign Assistance Act, State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Reorganization and great-power rivalry (timeline).\nWho’s involved. HFAC, SFRC, DFC."
+    "text": "Where it sits\n\nTopic. Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. Foreign Assistance Act, State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Reorganization and great-power rivalry (timeline).\nStudy. Unit 4: Development assistance (core reading).\nWho’s involved. HFAC, SFRC, DFC."
   },
   {
     "objectID": "statutes/build-act-2018.html#connections",
@@ -1243,7 +1292,7 @@
     "href": "statutes/constitution-foreign-affairs.html#where-it-sits",
     "title": "U.S. Constitution: Foreign Affairs, Treaty, and Spending Powers",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. Constitution and the Code (lead topic, 2 statutes), Treaties and international agreements (2 statutes), and The power of the purse (5 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Constitution. The grants and limits every statute below draws on: Congress’s powers over money, foreign commerce, and the law of nations in Article I, the Senate’s role in treaties and appointments, and the President’s power to make treaties, appoint and receive ambassadors, and conduct diplomacy under Article II. (How the layers work)\nBuilt upon by. State-foreign ops appropriations.\nEra. Founding and the early republic (timeline)."
+    "text": "Where it sits\n\nTopics. Constitution and the Code (lead topic, 2 statutes), Treaties and international agreements (2 statutes), and The power of the purse (5 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Constitution. The grants and limits every statute below draws on: Congress’s powers over money, foreign commerce, and the law of nations in Article I, the Senate’s role in treaties and appointments, and the President’s power to make treaties, appoint and receive ambassadors, and conduct diplomacy under Article II. (How the layers work)\nBuilt upon by. State-foreign ops appropriations.\nEra. Founding and the early republic (timeline).\nStudy. Unit 1: Where foreign affairs powers come from (core reading); Unit 2: Running the State Department and the Foreign Service (further reading); Unit 3: Paying for foreign policy (further reading)."
   },
   {
     "objectID": "statutes/constitution-foreign-affairs.html#connections",
@@ -1306,7 +1355,7 @@
     "href": "statutes/faa-1961.html#where-it-sits",
     "title": "Foreign Assistance Act of 1961",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. Development assistance (lead topic, 8 statutes), Security assistance and arms transfers (4 statutes), and Human rights and democracy (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nBuilt upon by. PEPFAR Act, BUILD Act, Human rights reports.\nCodified in. Title 22 U.S.C..\nEra. The Foreign Assistance Act era (timeline).\nWho’s involved. HFAC, SFRC, USAID."
+    "text": "Where it sits\n\nTopics. Development assistance (lead topic, 8 statutes), Security assistance and arms transfers (4 statutes), and Human rights and democracy (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nBuilt upon by. PEPFAR Act, BUILD Act, Human rights reports.\nCodified in. Title 22 U.S.C..\nEra. The Foreign Assistance Act era (timeline).\nStudy. Unit 3: Paying for foreign policy (further reading); Unit 4: Development assistance (core reading).\nWho’s involved. HFAC, SFRC, USAID."
   },
   {
     "objectID": "statutes/faa-1961.html#connections",
@@ -1369,7 +1418,7 @@
     "href": "statutes/food-for-peace-1954.html#where-it-sits",
     "title": "Food for Peace Act (Agricultural Trade Development and Assistance Act of 1954)",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. Global health and humanitarian aid (lead topic, 3 statutes) and Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nEra. Building the postwar order (timeline).\nWho’s involved. USAID, USDA."
+    "text": "Where it sits\n\nTopics. Global health and humanitarian aid (lead topic, 3 statutes) and Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nEra. Building the postwar order (timeline).\nStudy. Unit 3: Paying for foreign policy (further reading); Unit 4: Development assistance (further reading).\nWho’s involved. USAID, USDA."
   },
   {
     "objectID": "statutes/food-for-peace-1954.html#connections",
@@ -1565,7 +1614,7 @@
     "href": "statutes/millennium-challenge-2003.html#where-it-sits",
     "title": "Millennium Challenge Act of 2003",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Global health and the post-9/11 surge (timeline).\nWho’s involved. HFAC, MCC."
+    "text": "Where it sits\n\nTopic. Development assistance (8 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Global health and the post-9/11 surge (timeline).\nStudy. Unit 4: Development assistance (core reading).\nWho’s involved. HFAC, MCC."
   },
   {
     "objectID": "statutes/millennium-challenge-2003.html#connections",
@@ -1635,7 +1684,7 @@
     "href": "statutes/pepfar-2003.html#where-it-sits",
     "title": "United States Leadership Against HIV/AIDS, Tuberculosis, and Malaria Act of 2003",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. Global health and humanitarian aid (3 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. State Basic Authorities Act, Foreign Assistance Act, State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Global health and the post-9/11 surge (timeline).\nWho’s involved. HFAC, SFRC, State Department."
+    "text": "Where it sits\n\nTopic. Global health and humanitarian aid (3 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. State Basic Authorities Act, Foreign Assistance Act, State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Global health and the post-9/11 surge (timeline).\nStudy. Unit 2: Running the State Department and the Foreign Service (further reading); Unit 3: Paying for foreign policy (further reading).\nWho’s involved. HFAC, SFRC, State Department."
   },
   {
     "objectID": "statutes/pepfar-2003.html#connections",
@@ -1691,7 +1740,7 @@
     "href": "statutes/sfops-approps-annual.html#where-it-sits",
     "title": "State, Foreign Operations, and Related Programs Appropriations Act (annual series)",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. The power of the purse (lead topic, 5 statutes), Development assistance (8 statutes), and Security assistance and arms transfers (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. Constitution (foreign affairs).\nBuilt upon by. Foreign Assistance Act, Millennium Challenge Act, PEPFAR Act, Migration and Refugee Assistance Act, UN Participation Act, Arms Export Control Act, BUILD Act, State Basic Authorities Act.\nCodified in. Title 22 U.S.C..\nEra. The Foreign Assistance Act era (timeline).\nWho’s involved. House Appropriations, Senate Appropriations."
+    "text": "Where it sits\n\nTopics. The power of the purse (lead topic, 5 statutes), Development assistance (8 statutes), and Security assistance and arms transfers (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. (How the layers work)\nBuilds on. Constitution (foreign affairs).\nBuilt upon by. Foreign Assistance Act, Millennium Challenge Act, PEPFAR Act, Migration and Refugee Assistance Act, UN Participation Act, Arms Export Control Act, BUILD Act, State Basic Authorities Act.\nCodified in. Title 22 U.S.C..\nEra. The Foreign Assistance Act era (timeline).\nStudy. Unit 1: Where foreign affairs powers come from (further reading); Unit 3: Paying for foreign policy (core reading); Unit 4: Development assistance (further reading).\nWho’s involved. House Appropriations, Senate Appropriations."
   },
   {
     "objectID": "statutes/sfops-approps-annual.html#connections",
@@ -1754,7 +1803,7 @@
     "href": "statutes/state-basic-1956.html#where-it-sits",
     "title": "State Department Basic Authorities Act of 1956",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopic. The State Department and the Foreign Service (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nBuilt upon by. State Dept. Authorization (2026), Foreign Affairs Reform Act, PEPFAR Act.\nCodified in. Title 22 U.S.C..\nEra. Building the postwar order (timeline).\nWho’s involved. HFAC, SFRC, State Department."
+    "text": "Where it sits\n\nTopic. The State Department and the Foreign Service (4 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nBuilt upon by. State Dept. Authorization (2026), Foreign Affairs Reform Act, PEPFAR Act.\nCodified in. Title 22 U.S.C..\nEra. Building the postwar order (timeline).\nStudy. Unit 1: Where foreign affairs powers come from (further reading); Unit 2: Running the State Department and the Foreign Service (core reading).\nWho’s involved. HFAC, SFRC, State Department."
   },
   {
     "objectID": "statutes/state-basic-1956.html#connections",
@@ -1817,7 +1866,7 @@
     "href": "statutes/unpa-1945.html#where-it-sits",
     "title": "United Nations Participation Act of 1945",
     "section": "Where it sits",
-    "text": "Where it sits\n\nTopics. International organizations (lead topic, 1 statutes) and Sanctions and economic tools (3 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Civil War to the Second World War (timeline).\nWho’s involved. HFAC, SFRC, OFAC."
+    "text": "Where it sits\n\nTopics. International organizations (lead topic, 1 statutes) and Sanctions and economic tools (3 statutes). Each link lists the statutes under that topic; see also what each topic covers.\nLayer. Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. (How the layers work)\nBuilds on. State-foreign ops appropriations.\nCodified in. Title 22 U.S.C..\nEra. Civil War to the Second World War (timeline).\nStudy. Unit 1: Where foreign affairs powers come from (further reading).\nWho’s involved. HFAC, SFRC, OFAC."
   },
   {
     "objectID": "statutes/unpa-1945.html#connections",
@@ -1839,6 +1888,139 @@
     "title": "United Nations Participation Act of 1945",
     "section": "Sources",
     "text": "Sources\nThe enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.\nTags: United Nations, Security Council, sanctions, international organizations"
+  },
+  {
+    "objectID": "study/glossary.html",
+    "href": "study/glossary.html",
+    "title": "Glossary",
+    "section": "",
+    "text": "Each entry starts with a short definition, the one that pops up when you hover over or tap an underlined term elsewhere on the site. The paragraph under it explains how the term works in practice."
+  },
+  {
+    "objectID": "study/glossary.html#letter-num",
+    "href": "study/glossary.html#letter-num",
+    "title": "Glossary",
+    "section": "0-9",
+    "text": "0-9\n\n653(a) report\n\nThe President’s report to Congress, due 30 days after a foreign aid appropriation becomes law, of how much each country and international organization will get.\nIt is named for Sec. 653(a) of the Foreign Assistance Act (22 U.S.C. 2413). Annual acts adjust it: the fiscal 2026 act also required, within 45 days, the report for fiscal 2025, a year funded by a full-year continuing resolution (Sec. 7019(g)).\nWhere it comes up: Unit 3: Paying for foreign policy"
+  },
+  {
+    "objectID": "study/glossary.html#letter-a",
+    "href": "study/glossary.html#letter-a",
+    "title": "Glossary",
+    "section": "A",
+    "text": "A\n\nAdvice and consent\n\nThe Senate’s approval, required for treaties (two thirds of Senators present) and for ambassadors and other senior officers.\nIt comes from Article II, Section 2 of the Constitution. The Senate Foreign Relations Committee handles treaties and ambassadors. Most international agreements are not made this way; they are executive agreements, which the Case-Zablocki Act requires to be reported.\n\nAid selectivity\n\nGiving aid mainly to countries that already meet standards of governance and policy, rather than for short-term foreign policy reasons.\nThe Millennium Challenge Corporation, created by the Millennium Challenge Act, is the standard U.S. example: a board chooses countries by published indicators of governance, economic freedom, and social investment. It was designed as an alternative to the model of the Foreign Assistance Act.\nWhere it comes up: Unit 4: Development assistance\n\nApportionment\n\nThe Office of Management and Budget’s release of an appropriation to an agency in portions, by time period or project.\nCongress requires it so that agencies do not run out of money before the year ends (31 U.S.C. 1512 and 1513). A reserve may be held back only for contingencies, for savings, or as a law provides. Because apportionment controls when money moves, it is also where many disputes under the Impoundment Control Act begin: Executive Order 14169 directed OMB to enforce its 2025 pause on foreign aid this way.\nWhere it comes up: How foreign aid money moves\n\nAppropriation\n\nA law that provides money: the authority to commit funds and make payments for stated purposes.\nThe Constitution bars drawing money from the Treasury without one (Article I, Section 9). Each sets three limits: the purpose (31 U.S.C. 1301(a)), the amount, and how long the money is available. The Antideficiency Act enforces them. Nearly all foreign affairs money comes through one annual act, the State-foreign operations act.\nWhere it comes up: How foreign aid money moves\n\nAppropriations clause\n\nThe constitutional rule that no money may be drawn from the Treasury except under an appropriation made by law (Art. I, Sec. 9, cl. 7).\nWith the spending power, it is why no program in this wiki can run without an appropriation, and why the annual State-foreign operations act matters so much. The 2025 disputes over paused and cancelled foreign aid raised the question of how far the President’s foreign affairs powers reach over funds Congress has appropriated; see the Impoundment Control Act.\nWhere it comes up: Unit 1: Where foreign affairs powers come from\n\nAuthorization\n\nA law that creates or continues a program or agency and may recommend funding for it. It does not provide money.\nThe Foreign Assistance Act and the State Department authorization acts are the main examples here. The two can part ways: an authorized program that gets no appropriation spends nothing, and Congress often funds programs whose authorizations have lapsed, as it has funded PEPFAR since 2025.\nWhere it comes up: How foreign aid money moves"
+  },
+  {
+    "objectID": "study/glossary.html#letter-b",
+    "href": "study/glossary.html#letter-b",
+    "title": "Glossary",
+    "section": "B",
+    "text": "B\n\nBlocking\n\nFreezing property within U.S. reach and barring any dealing in it. It is the core tool of U.S. sanctions.\nThe owner keeps title but can do nothing with the property without a license from the Treasury Department’s Office of Foreign Assets Control (OFAC). The power comes from Sec. 203 of IEEPA; the Global Magnitsky Act uses it for human rights abusers and corrupt officials. OFAC names blocked persons on its Specially Designated Nationals list."
+  },
+  {
+    "objectID": "study/glossary.html#letter-c",
+    "href": "study/glossary.html#letter-c",
+    "title": "Glossary",
+    "section": "C",
+    "text": "C\n\nChief of mission\n\nThe ambassador or other head of a U.S. mission abroad, responsible for all executive branch employees in the country except those under a U.S. area military commander.\nThe authority comes from Sec. 207 of the Foreign Service Act (22 U.S.C. 3927). It means aid officers, attaches, and other agencies’ staff at an embassy work under the ambassador’s direction, and the chief of mission must be kept informed of their activities.\n\nCompact\n\nA grant agreement of up to five years between the Millennium Challenge Corporation and a partner country’s government.\nUnder the Millennium Challenge Act the partner country negotiates and carries out the program, which must pass the Corporation’s board. Countries just short of eligibility can get smaller threshold programs.\n\nCongressional notification\n\nFormal advance notice to Congress before an agency obligates or shifts certain funds, or makes a major arms sale.\nThe State-foreign operations act requires notice to the Appropriations Committees 15 days before funds are obligated beyond justified amounts; for arms sales, Sec. 36 of the Arms Export Control Act opens a period in which Congress may pass a joint resolution of disapproval. In practice the leaders of the committees can place an informal hold on a notification while they ask questions, which delays the money even though no law requires the delay.\nWhere it comes up: How foreign aid money moves\n\nContinuing resolution\n\nA stopgap law that funds agencies, usually at the prior year’s rate, when regular appropriations are late.\nIt generally bars new programs, so agencies cannot start what the new budget planned. Exceptions written into it, called anomalies, can raise funding or extend an expiring law. Fiscal 2025 ran on a full-year continuing resolution (Pub. L. 119-4), which is why the Rescissions Act of 2025 cancelled balances “made available by the Full-Year Continuing Appropriations Act, 2025.”\nWhere it comes up: How foreign aid money moves"
+  },
+  {
+    "objectID": "study/glossary.html#letter-d",
+    "href": "study/glossary.html#letter-d",
+    "title": "Glossary",
+    "section": "D",
+    "text": "D\n\nDeferral\n\nA temporary hold on spending, allowed only for limited reasons and not past the end of the fiscal year.\nThe Impoundment Control Act allows one only to provide for contingencies, to achieve savings from greater efficiency or changed requirements, or as another law specifically provides (2 U.S.C. 684). Disagreeing with the program is not on the list. The President must report each deferral to Congress. A deferral delays spending; a rescission cancels it.\nWhere it comes up: How foreign aid money moves\n\nDevelopment finance\n\nLoans, loan guaranties, insurance, and equity investments that support private projects in developing countries, as distinct from grants.\nThe U.S. agency for it is the U.S. International Development Finance Corporation, created by the BUILD Act. It took over the Overseas Private Investment Corporation and gained the authority to take equity stakes. Its authorities end on December 31, 2031 unless Congress renews them.\nWhere it comes up: Unit 4: Development assistance"
+  },
+  {
+    "objectID": "study/glossary.html#letter-e",
+    "href": "study/glossary.html#letter-e",
+    "title": "Glossary",
+    "section": "E",
+    "text": "E\n\nEconomic Support Fund\n\nThe foreign aid account for economic assistance that serves U.S. political and security interests, often for countries of strategic importance.\nIt is authorized in Part II of the Foreign Assistance Act but is economic, not military, aid. It is funded in Title III of the State-foreign operations act: under its own heading through fiscal 2025, and since fiscal 2026 within the National Security Investment Programs account. Aid to Jordan and Egypt from it was protected in the Rescissions Act of 2025.\n\nExecutive agreement\n\nAn international agreement the United States makes without the Senate’s advice and consent, on the President’s own authority or under a statute.\nThey far outnumber treaties. The Case-Zablocki Act requires the State Department to send Congress their texts; since 2022 it must also post most of them publicly and state the legal authority for each.\n\nExecutive order\n\nA written direction from the President to the executive branch, binding when it rests on the Constitution or a statute.\nOrders are numbered and published in the Federal Register. One cannot override a statute, and a later President can revoke an order without Congress. This wiki gives pages to a few that changed how its laws are used, such as Executive Order 14169 on the 2025 foreign aid pause."
+  },
+  {
+    "objectID": "study/glossary.html#letter-f",
+    "href": "study/glossary.html#letter-f",
+    "title": "Glossary",
+    "section": "F",
+    "text": "F\n\nForeign Service\n\nThe career personnel system for U.S. diplomats under the Foreign Service Act, with rank held by the person rather than the job.\nMembers serve worldwide and compete for promotion, and those not promoted within time-in-class limits must retire (22 U.S.C. 4007), a rule carried forward from 1946. The Senior Foreign Service, its top level, was created by the Foreign Service Act. USAID’s Foreign Service officers were covered by the same system.\nWhere it comes up: Unit 2: Running the State Department and the Foreign Service\n\nFramework statute\n\nA standing law that creates an institution or a procedure that later laws and executive actions plug into.\nThe Foreign Assistance Act and the State Basic Authorities Act created institutions and authorities; the Impoundment Control Act and IEEPA set procedures. In this wiki ‘framework statute’ is also a layer, between the Constitution and laws aimed at a particular program or problem."
+  },
+  {
+    "objectID": "study/glossary.html#letter-g",
+    "href": "study/glossary.html#letter-g",
+    "title": "Glossary",
+    "section": "G",
+    "text": "G\n\nGeneral provisions\n\nThe sections at the end of an appropriations act that set conditions on how its money may be used, numbered from Sec. 7001 in the State-foreign operations act.\nMany are repeated each year and work as standing policy for that year: notification rules, the coup restriction in Sec. 7008, and country-specific conditions. They expire with the act unless they say otherwise, so check the fiscal year before relying on one. See the State-foreign ops appropriations.\nWhere it comes up: Unit 3: Paying for foreign policy"
+  },
+  {
+    "objectID": "study/glossary.html#letter-i",
+    "href": "study/glossary.html#letter-i",
+    "title": "Glossary",
+    "section": "I",
+    "text": "I\n\nImplementing partner\n\nA nongovernmental organization, contractor, or international organization that carries out an aid program under a U.S. grant or contract.\nMost U.S. foreign aid is delivered this way rather than by government staff. Executive Order 14169 paused new obligations and disbursements to such partners in 2025, and the litigation that followed was brought largely by them.\n\nIndependent establishment\n\nAn executive branch agency that is not part of a cabinet department, as the 1998 reorganization act made USAID.\nSec. 1413 of the Foreign Affairs Reform Act (22 U.S.C. 6563) recognized USAID as one, with its Administrator under the foreign policy guidance of the Secretary of State. Whether a President can absorb such an agency without Congress was the question raised by the 2025 wind-down.\nWhere it comes up: Unit 2: Running the State Department and the Foreign Service"
+  },
+  {
+    "objectID": "study/glossary.html#letter-j",
+    "href": "study/glossary.html#letter-j",
+    "title": "Glossary",
+    "section": "J",
+    "text": "J\n\nJoint explanatory statement\n\nThe negotiators’ account of how the final bill settled the differences between the House and Senate, printed with the bill.\nFor an appropriations act it carries tables of how much each program gets within an account and directions to agencies. It is not law, but agencies generally follow it, and the State-foreign operations act often requires that funds be made available in the amounts it lists.\nWhere it comes up: How foreign aid money moves"
+  },
+  {
+    "objectID": "study/glossary.html#letter-l",
+    "href": "study/glossary.html#letter-l",
+    "title": "Glossary",
+    "section": "L",
+    "text": "L\n\nLeahy vetting\n\nChecking a foreign security unit for credible information of gross human rights violations before it gets U.S. help.\nThe Leahy Laws bar aid to a unit, not to a country, so the United States can keep working with other units. The State Department’s version covers aid under the Foreign Assistance Act and the Arms Export Control Act; the Defense Department’s covers its own training and equipment. Aid can resume when the government takes effective steps to bring those responsible to justice."
+  },
+  {
+    "objectID": "study/glossary.html#letter-n",
+    "href": "study/glossary.html#letter-n",
+    "title": "Glossary",
+    "section": "N",
+    "text": "N\n\nNational emergency\n\nA presidential declaration that unlocks emergency powers Congress has already written into other laws.\nUnder the National Emergencies Act the President must name the powers being used and renew the declaration every year, or it lapses. Dozens are in effect, most of them sanctions programs under IEEPA."
+  },
+  {
+    "objectID": "study/glossary.html#letter-o",
+    "href": "study/glossary.html#letter-o",
+    "title": "Glossary",
+    "section": "O",
+    "text": "O\n\nObligation\n\nA binding commitment to pay, such as a signed contract or an awarded grant.\nMoney moves in steps: Congress appropriates it, the Office of Management and Budget apportions it, the agency obligates it, and the Treasury pays it out, which is called an outlay. Funds must be obligated before the appropriation expires; the account then closes for good five years later (31 U.S.C. 1552).\nWhere it comes up: How foreign aid money moves\n\nOrganic statute\n\nThe law that creates an agency or sets out its basic structure and authorities.\nFor the State Department it is the State Basic Authorities Act, which Congress amends when it creates, renames, or protects an office. The State Dept. Authorization (2026) used it to write the Department’s senior positions and bureaus into law.\nWhere it comes up: Unit 2: Running the State Department and the Foreign Service"
+  },
+  {
+    "objectID": "study/glossary.html#letter-p",
+    "href": "study/glossary.html#letter-p",
+    "title": "Glossary",
+    "section": "P",
+    "text": "P\n\nPocket rescission\n\nA rescission proposal sent so late in the fiscal year that the funds expire before the 45-day review period ends.\nGAO has said the Impoundment Control Act does not permit it. The President sent one for foreign aid funds in August 2025 and another in September 2026; in September 2025 the Supreme Court let the 2025 funds be withheld while litigation continued, without deciding whether the practice is lawful.\nWhere it comes up: Unit 3: Paying for foreign policy\n\nPositive law title\n\nA U.S. Code title that Congress has itself enacted, so the text in the Code is the law.\nTitle 22, where most foreign affairs law is filed, is not positive law: the Code is only evidence of the law there, and the enacted statutes control if the two differ (1 U.S.C. 204(a)). That is why bills amend the Foreign Assistance Act by its own section numbers, such as ‘section 620M of the Foreign Assistance Act of 1961’, rather than by Code section."
+  },
+  {
+    "objectID": "study/glossary.html#letter-r",
+    "href": "study/glossary.html#letter-r",
+    "title": "Glossary",
+    "section": "R",
+    "text": "R\n\nRecognition power\n\nThe power to decide which foreign governments the United States recognizes, which the Supreme Court held belongs to the President alone (Zivotofsky v. Kerry, 2015).\nThe Court grounded it chiefly in the President’s power to receive ambassadors (Art. II, Sec. 3). The case is one of the few in which the Court has drawn a boundary between the branches in foreign affairs; practice settles most of the division. See the Constitution (foreign affairs).\nWhere it comes up: Unit 1: Where foreign affairs powers come from\n\nReprogramming\n\nShifting money from one purpose to another within the same appropriation account.\nNo new law is needed, because the money stays in its account; the check is notice to Congress. Sec. 634A of the Foreign Assistance Act and the general provisions of the State-foreign operations act require advance notice to the committees before foreign aid funds are reprogrammed. Moving money between accounts is a transfer, which needs authority in law.\nWhere it comes up: How foreign aid money moves\n\nRescission\n\nA law that cancels money Congress has already provided, before it is obligated.\nThe President may propose one in a special message under the Impoundment Control Act and hold the funds for 45 days of continuous session; if Congress does not pass it, the money must be released. Congress enacted one in July 2025, the Rescissions Act of 2025. A pocket rescission is proposed so late in the fiscal year that the funds expire first. GAO says the act does not permit that; in 2025 the Supreme Court let funds be withheld while the question is litigated.\nWhere it comes up: How foreign aid money moves"
+  },
+  {
+    "objectID": "study/glossary.html#letter-s",
+    "href": "study/glossary.html#letter-s",
+    "title": "Glossary",
+    "section": "S",
+    "text": "S\n\nSigning statement\n\nA President’s written comment on signing a bill into law, sometimes saying how the administration will read it.\nIt is not law and cannot change the act. It shows which provisions a President thinks intrude on presidential power and may read narrowly; signing the 2026 State Department authorization, President Trump objected to sections that he said dictate U.S. positions in foreign affairs. GovInfo publishes the statements.\n\nSource credit\n\nThe note at the end of each U.S. Code section that names the laws that enacted and amended it, with their Statutes at Large pages.\nBecause Title 22 is not positive law, the source credit is how to get from a Code section back to the act Congress would amend, and to that act’s section number. The amendment notes below it describe each later change.\nWhere it comes up: Unit 1: Where foreign affairs powers come from\n\nSpecial message\n\nThe President’s message to Congress proposing a rescission or reporting a deferral under the Impoundment Control Act.\nA rescission proposal starts the 45-day period during which the funds may be held (2 U.S.C. 683). Special messages are printed in the Federal Register. The Rescissions Act of 2025 enacted cuts proposed in the special message of June 3, 2025.\nWhere it comes up: Unit 3: Paying for foreign policy\n\nStatutes at Large\n\nThe official record of every law Congress enacts, in the order passed, cited by volume and page, such as 75 Stat. 424.\nIt is legal evidence of the law in every court (1 U.S.C. 112). A new law first appears under a public law number, such as Pub. L. 87-195, and is then bound into the Statutes at Large. Use it to see exactly what Congress passed, and the U.S. Code to see the law with later amendments worked in."
+  },
+  {
+    "objectID": "study/glossary.html#letter-t",
+    "href": "study/glossary.html#letter-t",
+    "title": "Glossary",
+    "section": "T",
+    "text": "T\n\nThreshold program\n\nMillennium Challenge Corporation assistance for a country that falls just short of eligibility for a compact.\nThe Millennium Challenge Act provides for threshold programs alongside compacts. Eligibility for both turns on the board’s reading of published third-party indicators.\nWhere it comes up: Unit 4: Development assistance"
+  },
+  {
+    "objectID": "study/glossary.html#letter-u",
+    "href": "study/glossary.html#letter-u",
+    "title": "Glossary",
+    "section": "U",
+    "text": "U\n\nUnobligated balance\n\nMoney an agency has received but not yet committed by contract or grant.\nBalances that are still unobligated are what a rescission can cancel and what a pause holds up. The Rescissions Act of 2025 cancelled unobligated balances in more than a dozen foreign aid accounts; money already obligated to a grant or contract was not touched.\nWhere it comes up: How foreign aid money moves"
   },
   {
     "objectID": "study/timeline.html",
@@ -1895,5 +2077,117 @@
     "title": "Timeline",
     "section": "Reorganization and great-power rivalry",
     "text": "Reorganization and great-power rivalry\n\n\n\n2018\n\n\nBetter Utilization of Investments Leading to Development Act of 2018 (BUILD Act) In force Specific authorization\n\nDivision F of the FAA Reauthorization Act of 2018, a Federal Aviation Administration bill.\n\n\n\n\n\n2025\n\n\nDepartment of State Authorization Act for Fiscal Year 2026 In force Specific authorization\n\nDivision E of the FY2026 defense authorization. It writes the State Department’s senior structure into law, establishing in the State Department Basic Authorities Act the Under Secretaries for Management and for Political Affairs and the assistant secretaries and bureaus for each region and major function.\n\n\n\n\n\n2025\n\n\nExecutive Order 14169: Reevaluating and Realigning United States Foreign Aid In force Executive order\n\nOrdered an immediate 90-day pause in new obligations and disbursements of foreign development assistance, pending reviews of each program for efficiency and consistency with the President’s foreign policy, and directed the Office of Management and Budget to enforce the pause through its apportionment authority.\n\n\n\n\n\n2025\n\n\nRescissions Act of 2025 In force Specific authorization\n\nCancelled unobligated foreign assistance and international organization funds, and the Corporation for Public Broadcasting’s advance appropriations, that the President had proposed to rescind in a special message of June 3, 2025 under Sec. 1012 of the Impoundment Control Act."
+  },
+  {
+    "objectID": "study/units/foundations.html",
+    "href": "study/units/foundations.html",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "",
+    "text": "All units | Next: Unit 2. Running the State Department and the Foreign Service\nThe Constitution splits foreign affairs powers between Congress and the President. Congress holds the purse, regulates commerce with foreign nations, and defines offenses against the law of nations. The President makes treaties with the consent of two thirds of the Senators present, appoints ambassadors with the Senate’s consent, and receives foreign ambassadors. Practice settles most of the line between them; the Supreme Court has decided only a few boundary questions. Statutes carry these powers into practice, and most of them are filed in Title 22 of the U.S. Code.\nRead the Constitution entry first and sort its clauses by branch, then use the Title 22 entry as a map of where the laws sit. The further readings show two clauses at work: the Case-Zablocki Act answers the Treaty Clause by requiring notice of the agreements made without the Senate, and the annual State-foreign operations act is the spending power and the appropriations clause in action."
+  },
+  {
+    "objectID": "study/units/foundations.html#what-you-should-be-able-to-do",
+    "href": "study/units/foundations.html#what-you-should-be-able-to-do",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "What you should be able to do",
+    "text": "What you should be able to do\n\nName the constitutional clauses Congress and the President each draw on in foreign affairs.\nExplain why every foreign aid program depends on Congress’s spending power and the appropriations clause.\nFind where a foreign affairs statute sits in the U.S. Code, and explain why the act, not Title 22, is the law to cite."
+  },
+  {
+    "objectID": "study/units/foundations.html#reading-path",
+    "href": "study/units/foundations.html#reading-path",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "Reading path",
+    "text": "Reading path\nRead these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.\n\nConstitution (foreign affairs) 1788 In force Constitution\nThe Constitution splits foreign affairs powers between Congress and the President. Congress holds the purse, regulates commerce with foreign nations, and defines offenses against the law of nations; the President makes treaties with the Senate’s consent, appoints ambassadors with its consent, and receives foreign ambassadors.\nStudy note. Read the six clauses under key provisions and sort them: which belong to Congress, which to the President, and which need both, such as treaties and ambassadors. Then read why it matters: the spending power and the appropriations clause are why no program in this wiki can run without an appropriation.\nRead it: readable text  I have read this\n\n\nTitle 22 U.S.C. 1926 In force Code title overview\nThe title of the U.S. Code for diplomacy and foreign assistance. It holds the State Department’s authorities, the Foreign Service, foreign aid, arms export controls, and most country-specific sanctions and policy statutes.\nStudy note. Read it as a map: State Department organization and the Foreign Service, foreign assistance from sec. 2151, arms export control from sec. 2751, UN participation, and program statutes such as HIV/AIDS and development finance. Title 22 is not positive law, so the underlying acts control: cite the act, with the Code section in parentheses. Food aid is the main exception, filed in Title 7.\nRead it: current code  I have read this"
+  },
+  {
+    "objectID": "study/units/foundations.html#how-they-connect",
+    "href": "study/units/foundations.html#how-they-connect",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "How they connect",
+    "text": "How they connect\nCore and further readings with the relationships recorded between them. Select a statute to highlight its links and get a link to its page; select a line to see why the two laws connect.\n\n\n\n\n\n\n\n\nLead topic (color)Constitution and Code State Department Power of the purse International organizations Treaties and agreements\n\n\nStatus (shape)In force or partly lapsed\n\n\nRelationship (arrow)relies on funded through related to\n\n\nRead an arrow as a sentence: the law at the tail amends, relies on (and so on) the law at the head. Select a line for the details."
+  },
+  {
+    "objectID": "study/units/foundations.html#further-reading",
+    "href": "study/units/foundations.html#further-reading",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "Further reading",
+    "text": "Further reading\n\nCase-Zablocki Act: Requires the Secretary of State to send Congress the text of international agreements other than treaties.\nState-foreign ops appropriations: The annual law that funds the State Department and foreign assistance, including development aid, global health, humanitarian aid, contributions to international organizations, and security assistance.\nUN Participation Act: Governs U.S. participation in the United Nations: how the U.S. representative and other delegates are appointed, how the United States carries out Security Council decisions, and the terms on which U.S. forces may be made available to the Council.\nState Basic Authorities Act: The organic statute of the State Department. It sets out the Secretary’s management authorities, the department’s senior positions, and a long list of operating powers that have been added over the decades."
+  },
+  {
+    "objectID": "study/units/foundations.html#key-terms",
+    "href": "study/units/foundations.html#key-terms",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "Key terms",
+    "text": "Key terms\nEach term links to a fuller explanation in the glossary.\n\nAppropriations clause\n\nThe constitutional rule that no money may be drawn from the Treasury except under an appropriation made by law (Art. I, Sec. 9, cl. 7).\n\nRecognition power\n\nThe power to decide which foreign governments the United States recognizes, which the Supreme Court held belongs to the President alone (Zivotofsky v. Kerry, 2015).\n\nSource credit\n\nThe note at the end of each U.S. Code section that names the laws that enacted and amended it, with their Statutes at Large pages."
+  },
+  {
+    "objectID": "study/units/foundations.html#issues-for-congress",
+    "href": "study/units/foundations.html#issues-for-congress",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "Issues for Congress",
+    "text": "Issues for Congress\nQuestions that recur in oversight and legislation, with the main arguments on each side. There is no answer key; they are for discussion and briefing preparation.\n\n1. How far do the President’s foreign affairs powers reach over funds Congress has appropriated?\nThe 2025 pause in foreign aid under EO 14169 (foreign aid pause) and the cancellation and withholding of aid funds since then raised the question, and the courts had not finally resolved it when this unit was written.\n\nSome argue the President’s constitutional role in foreign affairs allows pausing or redirecting aid that does not fit the nation’s foreign policy.\nOthers argue the appropriations clause and the Impoundment Control Act require the executive to spend funds as Congress provided unless Congress agrees otherwise.\n\n\n\n2. Should more international commitments go to the Senate as treaties?\nExecutive agreements far outnumber treaties made with the Senate’s consent. The Case-Zablocki Act requires their texts to be sent to Congress, and its 2022 amendments added public posting and a statement of the legal authority for each.\n\nSome argue Senate consent gives major commitments democratic legitimacy and makes them harder for a later administration to undo.\nOthers argue executive agreements, many of them authorized by statute, let the United States act quickly, and that the 2022 transparency rules give Congress enough visibility."
+  },
+  {
+    "objectID": "study/units/foundations.html#check-yourself",
+    "href": "study/units/foundations.html#check-yourself",
+    "title": "Unit 1: Where foreign affairs powers come from",
+    "section": "Check yourself",
+    "text": "Check yourself\nTry to answer each question before opening it.\n\n\n\n\n\n\nTip1. Which parts of the Constitution make every foreign aid program depend on Congress?\n\n\n\n\n\nThe spending power in Art. I, Sec. 8, cl. 1, under which foreign aid is spent, and the appropriations clause in Art. I, Sec. 9, cl. 7, which bars drawing money from the Treasury except under an appropriation made by law. See the Constitution (foreign affairs).\n\n\n\n\n\n\n\n\n\nTip2. What does the Senate’s role in treaties require, and how did Congress respond to agreements made without it?\n\n\n\n\n\nA treaty needs the consent of two thirds of the Senators present. Executive agreements, made without that consent, far outnumber treaties, and the Case-Zablocki Act requires the Secretary of State to send Congress their texts.\n\n\n\n\n\n\n\n\n\nTip3. Why cite “sec. 1 of the State Department Basic Authorities Act of 1956 (22 U.S.C. 2651a)” rather than the Code section alone?\n\n\n\n\n\nTitle 22 is not positive law, so the underlying acts control. Congress amends the act, and the Code section is where that act is filed. See Title 22 U.S.C..\n\n\n\n\n\n\n\n\n\nTip4. Name a foreign affairs boundary question the Supreme Court has decided.\n\n\n\n\n\nWhether the power to recognize foreign governments belongs to the President alone; the Court held that it does in Zivotofsky v. Kerry (2015). See the Constitution (foreign affairs).\n\n\n\n\nAll units | Next: Unit 2. Running the State Department and the Foreign Service"
+  },
+  {
+    "objectID": "study/units/state-department.html",
+    "href": "study/units/state-department.html",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "",
+    "text": "Previous: Unit 1. Where foreign affairs powers come from | All units | Next: Unit 3. Paying for foreign policy\nTwo framework statutes hold up the State Department. The Basic Authorities Act of 1956 is its organic statute: the Secretary’s management authorities, the senior positions, and a long list of operating powers. The Foreign Service Act of 1980 is the personnel law for diplomats: a career service with rank held by the person, competitive promotion, the Senior Foreign Service, and the chief of mission’s authority over the executive branch employees in a country. Two later laws changed the structure: the 1998 reorganization act folded two agencies into the Department and gave USAID a statutory existence, and the fiscal 2026 authorization wrote the Department’s senior positions and bureaus into law.\nRead the two framework statutes first, then the two laws that reshaped the Department. Watch the line between what the Secretary may organize alone and what Congress has fixed in law: the 2026 act requires notice to Congress before a bureau’s jurisdiction changes or staff at certain posts are cut deeply. The 2025 wind-down of USAID, carried out without new legislation, tests that line."
+  },
+  {
+    "objectID": "study/units/state-department.html#what-you-should-be-able-to-do",
+    "href": "study/units/state-department.html#what-you-should-be-able-to-do",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "What you should be able to do",
+    "text": "What you should be able to do\n\nExplain what the Basic Authorities Act and the Foreign Service Act each do.\nDescribe chief of mission authority and the one group of employees outside it.\nExplain how Congress has used statute to fix the Department’s structure, from 1998 to 2025.\nExplain the legal question raised by the 2025 wind-down of USAID."
+  },
+  {
+    "objectID": "study/units/state-department.html#reading-path",
+    "href": "study/units/state-department.html#reading-path",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "Reading path",
+    "text": "Reading path\nRead these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.\n\nState Basic Authorities Act 1956 In force Framework statute\nThe organic statute of the State Department. It sets out the Secretary’s management authorities, the department’s senior positions, and a long list of operating powers that have been added over the decades.\nStudy note. Read Sec. 1 (22 U.S.C. 2651a) for the senior positions, including the HIV/AIDS coordinator in subsection (f). When Congress creates, renames, or protects an office, it usually amends this act; the PEPFAR Act and the State Dept. Authorization (2026) both did.\nRead it: enacted text (scan), readable text, current code  I have read this\n\n\nForeign Service Act 1980 In force Framework statute\nThe personnel law for U.S. diplomats. It establishes a career Foreign Service based on merit, with rank held by the person and not the job, competitive promotion, and worldwide availability.\nStudy note. Read Sec. 207 (22 U.S.C. 3927) on chief of mission authority and Sec. 304 on choosing ambassadors for competence. Note the time-in-class limits in sec. 607 (22 U.S.C. 4007), carried forward from the Foreign Service Act of 1946.\nRead it: enacted text (scan), readable text, current code  I have read this\n\n\nForeign Affairs Reform Act 1998 In force Framework statute\nDivision G of the FY1999 omnibus appropriations act. It folded the Arms Control and Disarmament Agency and the U.S. Information Agency into the State Department and, for the first time, gave USAID a statutory existence as an independent establishment.\nStudy note. Read Sec. 1413 (22 U.S.C. 6563), which made USAID an independent establishment under the Secretary of State’s foreign policy guidance. Then read the status note: in 2025 USAID’s remaining functions moved into the State Department without new legislation, and the provisions on the agency have not been repealed.\nRead it: enacted text, readable text, current code  I have read this\n\n\nState Dept. Authorization (2026) 2025 In force Specific authorization\nDivision E of the FY2026 defense authorization. It writes the State Department’s senior structure into law, establishing in the State Department Basic Authorities Act the Under Secretaries for Management and for Political Affairs and the assistant secretaries and bureaus for each region and major function. It also requires notice to Congress before the Department changes a bureau’s jurisdiction or makes deep staff cuts at certain posts.\nStudy note. Read Secs. 5111-5162 for the positions and bureaus written into the Basic Authorities Act, then the notice rules in Sec. 5142 (bureau jurisdiction) and Sec. 5177 (staff cuts at covered posts). Note how it reached law: as Division E of the fiscal 2026 defense authorization.\nRead it: enacted text, readable text, current code  I have read this"
+  },
+  {
+    "objectID": "study/units/state-department.html#how-they-connect",
+    "href": "study/units/state-department.html#how-they-connect",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "How they connect",
+    "text": "How they connect\nCore and further readings with the relationships recorded between them. Select a statute to highlight its links and get a link to its page; select a line to see why the two laws connect.\n\n\n\n\n\n\n\n\nLead topic (color)Constitution and Code State Department Development Health and humanitarian\n\n\nStatus (shape)In force or partly lapsed\n\n\nRelationship (arrow)amends related to\n\n\nRead an arrow as a sentence: the law at the tail amends, relies on (and so on) the law at the head. Select a line for the details."
+  },
+  {
+    "objectID": "study/units/state-department.html#further-reading",
+    "href": "study/units/state-department.html#further-reading",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "Further reading",
+    "text": "Further reading\n\nTitle 22 U.S.C.: The title of the U.S. Code for diplomacy and foreign assistance. It holds the State Department’s authorities, the Foreign Service, foreign aid, arms export controls, and most country-specific sanctions and policy statutes.\nPEPFAR Act: The law behind the President’s Emergency Plan for AIDS Relief (PEPFAR). It required a five-year global strategy against HIV/AIDS, created a Global AIDS Coordinator at the State Department to lead all U.S. international HIV/AIDS programs, and added HIV/AIDS, tuberculosis, and malaria authorities to the Foreign Assistance Act.\nEO 14169 (foreign aid pause): Ordered an immediate 90-day pause in new obligations and disbursements of foreign development assistance, pending reviews of each program for efficiency and consistency with the President’s foreign policy, and directed the Office of Management and Budget to enforce the pause through its apportionment authority.\nConstitution (foreign affairs): The Constitution splits foreign affairs powers between Congress and the President. Congress holds the purse, regulates commerce with foreign nations, and defines offenses against the law of nations; the President makes treaties with the Senate’s consent, appoints ambassadors with its consent, and receives foreign ambassadors."
+  },
+  {
+    "objectID": "study/units/state-department.html#key-terms",
+    "href": "study/units/state-department.html#key-terms",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "Key terms",
+    "text": "Key terms\nEach term links to a fuller explanation in the glossary.\n\nOrganic statute\n\nThe law that creates an agency or sets out its basic structure and authorities.\n\nForeign Service\n\nThe career personnel system for U.S. diplomats under the Foreign Service Act, with rank held by the person rather than the job.\n\nIndependent establishment\n\nAn executive branch agency that is not part of a cabinet department, as the 1998 reorganization act made USAID."
+  },
+  {
+    "objectID": "study/units/state-department.html#issues-for-congress",
+    "href": "study/units/state-department.html#issues-for-congress",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "Issues for Congress",
+    "text": "Issues for Congress\nQuestions that recur in oversight and legislation, with the main arguments on each side. There is no answer key; they are for discussion and briefing preparation.\n\n1. Should Congress fix more of the State Department’s structure in statute?\nThe State Dept. Authorization (2026) wrote the senior positions and bureaus into the Basic Authorities Act and requires notice before reorganizations. On signing it, the President listed a section creating an ambassador for the Arctic among provisions that ‘purport to dictate the position of the United States in external military and foreign affairs’.\n\nSupporters argue statutory structure gives Congress a say in how foreign policy is organized and protects functions it has funded.\nOthers argue the Secretary needs flexibility to organize the Department, and Presidents have objected to provisions that, in their view, intrude on the conduct of foreign affairs.\n\n\n\n2. Can a President wind down an agency that Congress established in law?\nIn 2025 USAID’s functions moved into the State Department without new legislation, while the provisions of the Foreign Affairs Reform Act on the agency stayed on the books. Lawsuits had not produced a final ruling on the merits when this unit was written.\n\nSome argue an agency Congress created can be abolished or absorbed only by Congress, as the 1998 act itself did for two other agencies.\nOthers argue the executive may reassign functions and end programs within existing law, and that the statute does not require the agency to operate at any particular size."
+  },
+  {
+    "objectID": "study/units/state-department.html#check-yourself",
+    "href": "study/units/state-department.html#check-yourself",
+    "title": "Unit 2: Running the State Department and the Foreign Service",
+    "section": "Check yourself",
+    "text": "Check yourself\nTry to answer each question before opening it.\n\n\n\n\n\n\nTip1. What is chief of mission authority, and who falls outside it?\n\n\n\n\n\nUnder Sec. 207 of the Foreign Service Act (22 U.S.C. 3927), the chief of mission has full responsibility for directing, coordinating, and supervising all executive branch employees in a country, except those under a U.S. area military commander.\n\n\n\n\n\n\n\n\n\nTip2. How did USAID get a statutory existence?\n\n\n\n\n\nPresident Kennedy created it by executive order after the Foreign Assistance Act was enacted, and Sec. 1413 of the Foreign Affairs Reform Act gave it a statutory existence for the first time, as an independent establishment.\n\n\n\n\n\n\n\n\n\nTip3. What must the Department do before changing a bureau’s jurisdiction or cutting staff deeply at a post?\n\n\n\n\n\nUnder the State Dept. Authorization (2026), give the appropriate committees 60 days’ notice, with a justification, before changing a bureau’s geographic or functional jurisdiction (Sec. 5142), and 30 days’ notice, with a certification, before cutting U.S. Foreign Service personnel at a covered post by 10 percent or more (Sec. 5177).\n\n\n\n\n\n\n\n\n\nTip4. Which law does Congress usually amend to create or protect a State Department office?\n\n\n\n\n\nThe State Basic Authorities Act, the Department’s organic statute. The PEPFAR Act used it to create the HIV/AIDS coordinator, and the State Dept. Authorization (2026) wrote the senior positions and bureaus into it.\n\n\n\n\nPrevious: Unit 1. Where foreign affairs powers come from | All units | Next: Unit 3. Paying for foreign policy"
   }
 ]
