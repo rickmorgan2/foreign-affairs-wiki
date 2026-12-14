@@ -40,6 +40,14 @@ R/helpers.R                 loaders, vocabularies, layers, eras, colors, officia
 R/build_pages.R             validates data; writes statutes/*.qmd, _includes/wiki-data.html, manifests
 R/deploy.R, R/publish.R     local runner and publish mode
 R/check_site.R              `check` mode: internal links, and phone width and JS errors with chromote
+R/dos_helpers.R             organization section (D-005): file layout, vocabularies, loaders, link builders
+R/dos_validate.R            organization section: validation run by every build; dos_check_links() by hand
+R/dos_fetch.R               organization section: polite, cached fetching (dos_fetch, dos_register_local); never run by the build
+R/dos_pages.R               organization section: unit page generator (not wired to the render until Phase 8)
+data/registry/*.csv         organization registry: units, authorities, amendment_targets, sources, vocab (source of truth)
+data/review/*.csv           organization review lists: conflicts, unverified
+data/raw/                   cached downloads for the organization section; ignored by git
+state-dept/index.qmd        organization overview, a placeholder outside the menu and search until Phase 8
 assets/*.js                 graph, statute table, statute-page graph
 statutes/*.qmd              GENERATED, never edit
 docs/                       GENERATED site; ignored by git
@@ -160,7 +168,7 @@ Model one full overseas mission, a real post so every element can be sourced. De
 
 ### Data model
 
-Flat files in `data/registry/` are the source of truth; pages are generated from them. Items for human review go in `data/review/` (`conflicts.csv`, `unverified.csv`). Cached source files go in `data/raw/` (ignored by git; `sources.csv` keeps each file's hash).
+Flat files in `data/registry/` are the source of truth; pages are generated from them. Items for human review go in `data/review/` (`conflicts.csv`, `unverified.csv`). Cached source files go in `data/raw/` (ignored by git; `sources.csv` keeps each file's hash). Every file exists from Phase 1 with its header only; `dos_load()` stops if a file is missing or its columns differ from `dos_columns`. `vocab.csv` (`field`, `value`, `label`, `source_id`, `notes`) holds controlled values that must come from a source, such as unit levels from 1 FAM 010 and the current family codes; a field is checked only once it has rows, so nothing is assumed before Phase 2. A source's own date goes in `version_or_ct` (for a FAM chapter, its transmittal number and date): the rule against active units resting only on pre-2025 sources reads the latest year there.
 
 `units.csv`: `unit_id` (stable slug, e.g. `m-ca-vo`), `office_symbol`, `official_name` (exactly as in the source), `short_name`, `unit_level` (per 1 FAM 010; `center`, `directorate`, `staff` only if the source uses them), `unit_category` (regional bureau, functional bureau, special envoy office, post-related ...), `parent_id` (blank only for `S`), `family` (S, D, P, E, T, M, R, F), `head_title`, `senate_confirmed` (TRUE, FALSE, unknown), `status` (active, abolished, merged, renamed, unverified), `successor_id`, `fam_section` (e.g. `1 FAM 241`), `fam_ct`, `functions_summary` (one to three sentences paraphrased from the FAM), `source_ids` (semicolon-separated), `unit_scope` (domestic or post), `post_id`, `agency` (State, or the home agency at post), `functional_parent_id`, `com_authority` (TRUE if under Chief of Mission authority), `as_of`, `notes`, `reorg_tier` (1 to 5), `reorg_instrument` (e.g. "Act of Congress amending BAA sec. 1(g)" or "Secretary's authority + CN under 22 U.S.C. 2706 + 1 FAM update"), `functions_movable_admin` (TRUE if 2651a(a)(3)-(4) lets functions move without legislation; FALSE for IG and CFO authorities).
 
@@ -198,7 +206,7 @@ Separately, and rate-limited rather than on every build: every `url` in `authori
 
 Each starts with a short plan for the owner's approval (`CLAUDE.md`).
 
-1. **Scaffold:** registry and review files with headers, the section's R files (loaders, link builders, polite fetching, generation, validation) wired into the build, a placeholder overview page outside the menu.
+1. **Scaffold:** registry and review files with headers, the section's R files (loaders, link builders, polite fetching, generation, validation) wired into the build, a placeholder overview page outside the menu. **Done December 14, 2026:** the files and the four `R/dos_*.R` scripts; the validation runs in `R/build_pages.R` and passed on the empty registry; a throwaway test on fake data (kept out of the repo) confirmed that each rule catches its fault (16 of 16) and that a unit page generates. The FAM link pattern in `dos_fam_url()` is still to be confirmed in Phase 2.
 2. **Source acquisition:** fetch and cache 1 FAM (all organization chapters and exhibits), the data.gov dataset, the current org chart, and CN 25-032; write `sources.csv`.
 3. **Skeleton registry:** families, bureaus, and offices from the dataset, the org chart, and the reorganization documents, reconciled against 1 FAM, with conflicts listed.
 4. **Depth:** divisions, branches, and other sub-office units from FAM exhibits and bureau pages; anything below the office level found in only one source is `unverified`.

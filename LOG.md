@@ -6,7 +6,34 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Coverage batch 6: offices created by subject-matter laws (uncommitted; D-008, D-005)
+### Organization section, Phase 1: scaffold (uncommitted; D-005)
+
+**Task:** Build the frame for the State Department organization map (the owner's "complete breakdown of the Department"), with no Department data yet. Plan approved by the owner on December 14.
+
+**What changed**
+- `wiki/R/dos_helpers.R`: the column layout of every registry and review file (`dos_columns`), vocabularies fixed by the data model (statuses, kinds of authority, tiers 1 to 5, scope, target roles), loaders that stop on a missing file or wrong columns, and link builders for the U.S. Code (uscode.house.gov), eCFR, GovInfo public laws, and the FAM (pattern still to be confirmed). Functions carry a `dos_` prefix; the wiki already has a `load_units()` for study units.
+- `wiki/R/dos_validate.R`: the README's validation rules: one root `S`, no cycles or orphans, unique active office symbols, sources for every unit, an authority for every active unit (administrative rows must cite 2651a(a)(4) and 2656), a tier for every unit, a primary amendment target in drafter form for Tiers 1 to 3, expiring appropriations targets, operative text under 25 words, complete post units, and no active unit on pre-2025 sources alone. `dos_check_links()` checks urls politely, by hand only.
+- `wiki/R/dos_fetch.R`: `dos_fetch()` caches into `data/raw/`, records date and SHA-256 in `sources.csv`, never re-downloads unless told to, waits 5 seconds between requests to a host, uses a generic client name, and stops with the url when a site refuses (401, 403, 429, or a challenge page); `dos_register_local()` records a file the owner downloads by hand.
+- `wiki/R/dos_pages.R`: the unit page generator (breadcrumb, details, units under it, authorities table, reorganization box with the Tier 1 note, sources, footer). Not wired to the render until Phase 8.
+- `wiki/data/registry/` (units, authorities, amendment_targets, sources, vocab) and `wiki/data/review/` (conflicts, unverified): headers only. `vocab.csv` is new: controlled values that must come from a source (1 FAM 010 levels, family codes) are recorded there with their source instead of being hard-coded.
+- `R/build_pages.R` runs the validation after the wiki's own checks and stops on any problem; `_quarto.yml` renders `state-dept/*.qmd`; `wiki/state-dept/index.qmd` is a placeholder overview, not in the menu, excluded from search, with a noindex tag; `.gitignore` ignores `wiki/data/raw/`.
+- Tests: a throwaway script on fake data, kept in the scratchpad and out of the repo: the empty registry and a valid fake registry pass; 16 planted faults, one per rule, are all caught; a sample unit page generates. In the repo, one bad row added to `units.csv` stopped the build with five listed problems, and the build passed again once it was removed.
+- Build: 76 statute pages, 2 executive order pages, 14 who's who entries, 131 edges, 300 source links (285 official); "Organization registry: 0 units, 0 authorities, 0 sources; validation passed." Check: 96 pages, 0 broken links; 12 phone pages, 0 problems.
+
+**Why / decisions**
+- No fetching and no units in this phase, as planned; Phase 2 (sources) gets its own plan for approval.
+- The rule against stale units reads the source's own date from `version_or_ct`, since `retrieved_date` is always recent; a source with no year there is not counted either way.
+
+**Open threads**
+- Commit and publish Phase 1 (the placeholder page goes live but stays hidden).
+- Phase 2 plan: fetch and cache 1 FAM's organization chapters and exhibits, the data.gov dataset, the official org chart, and CN 25-032; confirm the FAM link pattern; expect some State sites to refuse scripts, in which case the owner downloads by hand.
+- Recheck the farm bill food aid entries, `irfa-1998` (USCIRF), and `sfops-approps-annual` when the December stopgap is published.
+- The national security wiki's `smith-mundt-1948` could take the Fulbright-Hays sec. 111 record; `fraa-1972` there could note the Deputy Secretary (sec. 103).
+- `state-auth-2026` (shared): reword "wrote ... consular affairs" in both wikis (the bureau came in 2021, sec. 5103).
+- Study units 5 to 8; the build lists more than 60 statutes in no unit. `topics.yml` has `units: []` for every topic.
+- Coverage batches 7 to 10; D-007.
+
+### Coverage batch 6: offices created by subject-matter laws (committed in 942c428, published in b6083cd; D-008, D-005)
 
 **Task:** Add the laws that created named State Department offices and envoys, which the organization section will cite as establishing statutes.
 
@@ -23,8 +50,7 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - Section numbers not confirmed in the text read (IRFA sec. 102, Levinson sec. 302) were left off; the Code citation stands alone.
 
 **Open threads**
-- Commit and publish this batch.
-- Organization section Phase 1: plan drafted for the owner's approval (the owner asked on December 14 that the complete breakdown of the Department stay in the plan; it does, as D-005).
+- Organization section Phase 1: approved and done; see the entry above.
 - Recheck the farm bill food aid entries, `irfa-1998` (USCIRF), and `sfops-approps-annual` when the December stopgap is published.
 - The national security wiki's `smith-mundt-1948` could take the Fulbright-Hays sec. 111 record; `fraa-1972` there could note the Deputy Secretary (sec. 103).
 - `state-auth-2026` (shared): reword "wrote ... consular affairs" in both wikis (the bureau came in 2021, sec. 5103).

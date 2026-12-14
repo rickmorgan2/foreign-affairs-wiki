@@ -1,0 +1,42 @@
+---
+title: "State Department organization"
+subtitle: "In preparation: a sourced map of the Department, from the Secretary down"
+search: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+```{r}
+#| include: false
+source("R/helpers.R")
+source("R/dos_helpers.R")
+reg <- dos_load()
+n_units <- nrow(reg$units)
+n_auth <- nrow(reg$authorities)
+n_src <- nrow(reg$sources)
+```
+
+::: {.callout-note}
+This section is being built and is not yet linked from the menu. Nothing on it should be cited
+until it is finished.
+:::
+
+When complete, this section will map the State Department's organization from the Secretary
+down to the lowest publicly documented unit, with one embassy shown in full. Each unit will
+have its own page giving its official name and office symbol, its place in the hierarchy, its
+functions, every legal authority behind it with a link to the text, and what it would take to
+abolish, merge, rename, or move it, down to the provision Congress would have to amend.
+
+Every fact will carry its source and the date it was retrieved, and anything that could not be
+confirmed from a primary source will be marked unverified. The Department was reorganized in
+2025, so each unit also carries an "as of" date.
+
+The statutes the map relies on already have pages in this wiki: the
+[State Department Basic Authorities Act](../statutes/state-basic-1956.qmd), the
+[Foreign Service Act](../statutes/fsa-1980.qmd), the
+[authorization acts](../statutes/fraa-1994.qmd) that wrote the Department's organization into
+law, and the [laws that created particular offices](../statutes/irfa-1998.qmd).
+
+**Progress so far:** `r n_units` units, `r n_auth` authorities, and `r n_src` sources recorded.
+
+*Compiled from public sources. Not an official Department of State product.*

@@ -48,3 +48,6 @@ rsconnect/
 # The built site lives on the gh-pages branch, not here (published by `Rscript R/deploy.R publish`)
 wiki/docs/
 /.site/
+
+# cached source files for the State Department organization section (hashes are in data/registry/sources.csv)
+wiki/data/raw/

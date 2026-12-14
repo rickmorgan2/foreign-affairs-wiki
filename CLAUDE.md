@@ -9,6 +9,8 @@ What's true now about this repo. History is in `LOG.md`; decisions are in `DECIS
 | `wiki/` | The foreign affairs and assistance legislation wiki. Quarto site built with R; the engine is a copy of the national security wiki's (`../NatSecLaw/natsec-wiki/`), adapted (D-001). |
 | `wiki/CLAUDE_README.md` | Wiki schema, vocabularies, accuracy rules, watch list and statute inventory. **Read it before editing wiki data.** |
 | `wiki/docs/` | The generated site, built locally and ignored by git. `publish` copies it to the `gh-pages` branch, which GitHub Pages serves. Never edit by hand. |
+| `wiki/data/registry/`, `wiki/data/review/`, `wiki/R/dos_*.R`, `wiki/state-dept/` | State Department organization section (D-005): registry, review lists, its R code, and its pages. The build stops if the registry fails validation. |
+| `wiki/data/raw/` | Cached downloads for the organization section, ignored by git; `data/registry/sources.csv` records each file's date and hash. |
 | `Open wiki.cmd` | Double-click to open the wiki locally: rebuilds if any source changed, then serves it and opens the browser. |
 | `.site/` | Local git worktree of the `gh-pages` branch, written by `publish`. Ignored; never edit by hand. |
 | `wiki/.published` | Publish record written by `publish`; a change to it on main starts the Pages workflow. |

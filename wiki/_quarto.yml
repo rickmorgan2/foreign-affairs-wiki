@@ -12,6 +12,8 @@ project:
     # no court cases yet; add "cases/*.qmd" back when data/cases.yml has entries
     - "study/*.qmd"
     - "study/units/*.qmd"
+    # State Department organization section (D-005); unit pages join in Phase 8
+    - "state-dept/*.qmd"
   resources:
     - "data/*.csv"
     - ".nojekyll"

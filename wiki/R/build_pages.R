@@ -4,6 +4,8 @@
 # Quarto also runs this before every render (see _quarto.yml).
 
 source("R/helpers.R")
+source("R/dos_helpers.R")
+source("R/dos_validate.R")
 
 statutes <- load_statutes()
 edges    <- load_edges()
@@ -111,6 +113,13 @@ stopifnot(
   "superseded or repealed law without a record naming what did it" = all(gone %in% gone_named),
   "change without an edge between the two laws" = all(pair_ok)
 )
+
+# State Department organization registry (D-005): stop on any problem
+dos_reg <- dos_load()
+dos_problems <- dos_validate(dos_reg)
+if (length(dos_problems)) stop("Organization registry problems:\n", paste("-", dos_problems, collapse = "\n"))
+message("Organization registry: ", nrow(dos_reg$units), " units, ", nrow(dos_reg$authorities), " authorities, ",
+        nrow(dos_reg$sources), " sources; validation passed.")
 
 # popups need short definitions, and the glossary page a fuller explanation of each term
 wordy <- gloss$term[stringr::str_count(gloss$definition, "\\S+") > 30]
