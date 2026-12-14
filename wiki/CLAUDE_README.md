@@ -80,7 +80,7 @@ Peace Corps Act (1961), Trafficking Victims Protection Act (2000), International
 
 ## Current inventory
 
-22 statutes, 1 executive order, 37 edges, 13 Who's who entries, 54 change records (December 11, 2026).
+22 statutes, 1 executive order, 37 edges, 13 Who's who entries, 55 change records (December 14, 2026).
 
 | id | title | year | layer | status | topics |
 |---|---|---|---|---|---|
@@ -104,6 +104,6 @@ Peace Corps Act (1961), Trafficking Victims Protection Act (2000), International
 | `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force | sanctions |
 | `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force | sanctions, human-rights |
 | `human-rights-reports` | Country Reports on Human Rights Practices (FAA secs. 116(d) and 502B(b)) | 1974 | provision | in-force | human-rights |
-| `leahy-laws` | Leahy Laws | 1997 | provision | in-force | human-rights, security-assistance |
+| `leahy-laws` | Leahy Laws | 1996 | provision | in-force | human-rights, security-assistance |
 | `unpa-1945` | United Nations Participation Act of 1945 | 1945 | framework | in-force | multilateral, sanctions |
 | `case-zablocki-1972` | Case-Zablocki Act | 1972 | provision | in-force | agreements |

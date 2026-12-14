@@ -98,13 +98,15 @@
   stat: "76 Stat. 121"
   usc: "22 U.S.C. 2601 et seq."
   usc_path: "22/2601"
-  checked: "2026-12-11"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
-    In force. Its programs are funded through the Migration and Refugee Assistance account and
-    the Emergency Refugee and Migration Assistance Fund in the annual State-foreign operations
-    act. The Rescissions Act of 2025 cancelled part of the fiscal 2025 Migration and Refugee
-    Assistance balance.
+    In force. Its programs are funded in the annual State-foreign operations act. Since fiscal
+    2026 that act pays for them through the International Humanitarian Assistance account, which
+    replaced the Migration and Refugee Assistance and International Disaster Assistance accounts,
+    and through the United States Emergency Refugee and Migration Assistance Fund (Pub. L.
+    119-75, division F, title III). The Rescissions Act of 2025 cancelled part of the fiscal 2025
+    Migration and Refugee Assistance balance.
   summary: >-
     Authorizes U.S. assistance to refugees and migrants abroad, run by the State Department, and
     contributions to the UN High Commissioner for Refugees, the International Organization for
@@ -115,7 +117,11 @@
     - "Sec. 2(c): the United States Emergency Refugee and Migration Assistance Fund, available when the President determines it is important to the national interest."
   significance: >-
     It is the main authority for humanitarian aid to refugees overseas, separate from the
-    resettlement of refugees in the United States, which immigration law governs. Its money
-    comes from the [[sfops-approps-annual|State-foreign operations act]], and it was among the
-    accounts cut by the [[rescissions-2025]].
+    resettlement of refugees in the United States, which the Immigration and Nationality Act
+    governs (sec. 412, 8 U.S.C. 1522). Its money comes from the
+    [[sfops-approps-annual|State-foreign operations act]], and it was among the accounts cut by
+    the [[rescissions-2025]].
   tags: [refugees, migration, humanitarian assistance, UNHCR]
+  sources:
+    - label: "GovInfo, Pub. L. 119-75 (Division F, title III: International Humanitarian Assistance)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/75"

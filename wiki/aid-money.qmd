@@ -16,7 +16,7 @@ Foreign aid follows the same path as other federal money, with extra checks that
 
 4. **Apportionment.** The Office of Management and Budget releases the money to the agency in portions, by time period or by project (31 U.S.C. 1512 and 1513). This is the first place the executive branch can slow money down. In January 2025, [Executive Order 14169](statutes/eo-14169.qmd) directed OMB to enforce a 90-day pause on development aid through apportionment.
 
-5. **Allocation.** Within 30 days after a foreign aid appropriation becomes law, the President must tell Congress how much each country and international organization will get, by category of assistance: the *653(a) report*, after Sec. 653(a) of the Foreign Assistance Act (22 U.S.C. 2413). The requirement does not apply to continuing resolutions.
+5. **Allocation.** Within 30 days after a foreign aid appropriation becomes law, the President must tell Congress how much each country and international organization will get, by category of assistance: the *653(a) report*, after Sec. 653(a) of the Foreign Assistance Act (22 U.S.C. 2413). The annual act often adds to the requirement: the fiscal 2026 act also required, within 45 days, the report for fiscal 2025, a year funded by a full-year continuing resolution (Sec. 7019(g)).
 
 6. **Notification.** Before obligating money for anything not justified to Congress, or above the justified amount, the agency must notify the two foreign affairs committees and both Appropriations Committees 15 days ahead (Sec. 634A of the Foreign Assistance Act, 22 U.S.C. 2394-1); the appropriations act adds its own notification rules. These *congressional notifications* are where much of Congress's day-to-day control happens: a committee leader can place an informal *hold* that delays the money while questions are answered.
 
@@ -32,7 +32,7 @@ The [Impoundment Control Act](statutes/impoundment-1974.qmd) sets the rules for 
 
 | Route | What the law allows | What happened in 2025 and 2026 |
 |:--|:-----------|:-----------|
-| **Deferral** | A delay, only for contingencies, savings, or as another law provides, and never past the end of the fiscal year (2 U.S.C. 684). | The 2025 pause on foreign aid was challenged in court; the Supreme Court in March 2025 declined to set aside an order requiring payment for completed work. |
+| **Deferral** | A delay, only for contingencies, savings, or as another law provides, and never past the end of the fiscal year (2 U.S.C. 684). | The administration did not report the 2025 pause on foreign aid as a deferral. Aid groups challenged it in court; in March 2025 the Supreme Court declined to set aside an order requiring payment for completed work. |
 | **Rescission** | The President proposes cancelling funds; they may be held for 45 days of continuous session, then must be released unless Congress passes a rescission bill (2 U.S.C. 683). | Congress passed one, the [Rescissions Act of 2025](statutes/rescissions-2025.qmd), cancelling balances in more than a dozen foreign aid accounts while protecting HIV/AIDS funds and commodity food aid. |
 | **Pocket rescission** | A proposal sent so late that the 45 days outlast the funds' availability. GAO says the act does not permit it. | Sent for foreign aid funds in August 2025, and again in September 2026; in September 2025 the Supreme Court let the 2025 funds be withheld while litigation continued, without deciding whether the practice is lawful. |
 
