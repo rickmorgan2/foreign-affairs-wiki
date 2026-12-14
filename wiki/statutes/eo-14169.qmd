@@ -44,7 +44,7 @@ In force; it has not been revoked. Its 90-day pause has ended. On March 5, 2025 
 
 ## Where it sits
 
-- **Topics.** [Development assistance](index.html?topic=development) (lead topic, 8 statutes) and [The power of the purse](index.html?topic=purse) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Development assistance](index.html?topic=development) (lead topic, 11 statutes) and [The power of the purse](index.html?topic=purse) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or that changed how one is used. ([How the layers work](../about.qmd#layers))
 - **Era.** Reorganization and great-power rivalry ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 2: Running the State Department and the Foreign Service](../study/units/state-department.qmd) (further reading); [Unit 3: Paying for foreign policy](../study/units/purse.qmd) (core reading); [Unit 4: Development assistance](../study/units/development.qmd) (further reading).

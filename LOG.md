@@ -6,7 +6,32 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Organization plan folded in, study guide part 1, and a coverage plan (uncommitted; D-005 to D-008)
+### Coverage batch 1: Farm Bill food aid (uncommitted; D-008)
+
+**Task:** Add the State-relevant food aid that runs through the Farm Bill and agriculture law, beside the Food for Peace Act.
+
+**What changed**
+- New file `data/statutes/05b_food_aid.yml` with six entries: `mcgovern-dole-2002`, `food-for-progress-1985`, `emerson-trust-1980`, `food-aid-local-procurement-2008`, `section-416b-1949`, `cargo-preference-1954`.
+- `food-for-peace-1954`: status note and a new provision on sec. 408 (7 U.S.C. 1736b), the deadline for new agreements; checked date December 14.
+- 9 change records (64 in all), 9 edges (46), readable-text links for the four scanned laws, the six laws added to the Foreign Agricultural Service in Who's who, the humanitarian topic summary, About's counts, the watch list, and the inventory in `wiki/CLAUDE_README.md`.
+- Verified: section text and source credits at uscode.house.gov (through Pub. L. 119-120); first pages of the Agricultural Act of 1949 (63 Stat. 1051, Public Law 439) and the Cargo Preference Act of 1954 (68 Stat. 832) on GovInfo; the enacted text of Pub. L. 119-37 (div. E, sec. 5002, 139 Stat. 626) and Pub. L. 119-103 (sec. 2003, 140 Stat. 1000); the titles of Pub. L. 105-385 and 109-304.
+- Status findings: the 2018 farm bill's authorities were continued through September 30, 2026 and not further, so Food for Progress (own end date December 31, 2023) is marked lapsed; Food for Peace's sec. 408 date was moved only to December 11, 2026; the Emerson Trust's replenishment authority ended in 2023. The December stopgap the Senate passed on December 11 was not on GovInfo by December 14 (newest: Pub. L. 119-143, November 20).
+- Build: 28 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 4 study units, 46 edges, 138 source links (123 official). Check: 46 pages, 0 broken links; 12 phone pages, 0 problems.
+
+**Why / decisions**
+- The Agricultural Trade Act of 1978 (Foreign Agricultural Service abroad) moved to batch 7 with the other agencies at post; it is not food aid.
+- Claims the sources did not support were cut before the build: that cargo preference is "the main reason" food aid costs more, that local procurement escapes cargo preference, and the percentage of the minimum-tonnage rule repealed in 2012.
+
+**What failed**
+- GovInfo answers HTTP 200 for public law numbers it does not have; check that the page has an "An Act" title instead of trusting the status code.
+
+**Open threads**
+- Commit and publish this batch.
+- Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
+- Study unit 5 (global health and humanitarian aid) should take in the six new entries; the build lists twelve statutes in no unit.
+- Batches 2 to 10 of the coverage plan; DoS Phase 1 plan; study units 5 to 8.
+
+### Organization plan folded in, study guide part 1, and a coverage plan (committed in f2a1303, published in 241d326; D-005 to D-008)
 
 **Task:** Take in the owner's State Department organization plan, start a study guide like the national security wiki's, and plan the owner's request to cover every law that shapes the Department and the foreign affairs agencies, plus the Farm Bill's food aid.
 
@@ -27,7 +52,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - `python -` in a Bash command waited on standard input until it was stopped; there is no Python step in this repo.
 
 **Open threads**
-- Commit this work; the live site does not have the study guide yet. Publish after units 5 to 8, or sooner.
 - Study guide part 2: units 5 to 8 (humanitarian; security assistance; sanctions and human rights tools; international organizations and agreements). Until then the build lists six statutes in no unit.
 - Organization section Phase 1 (scaffold): plan for the owner's approval first.
 - Coverage plan batch 1 (Farm Bill food aid): write and verify the entries; decide whether a farm bill series entry is wanted.

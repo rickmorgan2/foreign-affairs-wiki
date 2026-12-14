@@ -36,9 +36,10 @@
 - id: humanitarian
   units: []
   summary: >-
-    Saving lives in crises and fighting disease: food aid under the [[food-for-peace-1954]],
-    the global HIV/AIDS program of the [[pepfar-2003]], and refugee aid under the
-    [[mraa-1962]].
+    Saving lives in crises and fighting disease: food aid under the [[food-for-peace-1954]]
+    and the Farm Bill's other food aid laws, such as [[mcgovern-dole-2002|McGovern-Dole]] and
+    the [[emerson-trust-1980]], the global HIV/AIDS program of the [[pepfar-2003]], and refugee
+    aid under the [[mraa-1962]].
 
 - id: security-assistance
   units: []

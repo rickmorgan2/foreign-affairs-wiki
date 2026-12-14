@@ -526,3 +526,87 @@
   action: amended
   what: Added section 12, which bars using peacekeeping funds under the act for any operation the Security
     Council has not expressly authorized.
+- statute: food-for-peace-1954
+  law: Continuing Appropriations and Extensions Act, 2027
+  public_law: 119-103
+  date: '2026-09-02'
+  section: '2003'
+  stat: 140 Stat. 1000
+  action: extended
+  what: Applied sec. 408 with December 11, 2026 in place of December 31, 2023 as the last date for new
+    agreements under the act.
+- statute: food-for-progress-1985
+  law: Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans
+    Affairs, and Extensions Act, 2026
+  public_law: 119-37
+  date: '2025-11-12'
+  section: 5002 of division E
+  stat: 139 Stat. 626
+  action: extended
+  what: Continued the authorities of the 2018 farm bill, and of the laws it amended, through September 30,
+    2026, carrying this section past its own end date of December 31, 2023.
+- statute: mcgovern-dole-2002
+  law: Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans
+    Affairs, and Extensions Act, 2026
+  public_law: 119-37
+  date: '2025-11-12'
+  section: 5002 of division E
+  stat: 139 Stat. 626
+  action: extended
+  what: Continued the authorities of the 2018 farm bill, and of the laws it amended, through September 30,
+    2026, including this program's authorization of appropriations.
+- statute: food-aid-local-procurement-2008
+  law: Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans
+    Affairs, and Extensions Act, 2026
+  public_law: 119-37
+  date: '2025-11-12'
+  section: 5002 of division E
+  stat: 139 Stat. 626
+  action: extended
+  what: Continued the authorities of the 2018 farm bill, and of the laws it amended, through September 30,
+    2026, including this section's authorization of appropriations.
+- statute: emerson-trust-1980
+  law: Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans
+    Affairs, and Extensions Act, 2026
+  public_law: 119-37
+  date: '2025-11-12'
+  section: 5002 of division E
+  stat: 139 Stat. 626
+  action: amended
+  what: Set September 30, 2026 as the date after which commodities left in the trust are to be released
+    for emergency food needs (sec. 302(h)(2)).
+- statute: emerson-trust-1980
+  law: Federal Agriculture Improvement and Reform Act of 1996
+  public_law: 104-127
+  date: '1996-04-04'
+  section: 225(a)
+  stat: 110 Stat. 959
+  action: restated
+  what: Rewrote title III of the Agricultural Act of 1980 in full (a general amendment), replacing the
+    Food Security Wheat Reserve Act of 1980.
+- statute: emerson-trust-1980
+  law: "Africa: Seeds of Hope Act of 1998"
+  public_law: 105-385
+  date: '1998-11-13'
+  section: 212(b)(2)
+  stat: 112 Stat. 3466
+  action: amended
+  what: Renamed the title the Bill Emerson Humanitarian Trust Act.
+- statute: cargo-preference-1954
+  law: "Act to complete the codification of title 46, United States Code, 'Shipping', as positive law"
+  public_law: 109-304
+  date: '2006-10-06'
+  section: 8(c)
+  stat: 120 Stat. 1642
+  action: restated
+  what: Restated the rule as 46 U.S.C. 55305 and the agricultural export provisions as 55314, enacting
+    them as positive law.
+- statute: cargo-preference-1954
+  law: Moving Ahead for Progress in the 21st Century Act
+  public_law: 112-141
+  date: '2012-07-06'
+  section: 100124 of division F
+  stat: 126 Stat. 915
+  action: amended
+  what: Repealed the separate minimum-tonnage rule for the Agriculture Department's export activities
+    (46 U.S.C. 55314(a)) and a related subsection, leaving the general rule of sec. 55305.

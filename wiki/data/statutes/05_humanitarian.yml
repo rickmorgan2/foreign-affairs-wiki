@@ -12,15 +12,19 @@
   stat: "68 Stat. 454"
   usc: "7 U.S.C. 1691 et seq."
   usc_path: "7/1691"
-  checked: "2026-12-11"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
-    In force. Long known as Public Law 480, it was renamed the Food for Peace Act in 2008 (Pub.
-    L. 110-246, sec. 3001). USAID ran Title II until 2025; under an interagency agreement among
-    the Agriculture Department, the State Department, and the Office of Management and Budget,
-    the Agriculture Department administers it for fiscal years 2025 and 2026. Making the move
-    permanent needs legislation: the farm bill the House passed in April 2026 (H.R. 7567) would
-    do so, and the Senate draft did not. Check current status.
+    In force, but its authority to make new agreements has a deadline. Sec. 408 (7 U.S.C.
+    1736b) bars agreements after December 31, 2023; the fall 2026 continuing resolution moved
+    that date to December 11, 2026 (Pub. L. 119-103, sec. 2003), and a further stopgap the
+    Senate passed that day had not been published as law (GovInfo, through Pub. L. 119-143)
+    when this entry was checked. Long known as Public Law 480, it was renamed the Food for Peace
+    Act in 2008 (Pub. L. 110-246, sec. 3001). USAID ran Title II until 2025; under an
+    interagency agreement among the Agriculture Department, the State Department, and the
+    Office of Management and Budget, the Agriculture Department administers it for fiscal years
+    2025 and 2026. Making the move permanent needs legislation: the farm bill the House passed
+    in April 2026 (H.R. 7567) would do so, and the Senate draft did not. Check current status.
   summary: >-
     The law behind U.S. food aid. Its Title II donates U.S. agricultural commodities to respond
     to famine and emergencies and to support development; other titles cover economic
@@ -30,6 +34,7 @@
     - "Title I (7 U.S.C. 1701 and following): economic assistance and food security."
     - "Title II (7 U.S.C. 1721 and following): donations of commodities to address famine and food crises, respond to emergency food needs from man-made and natural disasters, combat malnutrition, and promote economic and community development."
     - "Title V (7 U.S.C. 1737): the John Ogonowski and Doug Bereuter Farmer-to-Farmer Program."
+    - "Sec. 408 (7 U.S.C. 1736b): no agreements to finance sales or provide other assistance under the act after its expiration date, which Congress extends in farm bills and stopgap laws."
   significance: >-
     It sits in Title 7, Agriculture, rather than with the other aid laws, and its renewal travels
     in farm bills, so the agriculture committees share jurisdiction with the foreign affairs

@@ -144,8 +144,9 @@
   short: USDA
   kind: executive
   role: >-
-    Runs the Agriculture Department's food aid and trade programs. Under an interagency
-    agreement it administers Title II of the Food for Peace Act for fiscal years 2025 and 2026,
-    which USAID ran before 2025.
-  statutes: [food-for-peace-1954]
+    Runs the Agriculture Department's food aid and trade programs, including McGovern-Dole
+    Food for Education and Food for Progress. Under an interagency agreement it administers
+    Title II of the Food for Peace Act for fiscal years 2025 and 2026, which USAID ran before
+    2025.
+  statutes: [food-for-peace-1954, mcgovern-dole-2002, food-for-progress-1985, section-416b-1949, food-aid-local-procurement-2008, emerson-trust-1980]
   source: {label: "Foreign Agricultural Service", url: "https://www.fas.usda.gov"}

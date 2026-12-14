@@ -42,7 +42,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 
 ## Where it sits
 
-- **Topic.** [Development assistance](index.html?topic=development) (8 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Development assistance](index.html?topic=development) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

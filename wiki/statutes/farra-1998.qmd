@@ -65,7 +65,7 @@ Restructured the State Department to absorb the Arms Control and Disarmament Age
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 4 statutes) and [Development assistance](index.html?topic=development) (8 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 4 statutes) and [Development assistance](index.html?topic=development) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd), [Foreign Service Act](fsa-1980.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -209,9 +209,10 @@ Each starts with a short plan for the owner's approval (`CLAUDE.md`).
 9. **Validation and publish:** every check passes, a coverage report, then `Rscript R/deploy.R publish`.
 10. **Maintenance:** a script that re-fetches sources, compares them with the cache, and lists changed FAM chapters and new or removed units for review.
 
-## Watch list (as of December 11, 2026)
+## Watch list (as of December 14, 2026)
 
-- `sfops-approps-annual`: the continuing resolution (Pub. L. 119-103) ran through December 11, 2026; the Senate passed a further stopgap through March 19, 2027 that day, not yet reported signed. Update the status note when it is law, and when a full-year fiscal 2027 act passes.
+- `sfops-approps-annual`: the continuing resolution (Pub. L. 119-103) ran through December 11, 2026; the Senate passed a further stopgap through March 19, 2027 that day. It was not among the laws published on GovInfo by December 14 (the newest was Pub. L. 119-143, November 20). Update the status note when it is law, and when a full-year fiscal 2027 act passes.
+- Farm bill food aid (`food-for-peace-1954`, `mcgovern-dole-2002`, `food-for-progress-1985`, `food-aid-local-procurement-2008`, `emerson-trust-1980`): the 2018 farm bill's authorities were continued through September 30, 2026 (Pub. L. 119-37, div. E, sec. 5002) and not further; Food for Peace's sec. 408 date was moved to December 11, 2026 (Pub. L. 119-103, sec. 2003). Check the December stopgap for farm bill or sec. 408 extensions, and any new farm bill.
 - `farra-1998`, `eo-14169`: USAID wind-down litigation and any law on USAID's status.
 - `impoundment-1974`, `rescissions-2025`: pocket rescission litigation and GAO decisions.
 - `pepfar-2003`: reauthorization bills.
@@ -223,20 +224,20 @@ Each starts with a short plan for the owner's approval (`CLAUDE.md`).
 
 The aim is every law that shapes the structure, organization, operations, and staffing of the State Department and the other foreign affairs elements, plus the State-relevant food aid funded through the Farm Bill. Add entries batch by batch, each verified against primary text. Cites marked "verified" were checked at uscode.house.gov (source credits, through Pub. L. 119-120) on December 14, 2026; everything else is a lead to verify, not a fact. Laws marked "NS" also have an entry in the national security wiki (D-003).
 
-1. **Farm Bill food aid (verified source credits):** McGovern-Dole International Food for Education and Child Nutrition Program (7 U.S.C. 1736o-1; Pub. L. 107-171, sec. 3107); Food for Progress Act of 1985 (7 U.S.C. 1736o; Pub. L. 99-198, sec. 1110); Bill Emerson Humanitarian Trust Act (7 U.S.C. 1736f-1; Pub. L. 96-494, sec. 302, as added by Pub. L. 104-127); local and regional food aid procurement (7 U.S.C. 1726c; Pub. L. 110-246, sec. 3206); Section 416(b) of the Agricultural Act of 1949 (7 U.S.C. 1431); Agricultural Trade Act of 1978 (7 U.S.C. 5601 and following; Pub. L. 95-501), for the Foreign Agricultural Service abroad; cargo preference for food aid (46 U.S.C. 55305, 55314). Farmer-to-Farmer (7 U.S.C. 1737) is Title V of the [[food-for-peace-1954]] already. Consider a "Farm bill, trade title (series)" entry like the appropriations series.
+1. **Farm Bill food aid: done December 14, 2026** (`data/statutes/05b_food_aid.yml`): `mcgovern-dole-2002`, `food-for-progress-1985`, `emerson-trust-1980`, `food-aid-local-procurement-2008`, `section-416b-1949`, `cargo-preference-1954`, and a sec. 408 update to `food-for-peace-1954`. Farmer-to-Farmer (7 U.S.C. 1737) is Title V of the [[food-for-peace-1954]]. The Agricultural Trade Act of 1978 (7 U.S.C. 5601 and following; Pub. L. 95-501), for the Foreign Agricultural Service's attachés and offices abroad, moved to batch 7. Still open: whether to add a "Farm bill (series)" entry like the appropriations series.
 2. **The Department's organic and structural laws:** the Act of July 27, 1789 creating the Department of Foreign Affairs, renamed the Department of State that September; the Rogers Act of 1924; the Foreign Service Act of 1946 (superseded by the [[fsa-1980]]); the Foreign Service Buildings Act of 1926; the Passport Act of 1926; the Diplomatic Relations Act of 1978; the Foreign Missions Act of 1982 (NS candidate); the Arms Control and Disarmament Act of 1961 as amended (22 U.S.C. 2551 and following).
 3. **Security and oversight:** the Omnibus Diplomatic Security and Antiterrorism Act of 1986 (Diplomatic Security, Accountability Review Boards); the Secure Embassy Construction and Counterterrorism Act of 1999; the State Department Inspector General (Foreign Service Act sec. 209, 22 U.S.C. 3929, and the Inspector General Act).
 4. **Authorization acts:** the State Department authorization and Foreign Relations Authorization Acts as a series or individually, including FY1984-85 and FY1986-87 (NS: `state-auth-1983`, `fraa-1985`), FY1994-95, FY2000-01 (Nance-Donovan), FY2003, the Department of State Authorities Act, FY2017, and the authorization acts enacted in the FY2023 and FY2024 defense authorizations, beside the existing [[state-auth-2026]].
 5. **Public diplomacy, exchanges, and broadcasting:** the Smith-Mundt Act of 1948 and its 2012 modernization; the Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays); the United States International Broadcasting Act of 1994 (the U.S. Agency for Global Media); the Global Engagement Center provision (FY2017 NDAA, sec. 1287) and its end.
 6. **Offices created by subject-matter laws:** the International Religious Freedom Act of 1998; the Trafficking Victims Protection Act of 2000; the Global Anti-Semitism Review Act of 2004; the Global Health Security Act of 2022; the provisions creating the Bureau of Cyberspace and Digital Policy and the Office of Sanctions Coordination; other offices found in the Phase 6 search of the organization section (D-005).
-7. **The other foreign affairs agencies and elements at post:** the Peace Corps Act (1961); the Inter-American Foundation (1969) and the U.S. African Development Foundation (1980); the U.S. Trade and Development Agency (Foreign Assistance Act sec. 661); the Export Enhancement Act of 1988 (the Commercial Service); the Taiwan Relations Act (1979; the American Institute in Taiwan); the Marine Security Guard program (10 U.S.C. 8183); NSDD-38 staffing review (22 U.S.C. 3927a); shared administrative services (ICASS).
+7. **The other foreign affairs agencies and elements at post:** the Agricultural Trade Act of 1978 (the Foreign Agricultural Service abroad; moved from batch 1); the Peace Corps Act (1961); the Inter-American Foundation (1969) and the U.S. African Development Foundation (1980); the U.S. Trade and Development Agency (Foreign Assistance Act sec. 661); the Export Enhancement Act of 1988 (the Commercial Service); the Taiwan Relations Act (1979; the American Institute in Taiwan); the Marine Security Guard program (10 U.S.C. 8183); NSDD-38 staffing review (22 U.S.C. 3927a); shared administrative services (ICASS).
 8. **Personnel and staffing law that reaches the Department:** the Federal Vacancies Reform Act of 1998; the Executive Schedule (5 U.S.C. 5313-5315); reduction in force (5 U.S.C. 3502, 5 CFR Part 351) beside the Foreign Service Act's own rules; Foreign Service family and benefits legislation (such as the Foreign Service Families Act of 2021).
 9. **Executive orders that organize foreign affairs:** Executive Order 10973 (1961; USAID and the administration of foreign assistance) and Executive Order 12163 (1979; delegation of foreign assistance functions), and any others the organization section relies on.
 10. **Earlier candidates, still open:** the Global Fragility Act (2019), the Countering America's Adversaries Through Sanctions Act (2017), Helms-Burton (1996), the Export Control Reform Act (2018), the Bretton Woods Agreements Act (1945) and the other international financial institution laws, the Foreign Agents Registration Act (1938), and Supreme Court cases such as United States v. Curtiss-Wright (1936), Zivotofsky v. Kerry (2015), Medellín v. Texas (2008), and Train v. City of New York (1975).
 
 ## Current inventory
 
-22 statutes, 1 executive order, 37 edges, 13 Who's who entries, 55 change records (December 14, 2026).
+28 statutes, 1 executive order, 46 edges, 13 Who's who entries, 64 change records (December 14, 2026).
 
 | id | title | year | layer | status | topics |
 |---|---|---|---|---|---|
@@ -250,16 +251,22 @@ The aim is every law that shapes the structure, organization, operations, and st
 | `impoundment-1974` | Impoundment Control Act of 1974 | 1974 | framework | in-force | purse |
 | `rescissions-2025` | Rescissions Act of 2025 | 2025 | authorizing | in-force | purse, development |
 | `faa-1961` | Foreign Assistance Act of 1961 | 1961 | framework | in-force | development, security-assistance, human-rights |
+| `food-for-progress-1985` | Food for Progress Act of 1985 | 1985 | authorizing | lapsed | development, humanitarian |
 | `millennium-challenge-2003` | Millennium Challenge Act of 2003 | 2004 | authorizing | in-force | development |
-| `build-act-2018` | BUILD Act (development finance) | 2018 | authorizing | in-force | development |
+| `build-act-2018` | Better Utilization of Investments Leading to Development Act of 2018 (BUILD Act) | 2018 | authorizing | in-force | development |
 | `eo-14169` | Executive Order 14169: Reevaluating and Realigning United States Foreign Aid | 2025 | order | in-force | development, purse |
-| `food-for-peace-1954` | Food for Peace Act | 1954 | authorizing | in-force | humanitarian, development |
+| `section-416b-1949` | Section 416(b) of the Agricultural Act of 1949 (overseas donations of surplus commodities) | 1949 | provision | in-force | humanitarian, development |
+| `cargo-preference-1954` | Cargo Preference Act of 1954 (46 U.S.C. 55305, 55314) | 1954 | provision | in-force | humanitarian |
+| `food-for-peace-1954` | Food for Peace Act (Agricultural Trade Development and Assistance Act of 1954) | 1954 | authorizing | in-force | humanitarian, development |
 | `mraa-1962` | Migration and Refugee Assistance Act of 1962 | 1962 | authorizing | in-force | humanitarian |
+| `emerson-trust-1980` | Bill Emerson Humanitarian Trust Act | 1980 | authorizing | partly-expired | humanitarian |
+| `mcgovern-dole-2002` | McGovern-Dole International Food for Education and Child Nutrition Program | 2002 | authorizing | in-force | humanitarian, development |
 | `pepfar-2003` | United States Leadership Against HIV/AIDS, Tuberculosis, and Malaria Act of 2003 | 2003 | authorizing | partly-expired | humanitarian |
+| `food-aid-local-procurement-2008` | Local and Regional Food Aid Procurement Projects | 2008 | authorizing | in-force | humanitarian |
 | `aeca-1976` | Arms Export Control Act | 1976 | framework | in-force | security-assistance |
 | `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force | sanctions |
 | `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force | sanctions, human-rights |
-| `human-rights-reports` | Country Reports on Human Rights Practices (FAA secs. 116(d) and 502B(b)) | 1974 | provision | in-force | human-rights |
+| `human-rights-reports` | Country Reports on Human Rights Practices (Foreign Assistance Act secs. 116(d) and 502B(b)) | 1974 | provision | in-force | human-rights |
 | `leahy-laws` | Leahy Laws | 1996 | provision | in-force | human-rights, security-assistance |
 | `unpa-1945` | United Nations Participation Act of 1945 | 1945 | framework | in-force | multilateral, sanctions |
 | `case-zablocki-1972` | Case-Zablocki Act | 1972 | provision | in-force | agreements |

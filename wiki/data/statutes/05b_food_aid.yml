@@ -1,0 +1,245 @@
+# Food aid authorized through the Farm Bill and agriculture law, beside the Food for Peace Act
+# (coverage plan batch 1, D-008). Checked on December 14, 2026 against the current U.S. Code at
+# uscode.house.gov (through Pub. L. 119-120), the farm bill extension in Pub. L. 119-37, div.
+# E, sec. 5002 (note under 7 U.S.C. 9001), and the enacted text of Pub. L. 119-103. Schema in
+# CLAUDE_README.md.
+
+- id: mcgovern-dole-2002
+  title: McGovern-Dole International Food for Education and Child Nutrition Program
+  short: McGovern-Dole Food for Education
+  year: 2002
+  enacted: "2002-05-13"
+  topics: [humanitarian, development]
+  layer: authorizing
+  public_law: "107-171"
+  stat: "116 Stat. 295"
+  usc: "7 U.S.C. 1736o-1"
+  usc_path: "7/1736o-1"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. The program itself has no end date, but its authorization of appropriations runs
+    for fiscal years 2008 through 2023 (subsec. (l)(2)); the farm bill extension in Pub. L.
+    119-37 (div. E, sec. 5002) continued the 2018 farm bill's authorities through September
+    30, 2026, and the fall 2026 continuing resolution (Pub. L. 119-103) did not extend them
+    further. A new farm bill would set its future terms. Check current status.
+  summary: >-
+    Authorizes the Secretary of Agriculture to provide U.S. agricultural commodities, and
+    financial and technical assistance, for school feeding and food-for-education programs in
+    poor countries, and for nutrition programs for pregnant women, nursing mothers, infants,
+    and young children. It was enacted as Sec. 3107 of the Farm Security and Rural Investment
+    Act of 2002, the farm bill of that year.
+  provisions:
+    - "Subsec. (b): preschool and school food for education programs to improve food security, reduce hunger, and improve literacy and primary education, particularly for girls; and maternal, infant, and child nutrition programs."
+    - "Subsec. (a): commodities produced in the United States or, under conditions, procured in or near the recipient developing country."
+    - "Subsec. (d): the Secretary must keep the program consistent with the foreign policy and development assistance objectives of the United States, and consider whether a government is taking concrete steps to improve its school systems."
+    - "Subsec. (e): assistance may go to private voluntary organizations, cooperatives, intergovernmental organizations, and governments of developing countries."
+    - "Subsec. (j): agreements must provide for sustaining the benefits after U.S. assistance ends (graduation)."
+  significance: >-
+    It is one of the Agriculture Department's food aid programs that sit beside the
+    [[food-for-peace-1954]] in chapter 41 of Title 7, and its renewal travels in farm bills,
+    so the agriculture committees shape it. The requirement that it serve U.S. foreign policy
+    and development objectives ties it to the foreign affairs agencies, and its commodities
+    move under the [[cargo-preference-1954|cargo preference]] rules for food aid.
+  tags: [food aid, school feeding, nutrition, farm bill, Agriculture Department]
+  sources:
+    - label: "Office of the Law Revision Counsel, 7 U.S.C. 1736o-1, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t7/s1736o-1/"
+
+- id: food-for-progress-1985
+  title: Food for Progress Act of 1985
+  short: Food for Progress
+  year: 1985
+  enacted: "1985-12-23"
+  topics: [development, humanitarian]
+  layer: authorizing
+  public_law: "99-198"
+  stat: "99 Stat. 1472"
+  usc: "7 U.S.C. 1736o"
+  usc_path: "7/1736o"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    Lapsed, pending a new farm bill. By its own terms the section is effective from October 1,
+    1985 through December 31, 2023 (subsec. (k)); the farm bill extension in Pub. L. 119-37
+    (div. E, sec. 5002) continued it through September 30, 2026, and the fall 2026 continuing
+    resolution (Pub. L. 119-103) did not extend it further. No later extension had been
+    published as law (GovInfo, through Pub. L. 119-143) when this entry was checked. Check
+    current status.
+  summary: >-
+    Sec. 1110 of the Food Security Act of 1985. It directs the Secretary of Agriculture to
+    enter into agreements with eligible entities to furnish U.S. agricultural commodities to
+    developing countries and emerging democracies that are introducing or expanding free
+    enterprise in their agricultural economies. The commodities may be sold in the recipient
+    country, under procedures the section sets, to support the agreement's purposes.
+  provisions:
+    - "Subsec. (c): agreements to furnish eligible commodities to support developing countries and emerging democracies committed to free enterprise elements in their agricultural economies."
+    - "Subsec. (d): the Secretary considers whether a country is carrying out policies that promote economic freedom, private domestic production, and efficient domestic markets."
+    - "Subsecs. (e) and (f): commodities and financing from the Commodity Credit Corporation and from Food for Peace programs, and sale of commodities in the recipient country."
+    - "Subsec. (g): a minimum tonnage each year, set by statute."
+    - "Subsec. (h): no resale or transshipment of commodities to other countries."
+    - "Subsec. (k): effective and termination dates."
+  significance: >-
+    It uses food aid for market-oriented agricultural development rather than emergency relief,
+    and can draw commodities from the [[food-for-peace-1954]] and from
+    [[section-416b-1949|Section 416(b)]]. It is administered by the Agriculture Department and
+    renewed in farm bills; its shipments are subject to the
+    [[cargo-preference-1954|cargo preference]] rules for food aid.
+  tags: [food aid, agricultural development, monetization, farm bill, Agriculture Department]
+  sources:
+    - label: "Office of the Law Revision Counsel, 7 U.S.C. 1736o, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t7/s1736o/"
+
+- id: emerson-trust-1980
+  title: Bill Emerson Humanitarian Trust Act
+  short: Bill Emerson Humanitarian Trust
+  year: 1980
+  enacted: "1980-12-03"
+  topics: [humanitarian]
+  layer: authorizing
+  public_law: "96-494"
+  stat: "94 Stat. 2578"
+  usc: "7 U.S.C. 1736f-1"
+  usc_path: "7/1736f-1"
+  checked: "2026-12-14"
+  status: partly-expired
+  status_note: >-
+    Partly expired. The authority to replenish the trust ended on September 30, 2023 (sec.
+    302(h)(1)). Commodities left in the trust after September 30, 2026 are to be released for
+    emergency food needs in developing countries (sec. 302(h)(2), as amended by Pub. L.
+    119-37, div. E, sec. 5002). A new farm bill would decide its future. Check current status.
+  summary: >-
+    Title III of the Agricultural Act of 1980, first called the Food Security Wheat Reserve Act
+    of 1980, rewritten in 1996 and renamed in 1998. It sets up a reserve of wheat, rice, corn,
+    or sorghum, or funds, held by the Secretary of Agriculture solely to meet emergency
+    humanitarian food needs in developing countries. Releases are made through Title II of the
+    Food for Peace Act, including when Title II's emergency funds for the year run short.
+  provisions:
+    - "Sec. 302(a): a trust of wheat, rice, corn, or sorghum, or funds, solely to meet emergency humanitarian food needs in developing countries."
+    - "Sec. 302(c)(1): releases provide food under Title II of the Food for Peace Act, to avert, respond to, or recover from an emergency, in the same manner and under the same authority as Title II."
+    - "Sec. 302(c)(1)(C): the trust is made immediately available when Title II funds for emergencies in a fiscal year are found insufficient."
+    - "Sec. 302(f): the Commodity Credit Corporation carries out the trust and is reimbursed from Food for Peace funds for commodities released."
+    - "Sec. 302(h): termination of the replenishment authority, and disposal of what remains."
+  significance: >-
+    It is the emergency backstop for Title II of the [[food-for-peace-1954]]: a release is
+    carried out through Title II's own authority, so the trust adds commodities or funds without
+    creating a separate program. The text gives roles to the Administrator of the Agency for
+    International Development, whose agency's functions moved into the State Department in 2025
+    (see [[farra-1998]]). Its shipments are
+    subject to the [[cargo-preference-1954|cargo preference]] rules for food aid.
+  tags: [food aid, emergency reserve, humanitarian assistance, farm bill]
+  sources:
+    - label: "Office of the Law Revision Counsel, 7 U.S.C. 1736f-1 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t7/s1736f-1/"
+
+- id: food-aid-local-procurement-2008
+  title: Local and Regional Food Aid Procurement Projects
+  short: Local and regional food aid procurement
+  year: 2008
+  enacted: "2008-06-18"
+  topics: [humanitarian]
+  layer: authorizing
+  public_law: "110-246"
+  stat: "122 Stat. 1840"
+  usc: "7 U.S.C. 1726c"
+  usc_path: "7/1726c"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. Its authorization of appropriations covers fiscal years 2019 through 2023
+    (subsec. (e)(1)); the farm bill extension in Pub. L. 119-37 (div. E, sec. 5002) continued
+    the 2018 farm bill's authorities through September 30, 2026, and the fall 2026 continuing
+    resolution (Pub. L. 119-103) did not extend them further. Check current status.
+  summary: >-
+    Sec. 3206 of the Food, Conservation, and Energy Act of 2008, amended in the 2014 and 2018
+    farm bills. It authorizes the Secretary of Agriculture to fund field-based projects that buy
+    food in or near the countries that need it, rather than shipping U.S. commodities, to
+    respond to food crises and disasters.
+  provisions:
+    - "Subsec. (b)(1): grants and cooperative agreements with eligible organizations for field-based projects of local or regional procurement to respond to food crises and disasters."
+    - "Subsec. (b)(2): the Secretary consults the Administrator of USAID in developing and carrying out the projects."
+    - "Subsec. (c): procurement methods chosen to speed food to affected populations without significantly raising costs for low-income consumers."
+    - "Subsec. (e): authorization of appropriations, a preference in carrying out the section, and an annual report."
+  significance: >-
+    It is the Farm Bill's alternative to the in-kind model of the [[food-for-peace-1954]]: food
+    is bought near the crisis instead of shipped from the United States. The text gives a role
+    to the Administrator of the Agency for International Development, whose agency's functions
+    moved into the State Department in 2025 (see [[farra-1998]]).
+  tags: [food aid, local and regional procurement, farm bill, humanitarian assistance]
+  sources:
+    - label: "Office of the Law Revision Counsel, 7 U.S.C. 1726c, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t7/s1726c/"
+
+- id: section-416b-1949
+  title: "Section 416(b) of the Agricultural Act of 1949 (overseas donations of surplus commodities)"
+  short: Section 416(b) donations
+  year: 1949
+  enacted: "1949-10-31"
+  topics: [humanitarian, development]
+  layer: provision
+  public_law: "81-439"
+  stat: "63 Stat. 1058"
+  usc: "7 U.S.C. 1431(b)"
+  usc_path: "7/1431"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force, with no end date. It can be used only when the Commodity Credit Corporation holds
+    eligible surplus commodities, which may not be acquired for the purpose of donating them.
+  summary: >-
+    Lets the Secretary of Agriculture donate surplus commodities that the Commodity Credit
+    Corporation acquired through price support operations for assistance programs in developing
+    and friendly countries, under titles II and III of the Food for Peace Act and under Food for
+    Progress.
+  provisions:
+    - "Sec. 416(b)(1): furnishing of eligible commodities for programs under titles II and III of the Food for Peace Act and the Food for Progress Act of 1985, coordinated through the mechanism the President designates for Food for Peace."
+    - "Sec. 416(b)(2): eligible commodities are dairy products, wheat, rice, feed grains, and oilseeds acquired through price support, and other edible commodities acquired in the normal course of operations, never acquired for donation."
+    - "Sec. 416(b)(3): donations may not reduce commodities traditionally given to domestic feeding programs."
+  significance: >-
+    It turns U.S. farm surpluses into foreign aid, so how much it can provide depends on the
+    surpluses that domestic farm programs produce. It supplies commodities for the
+    [[food-for-peace-1954]] and the [[food-for-progress-1985]], and its exports are covered
+    by the [[cargo-preference-1954|cargo preference]] rules for food aid.
+  tags: [food aid, surplus commodities, Commodity Credit Corporation, Agriculture Department]
+  sources:
+    - label: "Office of the Law Revision Counsel, 7 U.S.C. 1431, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t7/s1431/"
+
+- id: cargo-preference-1954
+  title: "Cargo Preference Act of 1954 (46 U.S.C. 55305, 55314)"
+  short: Cargo preference
+  year: 1954
+  enacted: "1954-08-26"
+  topics: [humanitarian]
+  layer: provision
+  public_law: "83-664"
+  stat: "68 Stat. 832"
+  usc: "46 U.S.C. 55305, 55314"
+  usc_path: "46/55305"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. These sections were enacted as positive law in 2006 (Pub. L. 109-304), so the
+    Code sections are themselves the law. A separate minimum-tonnage rule for agricultural export
+    activities in sec. 55314(a) was repealed in 2012 (Pub. L. 112-141, div. F, sec. 100124),
+    leaving the general rule of sec. 55305.
+  summary: >-
+    Requires that at least 50 percent of the gross tonnage of cargoes the federal government
+    procures, or furnishes to foreign countries or organizations without reimbursement, travel
+    on privately owned U.S.-flag commercial vessels, to the extent they are available at fair
+    and reasonable rates. Donated food aid is among those cargoes.
+  provisions:
+    - "46 U.S.C. 55305(a): at least 50 percent of the gross tonnage, computed separately for dry bulk carriers, dry cargo liners, and tankers, on privately owned U.S.-flag commercial vessels where available at fair and reasonable rates."
+    - "46 U.S.C. 55314(b): lists the Agriculture Department's export activities covered, including the Food for Peace Act, Section 416 of the Agricultural Act of 1949, the Bill Emerson Humanitarian Trust Act, and donations through foreign governments or private agencies."
+    - "Waivers: the Maritime Administrator may waive the requirements when U.S.-flag capacity is not available at fair and reasonable rates, with notice to Congress of certain waiver requests."
+  significance: >-
+    It links food aid to support for the U.S. merchant marine, so shipping interests and the
+    committees with jurisdiction over shipping take part in food aid debates. It reaches the
+    [[food-for-peace-1954]], [[section-416b-1949|Section 416(b)]], the
+    [[emerson-trust-1980]], and other commodity donations.
+  tags: [cargo preference, merchant marine, food aid, shipping, Title 46]
+  sources:
+    - label: "Office of the Law Revision Counsel, 46 U.S.C. 55305, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t46/s55305/"
+    - label: "Office of the Law Revision Counsel, 46 U.S.C. 55314, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t46/s55314/"
