@@ -63,13 +63,11 @@
   what: 'Added chapter 8: sanctions on foreign companies and people that help other countries acquire
     chemical or biological weapons.'
 - statute: aeca-1976
-  law: Nuclear Proliferation Prevention Act of 1994
-  public_law: 103-236
-  date: '1994-04-30'
+  by: fraa-1994
   section: '826'
   stat: 108 Stat. 515
   action: amended
-  what: Added chapter 10, which brought the Symington and Glenn amendments over from the Foreign Assistance
+  what: In title VIII, the Nuclear Proliferation Prevention Act of 1994, added chapter 10, which brought the Symington and Glenn amendments over from the Foreign Assistance
     Act and toughened them.
 - statute: aeca-1976
   law: 1996 defense and security assistance amendments
@@ -82,9 +80,7 @@
     and 30 for others; required the government to monitor how buyers use U.S. arms (section 40A); and
     required notices of proposed sales to be published.
 - statute: aeca-1976
-  law: Foreign Relations Authorization Act, Fiscal Year 2003
-  public_law: 107-228
-  date: '2002-09-30'
+  by: fraa-2002
   section: 1205 and 1405
   stat: 116 Stat. 1456
   action: amended
@@ -207,9 +203,7 @@
     a country whose government restricts the delivery of U.S. humanitarian aid, unless the President finds
     that providing it is in the national security interest.
 - statute: faa-1961
-  law: National Defense Authorization Act for Fiscal Year 2024
-  public_law: 118-31
-  date: '2023-12-22'
+  by: state-auth-2023
   section: '6307'
   stat: 137 Stat. 990
   action: amended
@@ -247,9 +241,7 @@
   action: amended
   what: Created the Foreign Service Pension System, the retirement plan for members hired after 1983.
 - statute: fsa-1980
-  law: Foreign Relations Authorization Act, Fiscal Year 2003
-  public_law: 107-228
-  date: '2002-09-30'
+  by: fraa-2002
   section: '314'
   stat: 116 Stat. 1378
   action: amended
@@ -257,9 +249,7 @@
     right to a hearing before the Foreign Service Grievance Board, unless convicted of a crime punishable
     by more than a year in prison.
 - statute: fsa-1980
-  law: National Defense Authorization Act for Fiscal Year 2022
-  public_law: 117-81
-  date: '2021-12-27'
+  by: state-auth-2021
   section: '5317'
   stat: 135 Stat. 2367
   action: amended
@@ -438,9 +428,7 @@
   what: Created the State Department's rewards for information about terrorism, now section 36 and known
     as Rewards for Justice.
 - statute: state-basic-1956
-  law: Foreign Relations Authorization Act, Fiscal Years 1994 and 1995
-  public_law: 103-236
-  date: '1994-04-30'
+  by: fraa-1994
   section: '161'
   stat: 108 Stat. 402
   action: amended
@@ -448,9 +436,7 @@
     authorities in the Secretary, who may delegate them, and capped the number of under secretaries and
     assistant secretaries.
 - statute: state-basic-1956
-  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
-  public_law: 117-263
-  date: '2022-12-23'
+  by: state-auth-2022
   section: '9502'
   stat: 136 Stat. 3898
   action: amended
@@ -489,19 +475,14 @@
   what: Let the President enforce United Nations sanctions on Southern Rhodesia despite any other law,
     ending imports of Rhodesian chrome that Congress had allowed since 1971.
 - statute: unpa-1945
-  law: Admiral James W. Nance and Meg Donovan Foreign Relations Authorization Act, Fiscal Years 2000 and
-    2001
-  public_law: 106-113
-  date: '1999-11-29'
+  by: fraa-1999
   section: 723-724
   stat: 113 Stat. 1501A-463
   action: amended
   what: Added section 10, which requires the President to seek repayment from the United Nations for U.S.
     support to its peacekeeping operations, and expanded reports to Congress on peacekeeping.
 - statute: unpa-1945
-  law: Foreign Relations Authorization Act, Fiscal Year 2003
-  public_law: 107-228
-  date: '2002-09-30'
+  by: fraa-2002
   section: '403'
   stat: 116 Stat. 1389
   action: amended
@@ -516,9 +497,7 @@
   what: Raised the criminal penalties for violating sanctions orders issued under section 5 to fines of
     up to $1 million and up to 20 years in prison, from $10,000 and 10 years.
 - statute: unpa-1945
-  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
-  public_law: 117-263
-  date: '2022-12-23'
+  by: state-auth-2022
   section: '9703'
   stat: 136 Stat. 3914
   action: amended
@@ -624,9 +603,7 @@
   what: Repealed most of the act as part of a general revision of the laws on the Foreign Service,
     which the 1946 act continued.
 - statute: passport-act-1926
-  law: Foreign Relations Authorization Act, Fiscal Year 1979
-  public_law: 95-426
-  date: '1978-10-07'
+  by: fraa-1978
   section: '124'
   stat: 92 Stat. 971
   action: amended
@@ -648,9 +625,7 @@
   what: Abolished the U.S. Arms Control and Disarmament Agency, effective April 1, 1999, and amended
     the act so that its functions run to the Secretary of State.
 - statute: foreign-missions-1982
-  law: Foreign Relations Authorization Act, Fiscal Years 1994 and 1995
-  public_law: 103-236
-  date: '1994-04-30'
+  by: fraa-1994
   section: 162(o)(2)
   stat: 108 Stat. 409
   action: amended
@@ -665,19 +640,15 @@
   what: Rewrote sec. 301 (22 U.S.C. 4831), on when the Secretary convenes an Accountability Review
     Board.
 - statute: diplomatic-security-1986
-  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
-  public_law: 117-263
-  date: '2022-12-23'
-  section: 9302(d) of division I
+  by: state-auth-2022
+  section: 9302(d)
   stat: 136 Stat. 3884
   action: amended
   what: As the Diplomatic Support and Security Act of 2022, renamed Accountability Review Boards
     Security Review Committees and rewrote when the Secretary must convene one.
 - statute: secca-1999
-  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
-  public_law: 117-263
-  date: '2022-12-23'
-  section: 9301 of division I
+  by: state-auth-2022
+  section: 9301
   stat: 136 Stat. 3879
   action: amended
   what: As the Secure Embassy Construction and Counterterrorism Act of 2022, limited the colocation
@@ -692,3 +663,107 @@
   stat: 136 Stat. 4207
   action: restated
   what: Repealed the act and reenacted it as chapter 4 of title 5 (5 U.S.C. 401 and following).
+- statute: ig-act-1978
+  by: fraa-1985
+  section: '150'
+  stat: 99 Stat. 427
+  action: amended
+  what: Added the Department of State to the establishments with an Office of Inspector General.
+- statute: state-inspector-general
+  by: fraa-1985
+  section: '150'
+  stat: 99 Stat. 427
+  action: amended
+  what: Designated anyone serving as Inspector General under sec. 209 a 'Program Inspector General'
+    limited to the functions of sec. 209(g), once the Department came under the Inspector General Act.
+- statute: foreign-missions-1982
+  by: state-auth-1983
+  section: '604'
+  stat: 97 Stat. 1043
+  action: amended
+  what: As part of the Foreign Missions Amendments Act of 1983, made the Director of the Office of Foreign
+    Missions a presidential appointee with Senate consent, in place of appointment by the Secretary.
+- statute: diplomatic-relations-1978
+  by: state-auth-1983
+  section: '602'
+  stat: 97 Stat. 1042
+  action: amended
+  what: Gave the Director of the Office of Foreign Missions, in place of the President, the setting of
+    liability insurance requirements for missions and their members.
+- statute: fsa-1980
+  by: fraa-1994
+  section: '163'
+  stat: 108 Stat. 411
+  action: amended
+  what: Rewrote sec. 208 so that the Director General of the Foreign Service is appointed by the President
+    with Senate consent and is a current or former career member of the Service.
+- statute: passport-act-1926
+  by: fraa-1994
+  section: 127(a)
+  stat: 108 Stat. 394
+  action: amended
+  what: Let passports be issued abroad by diplomatic and consular officers and other designated Department
+    employees who are U.S. citizens, in place of diplomatic representatives and consuls in charge.
+- statute: diplomatic-security-1986
+  by: state-authorities-2016
+  section: '101'
+  stat: 130 Stat. 1907
+  action: amended
+  what: Added sec. 104 (22 U.S.C. 4803), requiring a classified list of posts designated high risk, high
+    threat.
+- statute: state-basic-1956
+  by: state-auth-2023
+  section: 6303 and 6405
+  stat: 137 Stat. 986
+  action: amended
+  what: Added a Chief Artificial Intelligence Officer (subsec. (n)) and a Special Envoy to the Pacific
+    Islands Forum appointed by the President with Senate consent (subsec. (o)) to section 1.
+- statute: state-basic-1956
+  by: state-auth-1974
+  section: '12'
+  stat: 88 Stat. 1442
+  action: amended
+  what: Added sec. 16, the first statutory grant of chief of mission authority, giving the ambassador full
+    responsibility for directing, coordinating, and supervising all U.S. government staff in a country
+    except personnel under an area military commander.
+- statute: fsa-1946
+  by: fraa-1975
+  section: '404'
+  stat: 89 Stat. 765
+  action: amended
+  what: Added part J of title VI, a statutory grievance procedure for Foreign Service officers, employees,
+    and survivors, decided by a board.
+- statute: faa-1961
+  by: fraa-1977
+  section: '109'
+  stat: 91 Stat. 846
+  action: amended
+  what: Replaced the human rights Coordinator in sec. 624(f) with an Assistant Secretary of State for Human
+    Rights and Humanitarian Affairs, through whom the Secretary carries out sec. 502B.
+- statute: fsa-1980
+  by: state-auth-1982
+  section: '123'
+  stat: 96 Stat. 281
+  action: amended
+  what: Added sec. 207(c), making promotion of U.S. goods and services for export a principal duty of every
+    chief of mission.
+- statute: state-basic-1956
+  by: fraa-1998
+  section: 2301 and 2305
+  stat: 112 Stat. 2681-824
+  action: amended
+  what: Added a Coordinator for Counterterrorism to section 1, and raised the caps on Under Secretaries
+    from 5 to 6 and on Assistant Secretaries from 20 to 24.
+- statute: state-basic-1956
+  by: state-auth-2021
+  section: '5103'
+  stat: 135 Stat. 2345
+  action: amended
+  what: Wrote the Bureau of Consular Affairs and the Bureau of Population, Refugees, and Migration into
+    section 1 (22 U.S.C. 2651a(g), (h)), each headed by its Assistant Secretary.
+- statute: passport-act-1926
+  by: state-auth-2024
+  section: '7506'
+  stat: 138 Stat. 2547
+  action: amended
+  what: Added issuance and verification of passports through State Department electronic systems.

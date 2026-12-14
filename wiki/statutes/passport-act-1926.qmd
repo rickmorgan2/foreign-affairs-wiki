@@ -28,7 +28,7 @@ Gives the Secretary of State the power to grant and issue passports, and to have
 
 ## Why it matters
 
-It is the statute under which the Secretary of State issues passports. The Supreme Court read it broadly in Zemel v. Rusk (1965), upholding the refusal to validate passports for travel to Cuba, and in Haig v. Agee (1981), upholding the revocation of a former CIA employee's passport on national security grounds. Passports are issued by the Bureau of Consular Affairs, established in the [State Basic Authorities Act](state-basic-1956.qmd) (22 U.S.C. 2651a(g)), a provision the [State Dept. Authorization (2026)](state-auth-2026.qmd) rewrote in 2025 (sec. 5119).
+It is the statute under which the Secretary of State issues passports. The Supreme Court read it broadly in Zemel v. Rusk (1965), upholding the refusal to validate passports for travel to Cuba, and in Haig v. Agee (1981), upholding the revocation of a former CIA employee's passport on national security grounds. Passports are issued by the Bureau of Consular Affairs, which the [State Dept. Authorization (2021)](state-auth-2021.qmd) wrote into the [State Basic Authorities Act](state-basic-1956.qmd) (22 U.S.C. 2651a(g)) and the [State Dept. Authorization (2026)](state-auth-2026.qmd) rewrote in 2025 (sec. 5119).
 
 ## Current status
 
@@ -38,19 +38,34 @@ In force as amended, most recently in December 2024 (Pub. L. 118-159, div. G, se
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/211a?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/211a?link-type=html) list them all.
 
 ::: {.change}
-[1978]{.change-year} [Amended]{.change-action .action-amended} by the Foreign Relations Authorization Act, Fiscal Year 1979 (Pub. L. 95-426), sec. 124 ([92 Stat. 971](https://www.govinfo.gov/link/statute/92/971 "Enacted text on GovInfo, at the page where the section begins"))
+[1978]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Relations Auth. (1978)](fraa-1978.qmd), sec. 124 ([92 Stat. 971](https://www.govinfo.gov/link/statute/92/971 "Enacted text on GovInfo, at the page where the section begins"))
 
 Barred restricting a passport for travel to any country, unless authorized by law, other than one at war with the United States, one where armed hostilities are in progress, or one with imminent danger to the public health or the physical safety of U.S. travellers.
 
 :::
 
+::: {.change}
+[1994]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Relations Auth. (1994)](fraa-1994.qmd), sec. 127(a) ([108 Stat. 394](https://www.govinfo.gov/link/statute/108/394 "Enacted text on GovInfo, at the page where the section begins"))
+
+Let passports be issued abroad by diplomatic and consular officers and other designated Department employees who are U.S. citizens, in place of diplomatic representatives and consuls in charge.
+
+:::
+
+::: {.change}
+[2024]{.change-year} [Amended]{.change-action .action-amended} by the [State Dept. Authorization (2024)](state-auth-2024.qmd), sec. 7506 ([138 Stat. 2547](https://www.govinfo.gov/link/statute/138/2547 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ159/html/PLAW-118publ159.htm#:~:text=Page%20138%20STAT.%202547 "GovInfo web page, opened where the section begins"))
+
+Added issuance and verification of passports through State Department electronic systems.
+
+:::
+
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (16 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (41 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
+- **Built upon by.** [Foreign Relations Auth. (1994)](fraa-1994.qmd), [Foreign Relations Auth. (1978)](fraa-1978.qmd), [State Dept. Authorization (2024)](state-auth-2024.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Civil War to the Second World War ([timeline](../study/timeline.qmd)).
 - **Who's involved.** [State Department](../whos-who.qmd#state).
@@ -60,6 +75,10 @@ Barred restricting a passport for travel to any country, unless authorized by la
 | This statute | Other statute | Note |
 |---|---|---|
 | related to | [State Dept. Authorization (2026)](state-auth-2026.qmd){.subj} | Sec. 5119 rewrote the Basic Authorities Act's provision on the Bureau of Consular Affairs, which issues passports (22 U.S.C. 2651a(g)). |
+| amended by | [Foreign Relations Auth. (1994)](fraa-1994.qmd){.subj} | Sec. 127(a) widened who may issue passports abroad. |
+| related to | [Foreign Relations Auth. (2002)](fraa-2002.qmd){.subj} | Sec. 214(d) on passports for citizens born in Jerusalem, held unconstitutional in Zivotofsky v. Kerry (2015). |
+| amended by | [Foreign Relations Auth. (1978)](fraa-1978.qmd){.subj} | Sec. 124 limited passport area restrictions. |
+| amended by | [State Dept. Authorization (2024)](state-auth-2024.qmd){.subj} | Sec. 7506 added issuance through electronic systems. |
 
 ## Knowledge graph
 
@@ -71,9 +90,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>State Department</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"passport-act-1926","label":"Passport Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"passport-act-1926.html","title":"<b>Passport Act of 1926 (Act of July 3, 1926)<\/b><br>1926 | In force | Specific authorization"},{"id":"state-auth-2026","label":"State Dept. Authorization (2026)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-auth-2026.html","title":"<b>Department of State Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"}],"edges":[{"from":"passport-act-1926","to":"state-auth-2026","arrows":"","dashes":true,"color":"#a3abb5","title":"Passport Act <b>related to<\/b> State Dept. Authorization (2026)<br>Sec. 5119 rewrote the Basic Authorities Act's provision on the Bureau of Consular Affairs, which issues passports (22 U.S.C. 2651a(g))."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"passport-act-1926","label":"Passport Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"passport-act-1926.html","title":"<b>Passport Act of 1926 (Act of July 3, 1926)<\/b><br>1926 | In force | Specific authorization"},{"id":"state-auth-2026","label":"State Dept. Authorization (2026)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-auth-2026.html","title":"<b>Department of State Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"},{"id":"fraa-1994","label":"Foreign Relations Auth. (1994)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-1994.html","title":"<b>Foreign Relations Authorization Act, Fiscal Years 1994 and 1995<\/b><br>1994 | In force | Specific authorization"},{"id":"fraa-2002","label":"Foreign Relations Auth. (2002)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-2002.html","title":"<b>Foreign Relations Authorization Act, Fiscal Year 2003<\/b><br>2002 | In force | Specific authorization"},{"id":"fraa-1978","label":"Foreign Relations Auth. (1978)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-1978.html","title":"<b>Foreign Relations Authorization Act, Fiscal Year 1979<\/b><br>1978 | In force | Specific authorization"},{"id":"state-auth-2024","label":"State Dept. Authorization (2024)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-auth-2024.html","title":"<b>Department of State Authorization Act for Fiscal Year 2025<\/b><br>2024 | In force | Specific authorization"}],"edges":[{"from":"passport-act-1926","to":"state-auth-2026","arrows":"","dashes":true,"color":"#a3abb5","title":"Passport Act <b>related to<\/b> State Dept. Authorization (2026)<br>Sec. 5119 rewrote the Basic Authorities Act's provision on the Bureau of Consular Affairs, which issues passports (22 U.S.C. 2651a(g))."},{"from":"fraa-1994","to":"passport-act-1926","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1994) <b>amends<\/b> Passport Act<br>Sec. 127(a) widened who may issue passports abroad."},{"from":"fraa-2002","to":"passport-act-1926","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Relations Auth. (2002) <b>related to<\/b> Passport Act<br>Sec. 214(d) on passports for citizens born in Jerusalem, held unconstitutional in Zivotofsky v. Kerry (2015)."},{"from":"fraa-1978","to":"passport-act-1926","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1978) <b>amends<\/b> Passport Act<br>Sec. 124 limited passport area restrictions."},{"from":"state-auth-2026","to":"state-auth-2024","arrows":"","dashes":true,"color":"#a3abb5","title":"State Dept. Authorization (2026) <b>related to<\/b> State Dept. Authorization (2024)<br>Successive State Department authorizations carried in defense authorizations."},{"from":"state-auth-2024","to":"passport-act-1926","arrows":"to","dashes":false,"color":"#3363f2","title":"State Dept. Authorization (2024) <b>amends<\/b> Passport Act<br>Sec. 7506 added issuance through electronic systems."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

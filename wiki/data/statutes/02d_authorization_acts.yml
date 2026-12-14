@@ -1,0 +1,286 @@
+# State Department authorization acts that shaped the Department's structure (coverage plan
+# batch 4, D-008), beside the existing state-auth-2026. Checked on December 14, 2026 against
+# the Statutes at Large on GovInfo (Pub. L. 98-164, 99-93, and 103-236, read with pdftotext),
+# GovInfo's text of Pub. L. 106-113, 107-228, 114-323, 117-263, and 118-31, and the current
+# U.S. Code at uscode.house.gov (through Pub. L. 119-120). state-auth-1983 and fraa-1985 are
+# shared with the national security wiki (D-003). Schema in CLAUDE_README.md.
+
+- id: state-auth-1983
+  title: Department of State Authorization Act, Fiscal Years 1984 and 1985
+  short: State Dept. Authorization (1983)
+  year: 1983
+  enacted: "1983-11-22"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "98-164"
+  stat: "97 Stat. 1017"
+  usc: "50 U.S.C. 1546a; 22 U.S.C. 4411-4416"
+  usc_path: "50/1546a"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; its amendments to permanent law,
+    Sec. 1013, and the National Endowment for Democracy Act remain in force.
+  summary: >-
+    The authorization act for the State Department, the U.S. Information Agency, the Board for
+    International Broadcasting, the Inter-American Foundation, and the Asia Foundation for
+    fiscal 1984 and 1985. Besides funding, it established the National Endowment for
+    Democracy, amended the Foreign Missions Act, and gave joint resolutions to withdraw
+    U.S. forces from hostilities expedited procedures.
+  provisions:
+    - "Sec. 125: made the Counselor of the Department of State a position at level III of the Executive Schedule, beside the Under Secretaries."
+    - "Title V, the National Endowment for Democracy Act (22 U.S.C. 4411-4416): findings on the endowment and an annual grant to it."
+    - "Title VI, the Foreign Missions Amendments Act of 1983: the Director of the Office of Foreign Missions became a presidential appointee with Senate consent (sec. 604), and the Director took over setting liability insurance requirements for missions under the [[diplomatic-relations-1978]] (sec. 602)."
+    - "Sec. 1013 (50 U.S.C. 1546a): a joint resolution or bill requiring removal of forces engaged in hostilities abroad without a declaration of war or specific statutory authorization follows expedited procedures."
+  significance: >-
+    It shows how much of the Department's standing law arrives in authorization acts: one
+    act created a grant-making endowment, changed the rank of a senior officer, and amended
+    the [[foreign-missions-1982]] two years after it was passed.
+  tags: [State Department, authorization, foreign missions, democracy assistance]
+  sources:
+    - label: "GovInfo, Pub. L. 98-164 (97 Stat. 1017), page images"
+      url: "https://www.govinfo.gov/link/statute/97/1017"
+
+- id: fraa-1985
+  title: Foreign Relations Authorization Act, Fiscal Years 1986 and 1987
+  short: Foreign Relations Auth. (1985)
+  year: 1985
+  enacted: "1985-08-16"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "99-93"
+  stat: "99 Stat. 405"
+  usc: "50 U.S.C. 1622"
+  usc_path: "50/1622"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; its amendments to permanent law,
+    including Sec. 150 and Sec. 801's change to the National Emergencies Act, remain in force.
+  summary: >-
+    The authorization act for the State Department, the U.S. Information Agency, and the
+    Board for International Broadcasting for fiscal 1986 and 1987. For the Department's
+    structure, its lasting change was Sec. 150, which brought the Department of State under
+    the Inspector General Act. It also added an Assistant Secretary and renamed the Under
+    Secretary for Economic Affairs.
+  provisions:
+    - "Sec. 115: raised the number of Assistant Secretaries of State from 13 to 14."
+    - "Sec. 116: renamed the Under Secretary of State for Economic Affairs the Under Secretary for Economic and Agricultural Affairs."
+    - "Sec. 136: to the maximum extent practicable, no Soviet citizens to be employed as foreign national employees at U.S. missions in the Soviet Union after September 30, 1986."
+    - "Sec. 150: added the Department of State to the [[ig-act-1978]], and designated anyone serving as Inspector General under sec. 209 of the [[fsa-1980]] a 'Program Inspector General' limited to the functions of sec. 209(g)."
+    - "Sec. 801 (50 U.S.C. 1622(a)): a national emergency ends when a joint resolution terminating it is enacted or the President proclaims its end."
+  significance: >-
+    Sec. 150 brought the Department into the general inspector general system, under which
+    the [[state-inspector-general]] works alongside sec. 209 of the Foreign Service Act.
+  tags: [State Department, authorization, inspector general, organization]
+  sources:
+    - label: "GovInfo, Pub. L. 99-93 (99 Stat. 405), page images"
+      url: "https://www.govinfo.gov/link/statute/99/405"
+
+- id: fraa-1994
+  title: Foreign Relations Authorization Act, Fiscal Years 1994 and 1995
+  short: Foreign Relations Auth. (1994)
+  year: 1994
+  enacted: "1994-04-30"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "103-236"
+  stat: "108 Stat. 382"
+  usc: "22 U.S.C. 2651a"
+  usc_path: "22/2651a"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; its amendments to permanent law,
+    including the rewritten section 1 of the State Department Basic Authorities Act, remain
+    in force as later amended.
+  summary: >-
+    The act that wrote the Department's modern organization into law. Sec. 161 rewrote section
+    1 of the [[state-basic-1956]] (22 U.S.C. 2651a): the Secretary administers the Department
+    and holds nearly every authority vested in its officials, with caps on the number of
+    Under Secretaries and Assistant Secretaries and named positions such as the Assistant
+    Secretary for Democracy, Human Rights, and Labor. Its title III is the United States
+    International Broadcasting Act of 1994 and its title VIII the Nuclear Proliferation
+    Prevention Act of 1994.
+  provisions:
+    - "Sec. 161 (22 U.S.C. 2651a(a)): the Secretary has and exercises any authority vested by law in any office or official of the Department, except the Inspector General's and the Chief Financial Officer's, and may delegate and redelegate functions."
+    - "Sec. 161 (2651a(b), (c)): not more than 5 Under Secretaries and not more than 20 Assistant Secretaries of State, each appointed by the President with Senate consent."
+    - "Sec. 161 (2651a(c)(2)): an Assistant Secretary for Democracy, Human Rights, and Labor, through whom the Secretary carries out the human rights duties of Foreign Assistance Act sec. 502B."
+    - "Sec. 163: rewrote sec. 208 of the [[fsa-1980]] so that the Director General of the Foreign Service is appointed by the President with Senate consent and is a current or former career member of the Service."
+    - "Sec. 127(a): passports may be issued abroad by diplomatic and consular officers and other designated Department employees who are U.S. citizens."
+  significance: >-
+    Later changes to the Department's structure, such as the [[state-auth-2022]], the
+    [[state-auth-2023]], and the [[state-auth-2026]], amend the section 1 this act wrote. Its grant to the Secretary of the authority of every
+    official, except the Inspector General and the Chief Financial Officer, is why a
+    statutory office's functions can be moved by delegation while the office stays in law.
+  tags: [State Department, organization, authorization, Under Secretaries, Assistant Secretaries]
+  sources:
+    - label: "GovInfo, Pub. L. 103-236 (108 Stat. 382), page images"
+      url: "https://www.govinfo.gov/link/statute/108/382"
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2651a and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2651a/"
+
+- id: fraa-1999
+  title: Admiral James W. Nance and Meg Donovan Foreign Relations Authorization Act, Fiscal Years 2000 and 2001
+  short: Nance-Donovan Authorization (1999)
+  year: 1999
+  enacted: "1999-11-29"
+  topics: [state-dept, multilateral]
+  layer: authorizing
+  public_law: "106-113"
+  stat: "113 Stat. 1501A-405"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; its amendments to permanent law
+    remain in force. It was enacted by reference as H.R. 3427 in the fiscal 2000
+    consolidated appropriations act (Pub. L. 106-113, div. B, sec. 1000(a)(7)) and printed
+    in appendix G.
+  summary: >-
+    The authorization act for fiscal 2000 and 2001, enacted after the Department had absorbed
+    the Arms Control and Disarmament Agency and the U.S. Information Agency. Its parts include
+    title VI, the [[secca-1999]], and provisions on the Department's organization, personnel,
+    and the United Nations.
+  provisions:
+    - "Sec. 303: the Secretary designates a senior official as Science and Technology Adviser to the Secretary of State, reporting through the appropriate Under Secretary."
+    - "Sec. 301: an assessment of legislative liaison offices for the Department in the House and Senate office buildings."
+    - "Title VI: the [[secca-1999]], with its colocation and setback rules for new embassies and its rewrite of the review board provision."
+    - "Secs. 723-724: added sec. 10 of the [[unpa-1945]], on seeking reimbursement from the United Nations for U.S. support to its peacekeeping operations."
+  significance: >-
+    It was the vehicle for the embassy security law that followed the 1998 embassy bombings.
+  tags: [State Department, authorization, United Nations, embassy security]
+  sources:
+    - label: "GovInfo, Pub. L. 106-113 (text, including appendix G)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-106publ113/html/PLAW-106publ113.htm"
+
+- id: fraa-2002
+  title: Foreign Relations Authorization Act, Fiscal Year 2003
+  short: Foreign Relations Auth. (2002)
+  year: 2002
+  enacted: "2002-09-30"
+  topics: [state-dept, security-assistance]
+  layer: authorizing
+  public_law: "107-228"
+  stat: "116 Stat. 1350"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; its amendments to permanent law
+    remain in force. Sec. 214(d) was held unconstitutional in Zivotofsky v. Kerry (2015).
+  summary: >-
+    Division A is the Department of State Authorization Act, Fiscal Year 2003, and division B
+    the Security Assistance Act of 2002. Among its provisions on the Department were a task
+    force on 'rightsizing' overseas posts and the Jerusalem passport provision the Supreme
+    Court later struck down.
+  provisions:
+    - "Sec. 214(d): for a U.S. citizen born in Jerusalem, the Secretary shall, on request, record the place of birth as Israel for registration of birth, certification of nationality, or a passport."
+    - "Sec. 302: a task force within the Department on 'rightsizing' overseas posts, with reports to Congress on reallocating staff and resources."
+    - "Sec. 314: new rules for separating a Foreign Service member for cause under the [[fsa-1980]]."
+    - "Sec. 403: added sec. 11 of the [[unpa-1945]], capping the U.S. share of the United Nations' regular budget at 22 percent."
+    - "Division B, title XI: personnel and a Key Verification Assets Fund for the Department's verification and compliance bureau."
+  significance: >-
+    Sec. 214(d) produced Zivotofsky v. Kerry (2015), in which the Supreme Court held that the
+    President's power to recognize foreign governments is exclusive and that Congress could
+    not require the Secretary to list Israel as the birthplace on the passports of citizens
+    born in Jerusalem, issued under the [[passport-act-1926]].
+  tags: [State Department, authorization, Jerusalem, rightsizing, security assistance]
+  sources:
+    - label: "GovInfo, Pub. L. 107-228 (text)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-107publ228/html/PLAW-107publ228.htm"
+
+- id: state-authorities-2016
+  title: Department of State Authorities Act, Fiscal Year 2017
+  short: State Authorities Act (2016)
+  year: 2016
+  enacted: "2016-12-16"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "114-323"
+  stat: "130 Stat. 1905"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force; its amendments to permanent law remain.
+  summary: >-
+    An authorities act centered on embassy security:
+    high risk, high threat posts, contingency planning, security training, and the Marine
+    Security Guard program, with titles on the Office of Inspector General, the United
+    Nations, and personnel.
+  provisions:
+    - "Sec. 101: added sec. 104 of the [[diplomatic-security-1986]] (22 U.S.C. 4803), requiring a classified list of diplomatic and consular posts designated high risk, high threat."
+    - "Secs. 102-131: contingency plans and security training for high risk, high threat posts, the capital security cost sharing program, and the Marine Corps Security Guard Program."
+    - "Title II: the Office of Inspector General of the Department and the Broadcasting Board of Governors, including the independence of its information technology systems and the integrity of internal investigations."
+    - "Sec. 418: a report on all special envoys, representatives, advisors, and coordinators of the Department, including the authority under which each position was created."
+  significance: >-
+    Its high risk, high threat designation added a tier to the security system of the
+    [[diplomatic-security-1986]] and the [[secca-1999]].
+  tags: [State Department, embassy security, special envoys, inspector general]
+  sources:
+    - label: "GovInfo, Pub. L. 114-323 (text)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-114publ323/html/PLAW-114publ323.htm"
+
+- id: state-auth-2022
+  title: Department of State Authorization Act of 2022
+  short: State Dept. Authorization (2022)
+  year: 2022
+  enacted: "2022-12-23"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "117-263"
+  stat: "136 Stat. 3857"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. Enacted as Division I of the James M. Inhofe National Defense Authorization Act
+    for Fiscal Year 2023.
+  summary: >-
+    Division I of the fiscal 2023 defense authorization. It created the Bureau of Cyberspace and Digital
+    Policy, rewrote the embassy security laws, and called for new embassies in the Pacific
+    Islands.
+  provisions:
+    - "Sec. 9502: established the Bureau of Cyberspace and Digital Policy in section 1 of the [[state-basic-1956]] (22 U.S.C. 2651a), headed by an official with the rank of ambassador appointed by the President with Senate consent."
+    - "Sec. 9107: extended the Office of Sanctions Coordination to December 31, 2024."
+    - "Sec. 9301, the Secure Embassy Construction and Counterterrorism Act of 2022: limited the [[secca-1999]] colocation and setback rules to higher-threat locations."
+    - "Sec. 9302, the Diplomatic Support and Security Act of 2022: renamed Accountability Review Boards Security Review Committees under the [[diplomatic-security-1986]]."
+    - "Sec. 9303: embassies in Solomon Islands, Kiribati, and Tonga and a diplomatic presence in Vanuatu."
+  significance: >-
+    With the [[state-auth-2021]], the [[state-auth-2023]], the [[state-auth-2024]], and the
+    [[state-auth-2026]], it is one of the State Department authorizations enacted as
+    divisions of the annual defense authorization.
+  tags: [State Department, authorization, cyberspace, embassy security, NDAA]
+  sources:
+    - label: "GovInfo, Pub. L. 117-263 (text; division I)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm"
+
+- id: state-auth-2023
+  title: Department of State Authorization Act of 2023
+  short: State Dept. Authorization (2023)
+  year: 2023
+  enacted: "2023-12-22"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "118-31"
+  stat: "137 Stat. 963"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. Enacted as Division F of the National Defense Authorization Act for Fiscal Year
+    2024.
+  summary: >-
+    Division F of the fiscal 2024 defense authorization. It dealt with passport services,
+    personnel and hiring, information technology and artificial intelligence, and new
+    special envoys.
+  provisions:
+    - "Secs. 6101-6114: passport services, including special hiring authority, reports on wait times, and online renewal."
+    - "Sec. 6204: a Lateral Entry Program into the Foreign Service."
+    - "Sec. 6303: added a Chief Artificial Intelligence Officer to section 1 of the [[state-basic-1956]], a member of the Senior Executive Service who may also be the Chief Data Officer."
+    - "Sec. 6307: a fund under the [[faa-1961]] for cyberspace, digital connectivity, and related technologies."
+    - "Sec. 6405: a Special Envoy to the Pacific Islands Forum, appointed by the President with Senate consent (22 U.S.C. 2651a(o))."
+  significance: >-
+    It is one of the State Department authorizations carried in defense authorizations,
+    after the [[state-auth-2022]] and before the [[state-auth-2024]]. Its Chief
+    Artificial Intelligence Officer and Special Envoy to the Pacific Islands Forum are
+    statutory positions in section 1 of the [[state-basic-1956]].
+  tags: [State Department, authorization, passports, artificial intelligence, NDAA]
+  sources:
+    - label: "GovInfo, Pub. L. 118-31 (text; division F)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm"

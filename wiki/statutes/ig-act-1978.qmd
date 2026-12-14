@@ -38,7 +38,14 @@ In force as restated. Pub. L. 117-286 (December 27, 2022) repealed the act and r
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/5/401?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/5/401?link-type=html) list them all.
+
+::: {.change}
+[1985]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Relations Auth. (1985)](fraa-1985.qmd), sec. 150 ([99 Stat. 427](https://www.govinfo.gov/link/statute/99/427 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added the Department of State to the establishments with an Office of Inspector General.
+
+:::
 
 ::: {.change}
 [2022]{.change-year} [Restated]{.change-action .action-restated} by the Act to make revisions in title 5, United States Code, as necessary to keep the title current (Pub. L. 117-286), secs. 3(b) and 7 ([136 Stat. 4207](https://www.govinfo.gov/link/statute/136/4207 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ286/html/PLAW-117publ286.htm#:~:text=Page%20136%20STAT.%204207 "GovInfo web page, opened where the section begins"))
@@ -49,9 +56,9 @@ Repealed the act and reenacted it as chapter 4 of title 5 (5 U.S.C. 401 and foll
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 16 statutes) and [Development assistance](index.html?topic=development) (12 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 41 statutes) and [Development assistance](index.html?topic=development) (12 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
-- **Built upon by.** [State Inspector General](state-inspector-general.qmd).
+- **Built upon by.** [State Inspector General](state-inspector-general.qmd), [Foreign Relations Auth. (1985)](fraa-1985.qmd).
 - **Era.** The Foreign Assistance Act era ([timeline](../study/timeline.qmd)).
 
 ## Connections
@@ -59,6 +66,7 @@ Repealed the act and reenacted it as chapter 4 of title 5 (5 U.S.C. 401 and foll
 | This statute | Other statute | Note |
 |---|---|---|
 | relied on by | [State Inspector General](state-inspector-general.qmd){.subj} | Has the authority of an inspector general under 5 U.S.C. 406 (sec. 209(e)(1)). |
+| amended by | [Foreign Relations Auth. (1985)](fraa-1985.qmd){.subj} | Sec. 150 added the Department of State to the Inspector General Act. |
 
 ## Knowledge graph
 
@@ -70,9 +78,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>State Department</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"ig-act-1978","label":"Inspector General Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"ig-act-1978.html","title":"<b>Inspector General Act of 1978 (now 5 U.S.C. chapter 4)<\/b><br>1978 | In force | Framework statute"},{"id":"state-inspector-general","label":"State Inspector General","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-inspector-general.html","title":"<b>Inspector General of the Department of State and the Foreign Service (Foreign Service Act sec. 209)<\/b><br>1980 | In force | Targeted provision"}],"edges":[{"from":"state-inspector-general","to":"ig-act-1978","arrows":"to","dashes":false,"color":"#208042","title":"State Inspector General <b>relies on<\/b> Inspector General Act<br>Has the authority of an inspector general under 5 U.S.C. 406 (sec. 209(e)(1))."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"ig-act-1978","label":"Inspector General Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"ig-act-1978.html","title":"<b>Inspector General Act of 1978 (now 5 U.S.C. chapter 4)<\/b><br>1978 | In force | Framework statute"},{"id":"state-inspector-general","label":"State Inspector General","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-inspector-general.html","title":"<b>Inspector General of the Department of State and the Foreign Service (Foreign Service Act sec. 209)<\/b><br>1980 | In force | Targeted provision"},{"id":"fraa-1985","label":"Foreign Relations Auth. (1985)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-1985.html","title":"<b>Foreign Relations Authorization Act, Fiscal Years 1986 and 1987<\/b><br>1985 | In force | Specific authorization"}],"edges":[{"from":"state-inspector-general","to":"ig-act-1978","arrows":"to","dashes":false,"color":"#208042","title":"State Inspector General <b>relies on<\/b> Inspector General Act<br>Has the authority of an inspector general under 5 U.S.C. 406 (sec. 209(e)(1))."},{"from":"fraa-1985","to":"ig-act-1978","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1985) <b>amends<\/b> Inspector General Act<br>Sec. 150 added the Department of State to the Inspector General Act."},{"from":"fraa-1985","to":"state-inspector-general","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1985) <b>amends<\/b> State Inspector General<br>Sec. 150 limited the sec. 209 office to the functions of a Program Inspector General."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

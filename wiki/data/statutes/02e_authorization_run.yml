@@ -1,0 +1,483 @@
+# The rest of the State Department authorization acts since annual authorization became a
+# condition of the Department's appropriations in 1972 (22 U.S.C. 2680, as amended by Pub. L.
+# 92-226), completing the run begun in 02d_authorization_acts.yml (coverage plan batch 4,
+# D-008). Checked on December 14, 2026 against each act's first page and cited sections in the
+# Statutes at Large on GovInfo (read with pdftotext) or, from 1998, GovInfo's text of the
+# public law. Entries are short: what the act authorized and its lasting structural changes.
+# Schema in CLAUDE_README.md.
+
+- id: fraa-1972
+  title: Foreign Relations Authorization Act of 1972
+  short: Foreign Relations Auth. (1972)
+  year: 1972
+  enacted: "1972-07-13"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "92-352"
+  stat: "86 Stat. 489"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Enacted five months after Congress made authorization by law a condition of the State
+    Department's appropriations (Pub. L. 92-226, February 1972). It authorized the Department
+    and related agencies, amended the Peace Corps Act, created the post of Deputy Secretary of State, and set up a commission to study how the
+    government is organized to conduct foreign policy.
+  provisions:
+    - "Sec. 102: permanent appropriations, trust funds, and similar accounts are exempt from the authorization requirement of sec. 15 of the [[state-basic-1956]] (22 U.S.C. 2680)."
+    - "Sec. 103: a Deputy Secretary of State, Under Secretaries for Political Affairs and for Economic Affairs, a Deputy Under Secretary, and eleven Assistant Secretaries; the duties of the Under Secretary of State passed to the new Deputy Secretary, effective July 1, 1972."
+    - "Title VI: a twelve-member Commission on the Organization of the Government for the Conduct of Foreign Policy, four members each appointed by the President, the President of the Senate, and the Speaker."
+  significance: >-
+    It begins the run of State Department authorization acts and created the Department's
+    second-ranking post in its present form.
+  tags: [State Department, authorization, Deputy Secretary, organization]
+  sources:
+    - label: "GovInfo, Pub. L. 92-352 (86 Stat. 489), page images"
+      url: "https://www.govinfo.gov/link/statute/86/489"
+
+- id: state-auth-1973
+  title: Department of State Appropriations Authorization Act of 1973
+  short: State Dept. Authorization (1973)
+  year: 1973
+  enacted: "1973-10-18"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "93-126"
+  stat: "87 Stat. 451"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the Department's appropriations for fiscal 1974. It created the Bureau of
+    Oceans and International Environmental and Scientific Affairs and required nominees for
+    ambassador to report their political contributions.
+  provisions:
+    - "Sec. 6: each nominee for ambassador or minister files with the Senate Foreign Relations Committee and the Speaker a sworn report of contributions made by the nominee and immediate family in the four calendar years before the nomination."
+    - "Sec. 9: a Bureau of Oceans and International Environmental and Scientific Affairs, headed by an Assistant Secretary appointed by the President with Senate consent."
+  significance: >-
+    Its contribution report for ambassadorial nominees is an early form of the concern the
+    [[fsa-1980]] states in sec. 304, that contributions should not be a factor in choosing
+    ambassadors.
+  tags: [State Department, authorization, ambassadors, oceans and environment]
+  sources:
+    - label: "GovInfo, Pub. L. 93-126 (87 Stat. 451), page images"
+      url: "https://www.govinfo.gov/link/statute/87/451"
+
+- id: state-auth-1974
+  title: State Department/USIA Authorization Act, Fiscal Year 1975
+  short: State/USIA Authorization (1974)
+  year: 1974
+  enacted: "1974-10-26"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "93-475"
+  stat: "88 Stat. 1439"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the State Department and the U.S. Information Agency for fiscal 1975. Its
+    lasting change was the first statute giving the ambassador authority over all executive
+    branch staff in a country.
+  provisions:
+    - "Sec. 12: added sec. 16 of the [[state-basic-1956]]: under the direction of the President, the ambassador has full responsibility for directing, coordinating, and supervising all U.S. government officers and employees in the country, except personnel under a U.S. area military commander, and agencies must keep the ambassador informed."
+    - "Sec. 9: at least fifty Foreign Service officers a year, between their eighth and fifteenth years, assigned for twelve months to state or local governments, public schools, or other public organizations in the United States."
+  significance: >-
+    Chief of mission authority, now in sec. 207 of the [[fsa-1980]], was first written into
+    law here.
+  tags: [State Department, authorization, chief of mission, ambassadors]
+  sources:
+    - label: "GovInfo, Pub. L. 93-475 (88 Stat. 1439), page images"
+      url: "https://www.govinfo.gov/link/statute/88/1439"
+
+- id: fraa-1975
+  title: Foreign Relations Authorization Act, Fiscal Year 1976
+  short: Foreign Relations Auth. (1975)
+  year: 1975
+  enacted: "1975-11-29"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "94-141"
+  stat: "89 Stat. 756"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized funds for the administration of foreign affairs, international organizations,
+    and information and cultural exchange for fiscal 1976. It amended the
+    [[acda-1961|Arms Control and Disarmament Act]] and wrote the first statutory grievance
+    procedure for the Foreign Service.
+  provisions:
+    - "Sec. 404: added part J to title VI of the [[fsa-1946]], a grievance procedure for Foreign Service officers, employees, and survivors decided by a board under regulations that may not abridge the due process the statute sets."
+    - "Secs. 141-149: amendments to the [[acda-1961]]."
+  significance: >-
+    The [[fsa-1980]] continues a statutory grievance system for the Foreign Service, with a
+    Foreign Service Grievance Board.
+  tags: [State Department, authorization, Foreign Service, grievances]
+  sources:
+    - label: "GovInfo, Pub. L. 94-141 (89 Stat. 756), page images"
+      url: "https://www.govinfo.gov/link/statute/89/756"
+
+- id: fraa-1976
+  title: Foreign Relations Authorization Act, Fiscal Year 1977
+  short: Foreign Relations Auth. (1976)
+  year: 1976
+  enacted: "1976-07-12"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "94-350"
+  stat: "90 Stat. 823"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the State Department, the U.S. Information Agency, and the Board for
+    International Broadcasting for fiscal 1977. Its title V, the Foreign Service Retirement
+    Amendments of 1976, revised the Foreign Service retirement system.
+  provisions:
+    - "Sec. 116: added sec. 20 of the [[state-basic-1956]], subjecting gifts to foreign persons paid from the emergencies fund of the Diplomatic and Consular Service to audit by the Comptroller General."
+    - "Title V: the Foreign Service Retirement Amendments of 1976."
+  significance: >-
+    One of the annual acts of the 1970s that adjusted the [[fsa-1946]] and the
+    [[state-basic-1956]] piece by piece.
+  tags: [State Department, authorization, Foreign Service, retirement]
+  sources:
+    - label: "GovInfo, Pub. L. 94-350 (90 Stat. 823), page images"
+      url: "https://www.govinfo.gov/link/statute/90/823"
+
+- id: fraa-1977
+  title: Foreign Relations Authorization Act, Fiscal Year 1978
+  short: Foreign Relations Auth. (1977)
+  year: 1977
+  enacted: "1977-08-17"
+  topics: [state-dept, human-rights]
+  layer: authorizing
+  public_law: "95-105"
+  stat: "91 Stat. 844"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the State Department, the U.S. Information Agency, and the Board for
+    International Broadcasting for fiscal 1978. It raised the Department's human rights
+    coordinator to an Assistant Secretary and rewrote the law on foreign gifts to federal
+    employees.
+  provisions:
+    - "Sec. 109: an Assistant Secretary of State for Human Rights and Humanitarian Affairs, in place of the Coordinator, through whom the Secretary carries out sec. 502B of the [[faa-1961]] (FAA sec. 624(f))."
+    - "Sec. 515: rewrote 5 U.S.C. 7342 on the receipt and disposition of foreign gifts and decorations by federal employees."
+  significance: >-
+    The [[fraa-1994]] gave the same sec. 502B role to the Assistant Secretary for Democracy,
+    Human Rights, and Labor; sec. 502B(b) is the basis of the [[human-rights-reports]].
+  tags: [State Department, authorization, human rights, foreign gifts]
+  sources:
+    - label: "GovInfo, Pub. L. 95-105 (91 Stat. 844), page images"
+      url: "https://www.govinfo.gov/link/statute/91/844"
+
+- id: fraa-1978
+  title: Foreign Relations Authorization Act, Fiscal Year 1979
+  short: Foreign Relations Auth. (1978)
+  year: 1978
+  enacted: "1978-10-07"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "95-426"
+  stat: "92 Stat. 963"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the State Department, the International Communication Agency, and the Board
+    for International Broadcasting for fiscal 1979. It created the Under Secretary for
+    Management and the Assistant Secretary for International Narcotics Matters, and limited
+    restrictions on passports.
+  provisions:
+    - "Sec. 114: the Deputy Under Secretary of State became the Under Secretary of State for Management, effective October 1, 1978."
+    - "Sec. 115: an Assistant Secretary of State for International Narcotics Matters, appointed with Senate consent, responsible for coordinating the Department's role in the international aspects of narcotics problems."
+    - "Sec. 124: limited passport restrictions to countries at war with the United States, areas of armed hostilities, and places of imminent danger to travellers, unless otherwise authorized by law (the [[passport-act-1926]])."
+  significance: >-
+    The Under Secretary for Management it created heads the Department's management family
+    today.
+  tags: [State Department, authorization, Under Secretary for Management, narcotics, passports]
+  sources:
+    - label: "GovInfo, Pub. L. 95-426 (92 Stat. 963), page images"
+      url: "https://www.govinfo.gov/link/statute/92/963"
+
+- id: state-auth-1979
+  title: Department of State Authorization Act, Fiscal Years 1980 and 1981
+  short: State Dept. Authorization (1979)
+  year: 1979
+  enacted: "1979-08-15"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "96-60"
+  stat: "93 Stat. 395"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Title I of Pub. L. 96-60, whose other titles authorized the International Communication
+    Agency and the Board for International Broadcasting. It barred closing ten named consulates.
+  provisions:
+    - "Sec. 108: consulates in Salzburg, Bremen, Nice, Turin, Goteborg, Adana, Tangier, Mandalay, Brisbane, and Surabaya not to be closed, or to be reopened, with their staff outside any Office of Management and Budget personnel ceiling."
+  significance: >-
+    Its consulate provision is an example of Congress keeping particular posts open by statute.
+  tags: [State Department, authorization, consulates]
+  sources:
+    - label: "GovInfo, Pub. L. 96-60 (93 Stat. 395), page images"
+      url: "https://www.govinfo.gov/link/statute/93/395"
+
+- id: state-auth-1982
+  title: Department of State Authorization Act, Fiscal Years 1982 and 1983
+  short: State Dept. Authorization (1982)
+  year: 1982
+  enacted: "1982-08-24"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "97-241"
+  stat: "96 Stat. 273"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Title I of Pub. L. 97-241, which also carried the [[foreign-missions-1982]] as title II.
+    Besides funding, it added export promotion to the duties of every chief of mission.
+  provisions:
+    - "Sec. 123: added sec. 207(c) of the [[fsa-1980]]: each chief of mission has as a principal duty the promotion of U.S. goods and services for export to the host country."
+    - "Title II, the [[foreign-missions-1982]], also divided the [[state-basic-1956]] into titles (sec. 202(a))."
+  significance: >-
+    Its export promotion duty is still sec. 207(c) of the [[fsa-1980]] (22 U.S.C. 3927(c)).
+  tags: [State Department, authorization, chief of mission, commercial diplomacy]
+  sources:
+    - label: "GovInfo, Pub. L. 97-241 (96 Stat. 273), page images"
+      url: "https://www.govinfo.gov/link/statute/96/273"
+
+- id: fraa-1987
+  title: Foreign Relations Authorization Act, Fiscal Years 1988 and 1989
+  short: Foreign Relations Auth. (1987)
+  year: 1987
+  enacted: "1987-12-22"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "100-204"
+  stat: "101 Stat. 1331"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law, including the annual terrorism reports, remain in force as later amended.
+  summary: >-
+    A large act with provisions on Soviet embassy reciprocity and embassy construction security. It created the annual
+    country reports on terrorism, and its title X, the Anti-Terrorism Act of 1987, concerns
+    the Palestine Liberation Organization.
+  provisions:
+    - "Sec. 140 (22 U.S.C. 2656f): the Secretary reports to Congress each year (by March 31 as enacted; now by October 31) on each country where acts of international terrorism of major significance occurred."
+    - "Secs. 151-164: U.S.-Soviet embassy matters, Accountability Review Boards (sec. 156), and construction security certification (sec. 160)."
+    - "Title X: the Anti-Terrorism Act of 1987 (22 U.S.C. 5201 and following), on the Palestine Liberation Organization."
+  significance: >-
+    The annual country reports on terrorism it created are still required by 22 U.S.C. 2656f.
+  tags: [State Department, authorization, terrorism reports, embassy security]
+  sources:
+    - label: "GovInfo, Pub. L. 100-204 (101 Stat. 1331), page images"
+      url: "https://www.govinfo.gov/link/statute/101/1331"
+
+- id: fraa-1990
+  title: Foreign Relations Authorization Act, Fiscal Years 1990 and 1991
+  short: Foreign Relations Auth. (1990)
+  year: 1990
+  enacted: "1990-02-16"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "101-246"
+  stat: "104 Stat. 15"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the Department, the U.S. Information Agency, and the Board for International
+    Broadcasting for fiscal 1990 and 1991. Its title I added to the authorities of the Office
+    of Foreign Missions and the Diplomatic Security Service and to Foreign Service personnel
+    law.
+  provisions:
+    - "Sec. 112: a working capital fund for the Office of Foreign Missions (the [[foreign-missions-1982]])."
+    - "Sec. 113: Diplomatic Security Service special agents may arrest without warrant for passport or visa offenses (sec. 37 of the [[state-basic-1956]], 22 U.S.C. 2709)."
+    - "Sec. 143: judicial review of separation for cause under the [[fsa-1980]]."
+  significance: >-
+    Its special agent authorities are part of the law enforcement powers the Diplomatic
+    Security Service exercises under the [[diplomatic-security-1986]].
+  tags: [State Department, authorization, Diplomatic Security Service, foreign missions]
+  sources:
+    - label: "GovInfo, Pub. L. 101-246 (104 Stat. 15), page images"
+      url: "https://www.govinfo.gov/link/statute/104/15"
+
+- id: fraa-1991
+  title: Foreign Relations Authorization Act, Fiscal Years 1992 and 1993
+  short: Foreign Relations Auth. (1991)
+  year: 1991
+  enacted: "1991-10-28"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "102-138"
+  stat: "105 Stat. 647"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations of appropriations are long spent; its amendments to permanent law remain in force as later amended.
+  summary: >-
+    Authorized the Department and related agencies for fiscal 1992 and 1993. It created an
+    Assistant Secretary for South Asian Affairs and dealt with the diplomatic construction
+    program and the Moscow embassy.
+  provisions:
+    - "Sec. 122: an Assistant Secretary of State for South Asian Affairs, appointed with Senate consent, responsible for India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, and Afghanistan, among others."
+    - "Secs. 131-136: the diplomatic construction program, construction of diplomatic facilities, and the possible security breach at the Moscow embassy."
+    - "Sec. 129: prohibition on issuing Israel-only passports."
+  significance: >-
+    It is an example of Congress creating a regional bureau head by statute, a choice the
+    Department otherwise makes under its general authority to organize.
+  tags: [State Department, authorization, South Asia, embassy construction]
+  sources:
+    - label: "GovInfo, Pub. L. 102-138 (105 Stat. 647), page images"
+      url: "https://www.govinfo.gov/link/statute/105/647"
+
+- id: fraa-1998
+  title: Foreign Relations Authorization Act, Fiscal Years 1998 and 1999
+  short: Foreign Relations Auth. (1998)
+  year: 1998
+  enacted: "1998-10-21"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "105-277"
+  stat: "112 Stat. 2681-801"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; its amendments to permanent law
+    remain in force as later amended. It is subdivision B of division G of Pub. L. 105-277,
+    the division whose short title is the Foreign Affairs Reform and Restructuring Act of
+    1998.
+  summary: >-
+    The authorization act enacted with the [[farra-1998]], which merged the Arms Control and
+    Disarmament Agency and the U.S. Information Agency into the Department. It wrote a
+    Coordinator for Counterterrorism into the Department's organization statute and raised
+    the caps on senior positions.
+  provisions:
+    - "Sec. 2301: a Coordinator for Counterterrorism in the office of the Secretary, appointed with Senate consent, with overall supervision of international counterterrorism activities (section 1(f) of the [[state-basic-1956]] as then numbered)."
+    - "Sec. 2305: Under Secretaries raised from 5 to 6 and Assistant Secretaries from 20 to 24."
+    - "Sec. 2202: revised the Department of State rewards program (sec. 36 of the [[state-basic-1956]])."
+  significance: >-
+    It is the part of the 1998 reorganization law that carried the Department's regular
+    authorizations.
+  tags: [State Department, authorization, counterterrorism, Under Secretaries]
+  sources:
+    - label: "GovInfo, Pub. L. 105-277 (text; division G, subdivision B)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-105publ277/html/PLAW-105publ277.htm"
+
+- id: state-authorities-2006
+  title: Department of State Authorities Act of 2006
+  short: State Authorities Act (2006)
+  year: 2007
+  enacted: "2007-01-11"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "109-472"
+  stat: "120 Stat. 3554"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force; its amendments to permanent law remain.
+  summary: >-
+    A short authorities act. Its thirteen sections cover passport and visa fraud
+    funding, education allowances, protective functions, privileges and immunities, and
+    nonproliferation.
+  provisions:
+    - "Sec. 4: a federal crime of obstructing or interfering with federal agents performing protective functions (18 U.S.C. 118)."
+    - "Sec. 2: the fraud prevention and detection account under the Immigration and Nationality Act."
+    - "Secs. 10-12: proliferation interdiction support, safeguarding conventional arms, and sanctions to deter transfers of shoulder-fired missiles (MANPADS)."
+  significance: >-
+    Its offense covers interference with protective functions under sec. 37 of the
+    [[state-basic-1956]] and sec. 103 of the [[diplomatic-security-1986]].
+  tags: [State Department, authorities, diplomatic security, passports]
+  sources:
+    - label: "GovInfo, Pub. L. 109-472 (text)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-109publ472/html/PLAW-109publ472.htm"
+
+- id: state-authorities-2017
+  title: Department of State Authorities Act, Fiscal Year 2017, Improvements Act
+  short: State Authorities Improvements (2017)
+  year: 2017
+  enacted: "2017-12-18"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "115-94"
+  stat: "131 Stat. 2038"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force; its amendments to permanent law remain.
+  summary: >-
+    A short follow-up to the [[state-authorities-2016]]. Its main change added the House and
+    Senate Appropriations Committees to the recipients of that act's reports.
+  provisions:
+    - "Sec. 2: the list of high risk, high threat posts (22 U.S.C. 4803), the annual report on embassy construction costs, the peacekeeper abuse reports, and the workforce rightsizing report go also to the Appropriations Committees."
+  significance: >-
+    It amended the reporting requirements of the [[state-authorities-2016]].
+  tags: [State Department, authorities, reports, appropriations committees]
+  sources:
+    - label: "GovInfo, Pub. L. 115-94 (text)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-115publ94/html/PLAW-115publ94.htm"
+
+- id: state-auth-2021
+  title: Department of State Authorization Act of 2021
+  short: State Dept. Authorization (2021)
+  year: 2021
+  enacted: "2021-12-27"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "117-81"
+  stat: "135 Stat. 2341"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. Enacted as Division E of the National Defense Authorization Act for Fiscal Year
+    2022.
+  summary: >-
+    Division E of the fiscal 2022 defense authorization, the earliest of the State Department
+    authorizations in this wiki carried in a defense authorization. It wrote the Bureau of Consular Affairs
+    and the Bureau of Population, Refugees, and Migration into the Department's organization
+    statute and dealt with embassy construction and personnel.
+  provisions:
+    - "Sec. 5103: added to section 1 of the [[state-basic-1956]] (22 U.S.C. 2651a(g), (h)) a Bureau of Consular Affairs headed by the Assistant Secretary for Consular Affairs and a Bureau of Population, Refugees, and Migration headed by its Assistant Secretary."
+    - "Title LII: embassy construction, including standard design, transparency, and long-range planning."
+    - "Sec. 5317: suspension without pay of Foreign Service members under the [[fsa-1980]]."
+  significance: >-
+    With the [[state-auth-2022]], the [[state-auth-2023]], the [[state-auth-2024]], and the
+    [[state-auth-2026]], it is one of the State Department authorizations enacted as
+    divisions of the annual defense authorization.
+  tags: [State Department, authorization, consular affairs, refugees, NDAA]
+  sources:
+    - label: "GovInfo, Pub. L. 117-81 (text; division E)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-117publ81/html/PLAW-117publ81.htm"
+
+- id: state-auth-2024
+  title: Department of State Authorization Act for Fiscal Year 2025
+  short: State Dept. Authorization (2024)
+  year: 2024
+  enacted: "2024-12-23"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "118-159"
+  stat: "138 Stat. 2524"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. Enacted as Division G of the Servicemember Quality of Life Improvement and
+    National Defense Authorization Act for Fiscal Year 2025.
+  summary: >-
+    Division G of the fiscal 2025 defense authorization. It dealt with the workforce, the
+    Department's organization and operations, passports, and USAID staffing.
+  provisions:
+    - "Sec. 7202 (22 U.S.C. 4081b): a chief of mission must arrive at post within 60 days of Senate confirmation to be paid initial travel expenses, with listed exceptions."
+    - "Sec. 7203: for three years from April 1, 2025, the Inspector General reviews the management of chiefs of mission and other principal officers who have been at post more than 180 days."
+    - "Sec. 7506: passports may be issued through Department electronic systems (the [[passport-act-1926]])."
+    - "Secs. 7204-7205: Special Envoys for Sudan and for Belarus."
+  significance: >-
+    It was the last State Department authorization enacted before the 2025 reorganization of
+    the Department and the wind-down of USAID; the next was the [[state-auth-2026]].
+  tags: [State Department, authorization, chiefs of mission, passports, NDAA]
+  sources:
+    - label: "GovInfo, Pub. L. 118-159 (text; division G)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-118publ159/html/PLAW-118publ159.htm"

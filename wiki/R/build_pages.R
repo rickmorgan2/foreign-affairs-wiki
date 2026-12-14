@@ -98,9 +98,11 @@ stopifnot(
   "change by a law with no page needs its date and a public law number or Statutes at Large cite" =
     all(!is.na(changes$date[no_page]) & (!is.na(changes$law_no[no_page]) | !is.na(changes$stat[no_page]))),
   "change names a law that has a page; use its wiki id" = 
-    # the FY2017 and FY2026 defense authorizations (Pub. L. 114-328 and 119-60) have pages here only
-    # for one part each, the Global Magnitsky Act and the State Department authorization
-    !any(stats::na.omit(changes$law_no) %in% setdiff(c(statutes$public_law[statutes$layer != "provision"], acts$public_law), c("114-328", "119-60"))),
+    # some defense authorizations (FY2017, FY2022 to FY2026) have pages here only for one part
+    # each: the Global Magnitsky Act and the State Department authorizations they carried.
+    # Records for their other divisions keep `law`
+    !any(stats::na.omit(changes$law_no) %in% setdiff(c(statutes$public_law[statutes$layer != "provision"], acts$public_law),
+                                                     c("114-328", "117-81", "117-263", "118-31", "118-159", "119-60"))),
   "unknown action in changes.yml" = all(changes$action %in% names(change_actions)),
   "NDAA change without a fiscal year in ndaa_acts.yml" = all(changes$fy[is_ndaa] %in% acts$fy),
   "fiscal year or route on a change that is not an NDAA" = all(is.na(changes$fy[!is_ndaa]) & is.na(changes$route[!is_ndaa])),

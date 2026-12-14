@@ -50,7 +50,7 @@ Renamed the department the Department of State and its principal officer the Sec
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 16 statutes) and [Constitution and the Code](index.html?topic=foundations) (3 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 41 statutes) and [Constitution and the Code](index.html?topic=foundations) (3 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Constitution (foreign affairs)](constitution-foreign-affairs.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

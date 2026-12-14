@@ -44,7 +44,14 @@ Superseded. Repealed by the Foreign Service Act of 1980 (sec. 2205(1), 94 Stat. 
 
 ## Changes by later laws
 
-This is the main change, not every amendment.
+These are the main changes, not every amendment.
+
+::: {.change}
+[1975]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Relations Auth. (1975)](fraa-1975.qmd), sec. 404 ([89 Stat. 765](https://www.govinfo.gov/link/statute/89/765 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added part J of title VI, a statutory grievance procedure for Foreign Service officers, employees, and survivors, decided by a board.
+
+:::
 
 ::: {.change}
 [1980]{.change-year} [Superseded]{.change-action .action-superseded} by the [Foreign Service Act](fsa-1980.qmd), sec. 2205(1) ([94 Stat. 2159](https://www.govinfo.gov/link/statute/94/2159 "Enacted text on GovInfo, at the page where the section begins"))
@@ -64,10 +71,10 @@ Repealed most of the act as part of a general revision of the laws on the Foreig
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (16 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (41 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Rogers Act](rogers-act-1924.qmd).
-- **Built upon by.** [Foreign Service Act](fsa-1980.qmd).
+- **Built upon by.** [Foreign Service Act](fsa-1980.qmd), [Foreign Relations Auth. (1975)](fraa-1975.qmd).
 - **Era.** Building the postwar order ([timeline](../study/timeline.qmd)).
 
 ## Connections
@@ -76,6 +83,7 @@ Repealed most of the act as part of a general revision of the laws on the Foreig
 |---|---|---|
 | succeeds | [Rogers Act](rogers-act-1924.qmd){.subj} | Sec. 1131 repealed most of the Rogers Act in a general revision of the Foreign Service laws. |
 | succeeded by | [Foreign Service Act](fsa-1980.qmd){.subj} | Sec. 2205(1) repealed the 1946 act; the 1980 act took effect February 15, 1981. |
+| amended by | [Foreign Relations Auth. (1975)](fraa-1975.qmd){.subj} | Sec. 404 added the Foreign Service grievance procedure. |
 
 ## Knowledge graph
 
@@ -87,9 +95,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>State Department</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-triangle"></span>Repealed or superseded</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#cf811a" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#cf811a"/></svg>succeeds</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#cf811a" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#cf811a"/></svg>succeeds</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fsa-1946","label":"Foreign Service Act of 1946","color":"#b28324","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"fsa-1946.html","title":"<b>Foreign Service Act of 1946<\/b><br>1946 | Superseded | Framework statute"},{"id":"rogers-act-1924","label":"Rogers Act","color":"#b28324","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"rogers-act-1924.html","title":"<b>Rogers Act (Act of May 24, 1924, reorganizing the Foreign Service)<\/b><br>1924 | Superseded | Framework statute"},{"id":"fsa-1980","label":"Foreign Service Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fsa-1980.html","title":"<b>Foreign Service Act of 1980<\/b><br>1980 | In force | Framework statute"}],"edges":[{"from":"fsa-1946","to":"rogers-act-1924","arrows":"to","dashes":false,"color":"#cf811a","title":"Foreign Service Act of 1946 <b>succeeds<\/b> Rogers Act<br>Sec. 1131 repealed most of the Rogers Act in a general revision of the Foreign Service laws."},{"from":"fsa-1980","to":"fsa-1946","arrows":"to","dashes":false,"color":"#cf811a","title":"Foreign Service Act <b>succeeds<\/b> Foreign Service Act of 1946<br>Sec. 2205(1) repealed the 1946 act; the 1980 act took effect February 15, 1981."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fsa-1946","label":"Foreign Service Act of 1946","color":"#b28324","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"fsa-1946.html","title":"<b>Foreign Service Act of 1946<\/b><br>1946 | Superseded | Framework statute"},{"id":"rogers-act-1924","label":"Rogers Act","color":"#b28324","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"rogers-act-1924.html","title":"<b>Rogers Act (Act of May 24, 1924, reorganizing the Foreign Service)<\/b><br>1924 | Superseded | Framework statute"},{"id":"fsa-1980","label":"Foreign Service Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fsa-1980.html","title":"<b>Foreign Service Act of 1980<\/b><br>1980 | In force | Framework statute"},{"id":"fraa-1975","label":"Foreign Relations Auth. (1975)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-1975.html","title":"<b>Foreign Relations Authorization Act, Fiscal Year 1976<\/b><br>1975 | In force | Specific authorization"}],"edges":[{"from":"fsa-1946","to":"rogers-act-1924","arrows":"to","dashes":false,"color":"#cf811a","title":"Foreign Service Act of 1946 <b>succeeds<\/b> Rogers Act<br>Sec. 1131 repealed most of the Rogers Act in a general revision of the Foreign Service laws."},{"from":"fsa-1980","to":"fsa-1946","arrows":"to","dashes":false,"color":"#cf811a","title":"Foreign Service Act <b>succeeds<\/b> Foreign Service Act of 1946<br>Sec. 2205(1) repealed the 1946 act; the 1980 act took effect February 15, 1981."},{"from":"fraa-1975","to":"fsa-1946","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1975) <b>amends<\/b> Foreign Service Act of 1946<br>Sec. 404 added the Foreign Service grievance procedure."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

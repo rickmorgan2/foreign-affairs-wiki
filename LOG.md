@@ -6,7 +6,41 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Coverage batch 3: diplomatic security and oversight (uncommitted; D-008)
+### Coverage batch 4: State Department authorization acts, the full run since 1972 (uncommitted; D-008, D-003)
+
+**Task:** Add the authorization acts that shaped the Department's structure, beside `state-auth-2026`.
+
+**What changed**
+- New file `data/statutes/02d_authorization_acts.yml` with eight entries: `state-auth-1983`, `fraa-1985` (both shared with the national security wiki, same ids and facts), `fraa-1994`, `fraa-1999` (Nance-Donovan), `fraa-2002`, `state-authorities-2016`, `state-auth-2022` (Pub. L. 117-263, div. I), `state-auth-2023` (Pub. L. 118-31, div. F).
+- Twelve existing `law:` change records now use `by:` with these pages (three each for 103-236 and 107-228, one for 106-113, four for 117-263 div. I, one for 118-31 div. F); the 1994 Nuclear Proliferation Prevention Act record says it was title VIII. 8 new records (82 in all) and 24 new edges (85).
+- `R/build_pages.R`: the "change names a law that has a page" rule now also exempts Pub. L. 117-263 and 118-31, since only one division of each defense authorization has a page; records for their other divisions (Case-Zablocki sec. 5947, AECA sec. 1343) keep `law:`.
+- Who's who (State), the state-dept topic summary, About's counts, the shared-laws list, the coverage plan, and the inventory in `wiki/CLAUDE_README.md`.
+- Verified on December 14: the enacted text of Pub. L. 98-164 (97 Stat. 1017; secs. 101, 125, 601-604), 99-93 (99 Stat. 405; secs. 115, 116, 136, 150), and 103-236 (108 Stat. 382; secs. 161, 163, 301) on GovInfo; GovInfo's text of Pub. L. 106-113 (appendix G short title, contents, secs. 301 and 303), 107-228 (contents, secs. 214(d) and 302), 114-323 (contents, secs. 101 and 418), 117-263 div. I (contents, secs. 9107, 9303, 9502), and 118-31 div. F (short title, contents, secs. 6303 and 6405); short-title notes under 22 U.S.C. 2651.
+- Build: 48 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 4 study units, 85 edges, 211 source links (196 official). Check: 66 pages, 0 broken links; 12 phone pages, 0 problems.
+- Full run, on the owner's request: a second file `data/statutes/02e_authorization_run.yml` with 17 more acts (`fraa-1972`, `state-auth-1973`, `state-auth-1974`, `fraa-1975` to `fraa-1978`, `state-auth-1979`, `state-auth-1982`, `fraa-1987`, `fraa-1990`, `fraa-1991`, `fraa-1998`, `state-authorities-2006`, `state-authorities-2017`, `state-auth-2021`, `state-auth-2024`), each checked against its first page and the cited sections on GovInfo. Two more records converted to `by:` (95-426 sec. 124, 117-81 sec. 5317), 7 new records, 26 new edges; Pub. L. 117-81 and 118-159 added to the build's exception list.
+- Findings from the run: the 1972 act created the Deputy Secretary; the 1974 act first wrote chief of mission authority into law (Basic Authorities Act sec. 16); the 1977 act created the Assistant Secretary for Human Rights; the 1978 act the Under Secretary for Management; the 1998 act the Coordinator for Counterterrorism and caps of 6 and 24; the 2021 act, not the 2025 one, first wrote the Bureau of Consular Affairs into 2651a (sec. 5103). The terrorism report deadline is now October 31 (22 U.S.C. 2656f), not the March 31 enacted in 1987.
+- Final build: 65 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 4 study units, 110 edges, 250 source links (235 official). Check: 83 pages, 0 broken links; 12 phone pages, 0 problems. 89 change records.
+
+**Why / decisions**
+- Individual entries rather than a series entry, so each act's "Changes it made" list shows the structural changes it carried.
+- The two shared entries keep the national security wiki's ids, citations, and status; their summaries here are written about the Department's structure (D-003).
+- Cut before the build as unsupported by the texts read: that the 2022 act was the first comprehensive authorization in two decades, that the 2016 act was written after Benghazi or was the first authorities act in years, that the Nance-Donovan act's "best known" parts were the UN arrears conditions, and a claim that most later structural changes amend the 1994 text. Two edges first drafted as `succeeds` between authorization acts are `related`, since one act does not replace another.
+- The 1985 act's sec. 150(b) is described as written: it made the sec. 209 office a "Program Inspector General" limited to sec. 209(g), not a transition rule.
+
+**What failed**
+- Long regular-expression searches over the two defense authorization texts (2 to 3 MB on one line) timed out; a small R helper that slices around a fixed-string match was fast.
+
+**Open threads**
+- Commit and publish this batch.
+- The national security wiki's `state-auth-1983` and `fraa-1985` entries could note the structural provisions found here (Foreign Missions Amendments, sec. 150); optional, since their facts already agree.
+- Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
+- Study units 5 to 8; the build now lists 49 statutes in no unit, most of them authorization acts (a unit on the Department's legislative history, or reading lists, would place them).
+- `topics.yml` has `units: []` for every topic.
+- `state-auth-2026` (shared): its provision says secs. 5111-5162 wrote the consular affairs bureau into section 1; the bureau came in 2021 (Pub. L. 117-81, sec. 5103), and sec. 5119 rewrote it. Reword in both wikis.
+- `foreign-missions-1982` and `diplomatic-security-1986` are national security wiki candidates (D-003).
+- Batches 5 to 10 of the coverage plan; DoS Phase 1 plan; D-007.
+
+### Coverage batch 3: diplomatic security and oversight (committed in deca311, published in 473ceed; D-008)
 
 **Task:** Add the laws on the security of posts abroad and on oversight of the Department.
 
@@ -23,7 +57,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - Left out for lack of a primary source in hand: examples of particular review boards (Nairobi and Dar es Salaam, Benghazi) and the 2025 removals of inspectors general.
 
 **Open threads**
-- Commit and publish this batch.
 - Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
 - Study units 5 to 8; the build now lists 24 statutes in no unit.
 - `topics.yml` has `units: []` for every topic.

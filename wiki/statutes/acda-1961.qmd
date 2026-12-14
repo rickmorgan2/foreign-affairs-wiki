@@ -49,9 +49,9 @@ Abolished the U.S. Arms Control and Disarmament Agency, effective April 1, 1999,
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 16 statutes) and [Treaties and international agreements](index.html?topic=agreements) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 41 statutes) and [Treaties and international agreements](index.html?topic=agreements) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
-- **Built upon by.** [Foreign Affairs Reform Act](farra-1998.qmd).
+- **Built upon by.** [Foreign Affairs Reform Act](farra-1998.qmd), [Foreign Relations Auth. (1975)](fraa-1975.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** The Foreign Assistance Act era ([timeline](../study/timeline.qmd)).
 - **Who's involved.** [State Department](../whos-who.qmd#state).
@@ -61,6 +61,7 @@ Abolished the U.S. Arms Control and Disarmament Agency, effective April 1, 1999,
 | This statute | Other statute | Note |
 |---|---|---|
 | amended by | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | Sec. 1211 abolished the Arms Control and Disarmament Agency; sec. 1223 amended the act for the merger. |
+| amended by | [Foreign Relations Auth. (1975)](fraa-1975.qmd){.subj} | Secs. 141-149 amended the Arms Control and Disarmament Act. |
 
 ## Knowledge graph
 
@@ -74,7 +75,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"acda-1961","label":"Arms Control and Disarmament Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"acda-1961.html","title":"<b>Arms Control and Disarmament Act<\/b><br>1961 | In force | Framework statute"},{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"}],"edges":[{"from":"farra-1998","to":"acda-1961","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Affairs Reform Act <b>amends<\/b> Arms Control and Disarmament Act<br>Sec. 1211 abolished the Arms Control and Disarmament Agency; sec. 1223 amended the act for the merger."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"acda-1961","label":"Arms Control and Disarmament Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"acda-1961.html","title":"<b>Arms Control and Disarmament Act<\/b><br>1961 | In force | Framework statute"},{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"fraa-1975","label":"Foreign Relations Auth. (1975)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-1975.html","title":"<b>Foreign Relations Authorization Act, Fiscal Year 1976<\/b><br>1975 | In force | Specific authorization"}],"edges":[{"from":"farra-1998","to":"acda-1961","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Affairs Reform Act <b>amends<\/b> Arms Control and Disarmament Act<br>Sec. 1211 abolished the Arms Control and Disarmament Agency; sec. 1223 amended the act for the merger."},{"from":"fraa-1975","to":"acda-1961","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1975) <b>amends<\/b> Arms Control and Disarmament Act<br>Secs. 141-149 amended the Arms Control and Disarmament Act."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

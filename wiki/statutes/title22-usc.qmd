@@ -56,7 +56,9 @@ In force. It is not positive law, so the underlying acts control.
 | [Foreign Service Act](fsa-1980.qmd){.subj} | 1980 | 22 U.S.C. 3901 et seq. | In force |
 | [State Inspector General](state-inspector-general.qmd){.subj} | 1980 | 22 U.S.C. 3929 | In force |
 | [Foreign Missions Act](foreign-missions-1982.qmd){.subj} | 1982 | 22 U.S.C. 4301 et seq. | In force |
+| [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | 1983 | 50 U.S.C. 1546a; 22 U.S.C. 4411-4416 | In force |
 | [Diplomatic Security Act](diplomatic-security-1986.qmd){.subj} | 1986 | 22 U.S.C. 4801 et seq. | In force |
+| [Foreign Relations Auth. (1994)](fraa-1994.qmd){.subj} | 1994 | 22 U.S.C. 2651a | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1996 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |
 | [Secure Embassy Construction Act](secca-1999.qmd){.subj} | 1999 | 22 U.S.C. 4865 | In force |

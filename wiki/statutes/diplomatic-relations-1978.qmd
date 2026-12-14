@@ -40,12 +40,20 @@ In force.
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/254a?link-type=html) list every amendment.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/254a?link-type=html) list them all.
+
+::: {.change}
+[1983]{.change-year} [Amended]{.change-action .action-amended} by the [State Dept. Authorization (1983)](state-auth-1983.qmd), sec. 602 ([97 Stat. 1042](https://www.govinfo.gov/link/statute/97/1042 "Enacted text on GovInfo, at the page where the section begins"))
+
+Gave the Director of the Office of Foreign Missions, in place of the President, the setting of liability insurance requirements for missions and their members.
+
+:::
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 16 statutes) and [Treaties and international agreements](index.html?topic=agreements) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 41 statutes) and [Treaties and international agreements](index.html?topic=agreements) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
+- **Built upon by.** [State Dept. Authorization (1983)](state-auth-1983.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** The Foreign Assistance Act era ([timeline](../study/timeline.qmd)).
 
@@ -54,6 +62,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 | This statute | Other statute | Note |
 |---|---|---|
 | related to | [Foreign Missions Act](foreign-missions-1982.qmd){.subj} | One sets foreign diplomats' immunities; the other regulates their missions' operations on the basis of reciprocity. |
+| amended by | [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | Sec. 602 moved the setting of mission insurance requirements to the Office of Foreign Missions. |
 
 ## Knowledge graph
 
@@ -65,9 +74,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>State Department</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"diplomatic-relations-1978","label":"Diplomatic Relations Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"diplomatic-relations-1978.html","title":"<b>Diplomatic Relations Act<\/b><br>1978 | In force | Specific authorization"},{"id":"foreign-missions-1982","label":"Foreign Missions Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"foreign-missions-1982.html","title":"<b>Foreign Missions Act<\/b><br>1982 | In force | Specific authorization"}],"edges":[{"from":"foreign-missions-1982","to":"diplomatic-relations-1978","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Missions Act <b>related to<\/b> Diplomatic Relations Act<br>One sets foreign diplomats' immunities; the other regulates their missions' operations on the basis of reciprocity."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"diplomatic-relations-1978","label":"Diplomatic Relations Act","color":"#b28324","shape":"dot","size":24,"focal":true,"historic":false,"url":"diplomatic-relations-1978.html","title":"<b>Diplomatic Relations Act<\/b><br>1978 | In force | Specific authorization"},{"id":"foreign-missions-1982","label":"Foreign Missions Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"foreign-missions-1982.html","title":"<b>Foreign Missions Act<\/b><br>1982 | In force | Specific authorization"},{"id":"state-auth-1983","label":"State Dept. Authorization (1983)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-auth-1983.html","title":"<b>Department of State Authorization Act, Fiscal Years 1984 and 1985<\/b><br>1983 | In force | Specific authorization"}],"edges":[{"from":"foreign-missions-1982","to":"diplomatic-relations-1978","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Missions Act <b>related to<\/b> Diplomatic Relations Act<br>One sets foreign diplomats' immunities; the other regulates their missions' operations on the basis of reciprocity."},{"from":"state-auth-1983","to":"foreign-missions-1982","arrows":"to","dashes":false,"color":"#3363f2","title":"State Dept. Authorization (1983) <b>amends<\/b> Foreign Missions Act<br>Title VI, the Foreign Missions Amendments Act of 1983."},{"from":"state-auth-1983","to":"diplomatic-relations-1978","arrows":"to","dashes":false,"color":"#3363f2","title":"State Dept. Authorization (1983) <b>amends<\/b> Diplomatic Relations Act<br>Sec. 602 moved the setting of mission insurance requirements to the Office of Foreign Missions."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```
