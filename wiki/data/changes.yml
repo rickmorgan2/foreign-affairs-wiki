@@ -422,9 +422,7 @@
     the Department's senior officers and bureaus into law, and it requires notice to Congress before a
     bureau's jurisdiction changes or staff at certain posts are cut deeply.
 - statute: state-basic-1956
-  law: Foreign Missions Act
-  public_law: 97-241
-  date: '1982-08-24'
+  by: foreign-missions-1982
   section: '202'
   stat: 96 Stat. 282
   action: amended
@@ -610,3 +608,52 @@
   action: amended
   what: Repealed the separate minimum-tonnage rule for the Agriculture Department's export activities
     (46 U.S.C. 55314(a)) and a related subsection, leaving the general rule of sec. 55305.
+- statute: foreign-affairs-dept-1789
+  law: Act to provide for the safe-keeping of the Acts, Records and Seal of the United States
+  date: '1789-09-15'
+  section: '1'
+  stat: 1 Stat. 68
+  action: amended
+  what: Renamed the department the Department of State and its principal officer the Secretary of
+    State, and gave the Secretary the duty of receiving, publishing, and preserving the laws.
+- statute: rogers-act-1924
+  by: fsa-1946
+  section: '1131'
+  stat: 60 Stat. 1037
+  action: superseded
+  what: Repealed most of the act as part of a general revision of the laws on the Foreign Service,
+    which the 1946 act continued.
+- statute: passport-act-1926
+  law: Foreign Relations Authorization Act, Fiscal Year 1979
+  public_law: 95-426
+  date: '1978-10-07'
+  section: '124'
+  stat: 92 Stat. 971
+  action: amended
+  what: Barred restricting a passport for travel to any country, unless authorized by law, other than
+    one at war with the United States, one where armed hostilities are in progress, or one with
+    imminent danger to the public health or the physical safety of U.S. travellers.
+- statute: fsa-1946
+  by: fsa-1980
+  section: 2205(1)
+  stat: 94 Stat. 2159
+  action: superseded
+  what: Repealed the 1946 act as part of a general revision of the laws on the Foreign Service,
+    effective February 15, 1981.
+- statute: acda-1961
+  by: farra-1998
+  section: 1211 and 1223
+  stat: 112 Stat. 2681-767
+  action: amended
+  what: Abolished the U.S. Arms Control and Disarmament Agency, effective April 1, 1999, and amended
+    the act so that its functions run to the Secretary of State.
+- statute: foreign-missions-1982
+  law: Foreign Relations Authorization Act, Fiscal Years 1994 and 1995
+  public_law: 103-236
+  date: '1994-04-30'
+  section: 162(o)(2)
+  stat: 108 Stat. 409
+  action: amended
+  what: Rewrote sec. 203 (22 U.S.C. 4303), which had required an Office of Foreign Missions, so that
+    the Secretary carries out the act and may designate an office to do so, headed by a Director
+    with the rank of ambassador appointed by the President with Senate consent.

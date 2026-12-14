@@ -225,7 +225,7 @@ Each starts with a short plan for the owner's approval (`CLAUDE.md`).
 The aim is every law that shapes the structure, organization, operations, and staffing of the State Department and the other foreign affairs elements, plus the State-relevant food aid funded through the Farm Bill. Add entries batch by batch, each verified against primary text. Cites marked "verified" were checked at uscode.house.gov (source credits, through Pub. L. 119-120) on December 14, 2026; everything else is a lead to verify, not a fact. Laws marked "NS" also have an entry in the national security wiki (D-003).
 
 1. **Farm Bill food aid: done December 14, 2026** (`data/statutes/05b_food_aid.yml`): `mcgovern-dole-2002`, `food-for-progress-1985`, `emerson-trust-1980`, `food-aid-local-procurement-2008`, `section-416b-1949`, `cargo-preference-1954`, and a sec. 408 update to `food-for-peace-1954`. Farmer-to-Farmer (7 U.S.C. 1737) is Title V of the [[food-for-peace-1954]]. The Agricultural Trade Act of 1978 (7 U.S.C. 5601 and following; Pub. L. 95-501), for the Foreign Agricultural Service's attachés and offices abroad, moved to batch 7. Still open: whether to add a "Farm bill (series)" entry like the appropriations series.
-2. **The Department's organic and structural laws:** the Act of July 27, 1789 creating the Department of Foreign Affairs, renamed the Department of State that September; the Rogers Act of 1924; the Foreign Service Act of 1946 (superseded by the [[fsa-1980]]); the Foreign Service Buildings Act of 1926; the Passport Act of 1926; the Diplomatic Relations Act of 1978; the Foreign Missions Act of 1982 (NS candidate); the Arms Control and Disarmament Act of 1961 as amended (22 U.S.C. 2551 and following).
+2. **The Department's organic and structural laws: done December 14, 2026** (`data/statutes/02b_state_structure.yml`): `foreign-affairs-dept-1789` (with the September 1789 renaming as a change record), `rogers-act-1924`, `fsa-1946`, `foreign-service-buildings-1926`, `passport-act-1926`, `diplomatic-relations-1978`, `foreign-missions-1982` (NS candidate; Title II of the [[state-basic-1956]]), and `acda-1961`. Each checked against its enacted text in the Statutes at Large on GovInfo and the current Code at uscode.house.gov.
 3. **Security and oversight:** the Omnibus Diplomatic Security and Antiterrorism Act of 1986 (Diplomatic Security, Accountability Review Boards); the Secure Embassy Construction and Counterterrorism Act of 1999; the State Department Inspector General (Foreign Service Act sec. 209, 22 U.S.C. 3929, and the Inspector General Act).
 4. **Authorization acts:** the State Department authorization and Foreign Relations Authorization Acts as a series or individually, including FY1984-85 and FY1986-87 (NS: `state-auth-1983`, `fraa-1985`), FY1994-95, FY2000-01 (Nance-Donovan), FY2003, the Department of State Authorities Act, FY2017, and the authorization acts enacted in the FY2023 and FY2024 defense authorizations, beside the existing [[state-auth-2026]].
 5. **Public diplomacy, exchanges, and broadcasting:** the Smith-Mundt Act of 1948 and its 2012 modernization; the Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays); the United States International Broadcasting Act of 1994 (the U.S. Agency for Global Media); the Global Engagement Center provision (FY2017 NDAA, sec. 1287) and its end.
@@ -237,14 +237,22 @@ The aim is every law that shapes the structure, organization, operations, and st
 
 ## Current inventory
 
-28 statutes, 1 executive order, 46 edges, 13 Who's who entries, 64 change records (December 14, 2026).
+36 statutes, 1 executive order, 55 edges, 13 Who's who entries, 70 change records (December 14, 2026).
 
 | id | title | year | layer | status | topics |
 |---|---|---|---|---|---|
 | `constitution-foreign-affairs` | U.S. Constitution: Foreign Affairs, Treaty, and Spending Powers | 1788 | constitution | in-force | foundations, agreements, purse |
 | `title22-usc` | Title 22, U.S. Code: Foreign Relations and Intercourse | 1926 | code | in-force | foundations |
+| `foreign-affairs-dept-1789` | Act Establishing the Department of Foreign Affairs (1789) | 1789 | framework | in-force | state-dept, foundations |
+| `rogers-act-1924` | Rogers Act (Act of May 24, 1924, reorganizing the Foreign Service) | 1924 | framework | superseded | state-dept |
+| `foreign-service-buildings-1926` | Foreign Service Buildings Act, 1926 | 1926 | authorizing | in-force | state-dept |
+| `passport-act-1926` | Passport Act of 1926 (Act of July 3, 1926) | 1926 | authorizing | in-force | state-dept |
+| `fsa-1946` | Foreign Service Act of 1946 | 1946 | framework | superseded | state-dept |
 | `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force | state-dept |
+| `acda-1961` | Arms Control and Disarmament Act | 1961 | framework | in-force | state-dept, agreements |
+| `diplomatic-relations-1978` | Diplomatic Relations Act | 1978 | authorizing | in-force | state-dept, agreements |
 | `fsa-1980` | Foreign Service Act of 1980 | 1980 | framework | in-force | state-dept |
+| `foreign-missions-1982` | Foreign Missions Act | 1982 | authorizing | in-force | state-dept |
 | `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force | state-dept, development |
 | `state-auth-2026` | Department of State Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force | state-dept |
 | `sfops-approps-annual` | State, Foreign Operations, and Related Programs Appropriations Act (annual series) | 1961 | authorizing | in-force | purse, development, security-assistance |

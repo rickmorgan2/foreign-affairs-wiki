@@ -93,7 +93,7 @@
     Conducts diplomacy, runs U.S. embassies and consulates, and since 2025 manages most of the
     foreign assistance USAID used to run. Its organization and authorities are set by the State
     Department Basic Authorities Act and its staff by the Foreign Service Act.
-  statutes: [state-basic-1956, fsa-1980, farra-1998, state-auth-2026, human-rights-reports, mraa-1962, pepfar-2003, aeca-1976]
+  statutes: [foreign-affairs-dept-1789, state-basic-1956, fsa-1980, farra-1998, state-auth-2026, foreign-missions-1982, passport-act-1926, foreign-service-buildings-1926, acda-1961, human-rights-reports, mraa-1962, pepfar-2003, aeca-1976]
   source: {label: "GovInfo, 22 U.S.C. 2651a", url: "https://www.govinfo.gov/link/uscode/22/2651a?link-type=html"}
 
 - id: usaid

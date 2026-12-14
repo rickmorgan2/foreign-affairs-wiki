@@ -1,0 +1,311 @@
+# The State Department's organic and structural laws, from the 1789 act to the Foreign
+# Missions Act (coverage plan batch 2, D-008). Checked on December 14, 2026 against the
+# Statutes at Large on GovInfo (each act's enacted text, read with pdftotext) and the current
+# U.S. Code at uscode.house.gov (through Pub. L. 119-120). Schema in CLAUDE_README.md.
+
+- id: foreign-affairs-dept-1789
+  title: Act Establishing the Department of Foreign Affairs (1789)
+  short: Department of Foreign Affairs Act (1789)
+  year: 1789
+  enacted: "1789-07-27"
+  topics: [state-dept, foundations]
+  layer: framework
+  stat: "1 Stat. 28"
+  usc: "22 U.S.C. 2651, 2656"
+  usc_path: "22/2656"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force in restated form. Its operative words, with the September 1789 renaming, were
+    carried into the Revised Statutes of 1874 as sections 199 and 202, which are in force as
+    22 U.S.C. 2651 (the Department of State, with the Secretary of State at its head) and 22
+    U.S.C. 2656 (the Secretary's duties).
+  summary: >-
+    The First Congress's act creating an executive department of foreign affairs, the first
+    executive department created under the Constitution. Its head, the Secretary for the
+    Department of Foreign Affairs, was to perform the foreign affairs duties the President
+    assigned and to run the department as the President directed. A second act, of September
+    15, 1789, renamed it the Department of State and its head the Secretary of State, and gave
+    the Secretary domestic duties: receiving, publishing, and keeping the laws, and keeping
+    the seal of the United States.
+  provisions:
+    - "Sec. 1: an executive department of foreign affairs, whose principal officer performs the duties the President assigns relating to correspondence, commissions, or instructions to U.S. ministers and consuls, negotiations with foreign ministers, applications from foreign ministers and other foreigners, and other foreign affairs matters, and conducts the department's business as the President orders."
+    - "Sec. 2: a chief clerk, appointed by the Secretary, who takes custody of the department's records whenever the Secretary is removed from office by the President or the office is otherwise vacant."
+    - "Sec. 4: the new Secretary takes custody of the records of the office of foreign affairs that the Confederation Congress had set up."
+    - "Act of September 15, 1789, ch. 14, sec. 1 (1 Stat. 68): the department renamed the Department of State, and its principal officer the Secretary of State."
+  significance: >-
+    The Secretary's basic duties still come from sec. 1, in words little changed since 1789:
+    22 U.S.C. 2656 has the Secretary perform the foreign affairs duties the President assigns
+    and conduct the Department's business as the President directs. The phrase in sec. 2
+    about the Secretary's removal by the President came out of the First Congress's debate
+    over who may remove executive officers, which the Supreme Court relied on in Myers v.
+    United States (1926). The Department's modern organic statute, the [[state-basic-1956]],
+    builds on this one.
+  tags: [State Department, Secretary of State, organization, First Congress]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2656 (R.S. 202), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2656/"
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2651 (R.S. 199), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2651/"
+
+- id: rogers-act-1924
+  title: Rogers Act (Act of May 24, 1924, reorganizing the Foreign Service)
+  short: Rogers Act
+  year: 1924
+  enacted: "1924-05-24"
+  topics: [state-dept]
+  layer: framework
+  public_law: "68-135"
+  stat: "43 Stat. 140"
+  checked: "2026-12-14"
+  status: superseded
+  status_note: >-
+    Superseded. Sec. 1131 of the Foreign Service Act of 1946 repealed most of it as part of a
+    general revision of the Foreign Service laws (60 Stat. 1037). The Foreign Service it
+    created continues under the Foreign Service Act of 1980.
+  summary: >-
+    Merged the separate Diplomatic Service and Consular Service into one Foreign Service of
+    the United States, effective July 1, 1924. Its officers entered by examination and
+    probation, were commissioned to a class rather than to a post, could be assigned to
+    diplomatic or consular work, and were promoted on merit.
+    It has no short title; the Foreign Service Act of 1980 calls it 'commonly known as the Rogers Act'.
+  provisions:
+    - "Sec. 1: the Diplomatic and Consular Service to be known as the Foreign Service of the United States."
+    - "Sec. 2: 'Foreign Service officer' denotes permanent officers below the grade of minister, all subject to promotion on merit and assignable to the diplomatic or the consular branch at the President's discretion."
+    - "Sec. 5: appointment after examination and a period of probation; commission to a class, not to a post, with officers assigned and transferred by the President as the interests of the service require."
+    - "Sec. 18: a Foreign Service retirement and disability system, with retirement at 65 for officers with at least 15 years' service."
+    - "Sec. 22: the Second and Third Assistant Secretaries of State renamed Assistant Secretaries, an additional Assistant Secretary created, and the post of Director of the Consular Service abolished."
+  significance: >-
+    The [[fsa-1980]] still names it as the origin of the Foreign Service: its findings
+    describe the Service as 'established under the Act of May 24, 1924 (commonly known as
+    the Rogers Act) and continued by the Foreign Service Act of 1946' (22 U.S.C.
+    3901(a)(3)). Commission to a class rather than a post, entry by examination, and
+    promotion on merit begin here. The [[fsa-1946]] replaced it.
+  tags: [Foreign Service, personnel, merit system, consular service]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 3901 and notes (the Rogers Act and its repeal), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s3901/"
+
+- id: foreign-service-buildings-1926
+  title: Foreign Service Buildings Act, 1926
+  short: Foreign Service Buildings Act
+  year: 1926
+  enacted: "1926-05-07"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "69-186"
+  stat: "44 Stat. 403"
+  usc: "22 U.S.C. 292 et seq."
+  usc_path: "22/292"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended; sec. 1 was last amended in 2016 (Pub. L. 114-323, sec. 119). Sec. 1 (22 U.S.C.
+    292) now gives the authority to the Secretary of State directly, without the commission
+    the 1926 act set up.
+  summary: >-
+    The founding law of the U.S. government's property program abroad. It authorized the
+    Secretary of State to buy or build sites and buildings in foreign capitals and other
+    foreign cities for embassies, legations, and consulates, to consolidate the offices of
+    U.S. agencies in them, and to allot the space among those agencies. A Foreign Service
+    Buildings Commission of three Cabinet secretaries and the leaders of the two foreign
+    affairs committees approved the plans.
+  provisions:
+    - "Sec. 1 (22 U.S.C. 292): the Secretary may acquire by purchase or construction, within appropriations, sites and buildings abroad for the diplomatic and consular establishments, alter, repair, and furnish them, and consolidate agencies within them; the Secretary allots the space among the agencies of the government."
+    - "Sec. 2: a Foreign Service Buildings Commission of the Secretaries of State, the Treasury, and Commerce and the chairman and ranking minority member of the Senate Foreign Relations and House Foreign Affairs Committees, to approve plans for acquiring and building."
+    - "Sec. 4: a Foreign Service Building Fund, with up to $10 million authorized and no more than $2 million to be appropriated in any one year."
+    - "Sec. 6: where title cannot be acquired, a lease long enough to be practically equivalent to ownership."
+  significance: >-
+    Sec. 1 still makes the Secretary of State responsible for allotting space in U.S.
+    government buildings abroad among the agencies posted there (22 U.S.C. 292(a)), and the
+    [[fsa-1980]] gives the chief of mission authority over those agencies' staff.
+  tags: [embassies, overseas buildings, property, State Department]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 292, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s292/"
+
+- id: passport-act-1926
+  title: Passport Act of 1926 (Act of July 3, 1926)
+  short: Passport Act
+  year: 1926
+  enacted: "1926-07-03"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "69-493"
+  stat: "44 Stat. 887"
+  usc: "22 U.S.C. 211a"
+  usc_path: "22/211a"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended, most recently in December 2024 (Pub. L. 118-159, div. G, sec. 7506),
+    which added issuance through State Department electronic systems.
+  summary: >-
+    Gives the Secretary of State the power to grant and issue passports, and to have them
+    issued abroad by diplomatic and consular officers, under rules the President prescribes,
+    and bars anyone else from issuing them. Since 1978 it has limited the Secretary's power
+    to restrict a passport for travel to particular countries.
+  provisions:
+    - "Sec. 1 (22 U.S.C. 211a): the Secretary may grant, issue, and verify passports, and have them issued abroad by diplomatic and consular officers and other designated Department employees who are U.S. citizens, under rules the President prescribes; no other entity may grant, issue, or verify them."
+    - "Sec. 1 as amended in 1978: unless authorized by law, a passport may not be restricted for travel to any country other than one with which the United States is at war, where armed hostilities are in progress, or where there is imminent danger to the public health or the physical safety of U.S. travellers."
+    - "Executive Order 11295 (1966) sets out the President's rules for granting, issuing, and verifying passports."
+  significance: >-
+    It is the statute under which the Secretary of State issues passports. The Supreme
+    Court read it broadly in Zemel v. Rusk (1965), upholding the refusal to validate passports
+    for travel to Cuba, and in Haig v. Agee (1981), upholding the revocation of a former CIA
+    employee's passport on national security grounds. Passports are issued by the Bureau of
+    Consular Affairs, established in the [[state-basic-1956]] (22 U.S.C. 2651a(g)), a provision
+    the [[state-auth-2026]] rewrote in 2025 (sec. 5119).
+  tags: [passports, consular affairs, travel, Secretary of State]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 211a, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s211a/"
+
+- id: fsa-1946
+  title: Foreign Service Act of 1946
+  short: Foreign Service Act of 1946
+  year: 1946
+  enacted: "1946-08-13"
+  topics: [state-dept]
+  layer: framework
+  public_law: "79-724"
+  stat: "60 Stat. 999"
+  checked: "2026-12-14"
+  status: superseded
+  status_note: >-
+    Superseded. Repealed by the Foreign Service Act of 1980 (sec. 2205(1), 94 Stat. 2159),
+    which took effect on February 15, 1981.
+  summary: >-
+    An act 'to improve, strengthen, and expand the Foreign Service' and to consolidate and
+    revise the laws on its administration. It created the post of Director General of the
+    Foreign Service and a Board of the Foreign Service, set up the Foreign Service Institute
+    to train the government's foreign affairs staff, and wrote the up-or-out rule: officers
+    not promoted within the maximum time the Secretary set for their class were retired.
+  provisions:
+    - "Sec. 201: a Director General of the Foreign Service, appointed by the Secretary from among career ministers and class 1 officers, to administer the Service."
+    - "Sec. 211: a Board of the Foreign Service, chaired by the Assistant Secretary for administration and including representatives of the Departments of Agriculture, Commerce, and Labor, to recommend policies on the selection, assignment, rating, and promotion of officers."
+    - "Secs. 633 and 634: the Secretary sets the maximum time officers in classes 2 to 5 may stay in a class without promotion; an officer not promoted within it is retired."
+    - "Sec. 701: the Foreign Service Institute, to train officers and employees of the Service, the Department, and other agencies whose work requires training in foreign relations."
+    - "Sec. 1131: repealed most of the [[rogers-act-1924]] and other earlier Foreign Service laws."
+  significance: >-
+    The [[fsa-1980]] replaced it and kept much of its design. The Director General remains
+    (sec. 208, 22 U.S.C. 3928), now appointed by the President with Senate consent; the
+    Secretary must still operate the training institution 'originally established under
+    section 701 of the Foreign Service Act of 1946' (22 U.S.C. 4021); and the up-or-out
+    system carries forward in sec. 607 (22 U.S.C. 4007).
+  tags: [Foreign Service, personnel, Foreign Service Institute, up or out]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 4021 (the Foreign Service Institute), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s4021/"
+
+- id: acda-1961
+  title: Arms Control and Disarmament Act
+  short: Arms Control and Disarmament Act
+  year: 1961
+  enacted: "1961-09-26"
+  topics: [state-dept, agreements]
+  layer: framework
+  public_law: "87-297"
+  stat: "75 Stat. 631"
+  usc: "22 U.S.C. 2551 et seq."
+  usc_path: "22/2551"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. The agency it created was abolished on April 1, 1999, under the
+    Foreign Affairs Reform and Restructuring Act of 1998 (sec. 1211, 22 U.S.C. 6511), and the
+    act's functions now run to the Secretary of State.
+  summary: >-
+    Created the U.S. Arms Control and Disarmament Agency to prepare for and manage U.S.
+    arms control and disarmament negotiations, research, and public information. Since the
+    agency was merged into the State Department in 1999, the act gives those functions to the
+    Secretary of State.
+  provisions:
+    - "Sec. 21 (1961): established the United States Arms Control and Disarmament Agency."
+    - "Sec. 102 (22 U.S.C. 2551): under the direction of the President, the Secretary of State prepares for and manages U.S. participation in arms control, nonproliferation, and disarmament negotiations and implementation bodies, conducts and coordinates research for policy, directs U.S. participation in control systems, and disseminates public information."
+    - "Sec. 403 (22 U.S.C. 2593a): an annual report to Congress, due April 15, on arms control, nonproliferation, and disarmament policy and actions, prepared by the Secretary of State with the concurrence of the Director of Central Intelligence and in consultation with the Secretaries of Defense and Energy and the Chairman of the Joint Chiefs of Staff."
+  significance: >-
+    The merger was done by statute: the [[farra-1998]] abolished the agency (sec. 1211) and
+    amended this act (sec. 1223) so that its functions belong to the Secretary of State. The
+    same act's treatment of USAID is at the center of the argument over that agency's 2025
+    wind-down.
+  tags: [arms control, nonproliferation, disarmament, reorganization]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2551, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2551/"
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 6511 (abolition of the agency), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s6511/"
+
+- id: diplomatic-relations-1978
+  title: Diplomatic Relations Act
+  short: Diplomatic Relations Act
+  year: 1978
+  enacted: "1978-09-30"
+  topics: [state-dept, agreements]
+  layer: authorizing
+  public_law: "95-393"
+  stat: "92 Stat. 808"
+  usc: "22 U.S.C. 254a-254e"
+  usc_path: "22/254a"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force.
+  summary: >-
+    Made the Vienna Convention on Diplomatic Relations the U.S. law on diplomatic privileges
+    and immunities, repealing the older provisions of the Revised Statutes (secs. 4063 to
+    4066). It extends the Convention's protections to the missions of states that have not
+    ratified it, lets the President adjust treatment on the basis of reciprocity, requires
+    courts to dismiss suits against people entitled to immunity, and requires missions and
+    their members to carry liability insurance.
+  provisions:
+    - "Sec. 3 (22 U.S.C. 254b): members of the mission of a state that has not ratified the Vienna Convention, their families, and its diplomatic couriers enjoy the privileges and immunities the Convention specifies."
+    - "Sec. 4 (22 U.S.C. 254c): on the basis of reciprocity, the President may specify more or less favorable treatment than the Convention provides."
+    - "Sec. 5 (22 U.S.C. 254d): any action against a person entitled to immunity shall be dismissed."
+    - "Sec. 6 (22 U.S.C. 254e): missions, their members and families, and certain United Nations officials must carry liability insurance, under presidential regulations, for the operation of motor vehicles, vessels, and aircraft in the United States."
+    - "Sec. 7 (28 U.S.C. 1364): federal district courts hear direct suits against those insurers, which may not defend on the ground that the insured is immune."
+  significance: >-
+    A person injured by an immune diplomat cannot sue the diplomat, but can sue the
+    diplomat's insurer directly in federal court. The [[foreign-missions-1982]], passed four
+    years later, regulates foreign missions' operations in the United States on the basis of
+    reciprocity.
+  tags: [diplomatic immunity, Vienna Convention, foreign missions, reciprocity]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 254a, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s254a/"
+
+- id: foreign-missions-1982
+  title: Foreign Missions Act
+  short: Foreign Missions Act
+  year: 1982
+  enacted: "1982-08-24"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "97-241"
+  stat: "96 Stat. 282"
+  usc: "22 U.S.C. 4301 et seq."
+  usc_path: "22/4301"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. It is Title II of the State Department Basic Authorities Act of
+    1956, added by Title II of the Department of State Authorization Act, Fiscal Years 1982
+    and 1983 (Pub. L. 97-241), and took effect on October 1, 1982.
+  summary: >-
+    Gives the Secretary of State power to regulate the operations in the United States of
+    foreign missions and of missions to international organizations, with their treatment
+    set after considering how U.S. missions are treated in the sending country. The Secretary
+    may require a foreign mission to obtain benefits, from real property to public services,
+    through the Department and on terms the Secretary sets.
+  provisions:
+    - "Sec. 201 (22 U.S.C. 4301): findings that the operation of foreign missions in the United States, including the scope of their activities and the location and size of their facilities, is a proper subject of federal jurisdiction; their treatment is set after considering the treatment of U.S. missions in the sending country."
+    - "Sec. 203 (22 U.S.C. 4303): the Secretary assists federal, state, and local agencies on the benefits and immunities due foreign missions, and may designate an office to carry out the act; if one is established, the President may appoint its Director, with the rank of ambassador and with Senate consent, and of its two senior officials one should have served in the Foreign Service and the other in the intelligence community."
+    - "Sec. 204 (22 U.S.C. 4304): where reciprocity or U.S. interests call for it, the Secretary may require a mission to obtain benefits through the Department, or to meet set terms as a condition of contracts, real property, or other benefits, including paying surcharges or fees."
+  significance: >-
+    Together with the [[diplomatic-relations-1978]], it governs foreign diplomats in the
+    United States: that act sets their immunities, and this one lets the Secretary condition
+    their missions' everyday operations on the treatment U.S. diplomats receive abroad. It
+    sits inside the [[state-basic-1956]] as that act's Title II.
+  tags: [foreign missions, reciprocity, diplomatic immunity, Office of Foreign Missions]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 4303, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s4303/"

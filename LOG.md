@@ -6,7 +6,36 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Coverage batch 1: Farm Bill food aid (uncommitted; D-008)
+### Coverage batch 2: the Department's organic and structural laws (uncommitted; D-008)
+
+**Task:** Add the laws that created the State Department and the Foreign Service and that set its standing structural authorities.
+
+**What changed**
+- New file `data/statutes/02b_state_structure.yml` with eight entries: `foreign-affairs-dept-1789`, `rogers-act-1924` (superseded), `foreign-service-buildings-1926`, `passport-act-1926`, `fsa-1946` (superseded), `acda-1961`, `diplomatic-relations-1978`, `foreign-missions-1982`.
+- 6 new change records, and the existing `state-basic-1956` record for the Foreign Missions Act now points to its page (`by: foreign-missions-1982`) instead of naming Pub. L. 97-241: 70 records in all. 9 new edges (55), including `fsa-1980` succeeds `fsa-1946` succeeds `rogers-act-1924`, and `farra-1998` amends `acda-1961`.
+- Readable-text links for the six scanned laws still in force; six laws added to the State Department's Who's who entry; the state-dept topic summary; a link from `fsa-1980`'s up-or-out provision to `fsa-1946`; About's counts; the coverage plan and the inventory in `wiki/CLAUDE_README.md`.
+- Verified on December 14: each act's enacted text in the Statutes at Large on GovInfo (1 Stat. 28 and 68; 43 Stat. 140; 44 Stat. 403 and 887; 60 Stat. 999; 75 Stat. 631; 92 Stat. 808; 96 Stat. 273), read with pdftotext; the current text and source credits of 22 U.S.C. 211a, 254a, 292, 2551, 2593a, 2651, 2651a, 2656, 3901, 3928, 4021, 4301 to 4303, and 6511 at uscode.house.gov; the short titles of Pub. L. 95-426 and 103-236.
+- Build: 36 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 4 study units, 55 edges, 168 source links (153 official). Check: 54 pages, 0 broken links; 12 phone pages, 0 problems.
+
+**Why / decisions**
+- The 1789 act is marked in force: its words survive as Revised Statutes secs. 199 and 202, now 22 U.S.C. 2651 and 2656. The September 1789 renaming is a change record, not a separate entry.
+- The Foreign Missions Act is a separate entry although it is Title II of the Basic Authorities Act: it has its own short title, and a `part_of` edge ties it to `state-basic-1956`.
+- Cut before the build: that the Rogers Act is named for its House sponsor (it has no short title; the 1980 act calls it "commonly known as the Rogers Act"), a sentence that later embassy laws build on the 1926 buildings program, and "main statutory basis" for the Passport Act.
+- Corrected before the build: the Bureau of Consular Affairs was already in 22 U.S.C. 2651a(g); Pub. L. 119-60 sec. 5119 rewrote that subsection rather than creating the bureau.
+
+**What failed**
+- The first check stopped with "change names a law that has a page": the Foreign Missions Act's public law (97-241) matched an existing `law:` record. Pointing that record at the new page fixed it.
+
+**Open threads**
+- Commit and publish this batch.
+- Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
+- Study units 5 to 8; the build now lists twenty statutes in no unit, eight of them from this batch (they belong in unit 2 or a new unit on the Department's history).
+- `topics.yml` has `units: []` for every topic, though units 1 to 4 exist.
+- `state-auth-2026` (shared with the national security wiki) says secs. 5111-5162 wrote the consular affairs bureau into the Basic Authorities Act; the bureau was already there (2651a(g)), and sec. 5119 rewrote it. Reword in both wikis.
+- `foreign-missions-1982` is a national security wiki candidate (D-003).
+- Batches 3 to 10 of the coverage plan; DoS Phase 1 plan; D-007.
+
+### Coverage batch 1: Farm Bill food aid (committed in afeb6ae, published in feacf0f; D-008)
 
 **Task:** Add the State-relevant food aid that runs through the Farm Bill and agriculture law, beside the Food for Peace Act.
 
@@ -26,7 +55,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - GovInfo answers HTTP 200 for public law numbers it does not have; check that the page has an "An Act" title instead of trusting the status code.
 
 **Open threads**
-- Commit and publish this batch.
 - Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
 - Study unit 5 (global health and humanitarian aid) should take in the six new entries; the build lists twelve statutes in no unit.
 - Batches 2 to 10 of the coverage plan; DoS Phase 1 plan; study units 5 to 8.

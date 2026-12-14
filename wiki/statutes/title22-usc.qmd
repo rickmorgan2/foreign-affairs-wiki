@@ -41,14 +41,20 @@ In force. It is not positive law, so the underlying acts control.
 
 | Statute | Year | Citation | Status |
 |---|---|---|---|
+| [Department of Foreign Affairs Act (1789)](foreign-affairs-dept-1789.qmd){.subj} | 1789 | 22 U.S.C. 2651, 2656 | In force |
+| [Foreign Service Buildings Act](foreign-service-buildings-1926.qmd){.subj} | 1926 | 22 U.S.C. 292 et seq. | In force |
+| [Passport Act](passport-act-1926.qmd){.subj} | 1926 | 22 U.S.C. 211a | In force |
 | [UN Participation Act](unpa-1945.qmd){.subj} | 1945 | 22 U.S.C. 287-287e | In force |
 | [State Basic Authorities Act](state-basic-1956.qmd){.subj} | 1956 | 22 U.S.C. 2651a et seq. | In force |
+| [Arms Control and Disarmament Act](acda-1961.qmd){.subj} | 1961 | 22 U.S.C. 2551 et seq. | In force |
 | [Foreign Assistance Act](faa-1961.qmd){.subj} | 1961 | 22 U.S.C. 2151 et seq. | In force |
 | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | 1961 | NA | In force |
 | [Migration and Refugee Assistance Act](mraa-1962.qmd){.subj} | 1962 | 22 U.S.C. 2601 et seq. | In force |
 | [Human rights reports](human-rights-reports.qmd){.subj} | 1974 | 22 U.S.C. 2151n(d), 2304(b) | In force |
 | [Arms Export Control Act](aeca-1976.qmd){.subj} | 1976 | 22 U.S.C. 2751 et seq. | In force |
+| [Diplomatic Relations Act](diplomatic-relations-1978.qmd){.subj} | 1978 | 22 U.S.C. 254a-254e | In force |
 | [Foreign Service Act](fsa-1980.qmd){.subj} | 1980 | 22 U.S.C. 3901 et seq. | In force |
+| [Foreign Missions Act](foreign-missions-1982.qmd){.subj} | 1982 | 22 U.S.C. 4301 et seq. | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1996 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |
 | [PEPFAR Act](pepfar-2003.qmd){.subj} | 2003 | 22 U.S.C. 7601 et seq. | Partly expired |
@@ -59,7 +65,7 @@ In force. It is not positive law, so the underlying acts control.
 
 ## Where it sits
 
-- **Topic.** [Constitution and the Code](index.html?topic=foundations) (2 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Constitution and the Code](index.html?topic=foundations) (3 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Title 22 (Foreign Relations and Intercourse) is a compilation, not enacted law. ([How the layers work](../about.qmd#layers))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Civil War to the Second World War ([timeline](../study/timeline.qmd)).
