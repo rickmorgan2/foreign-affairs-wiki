@@ -226,7 +226,7 @@ The aim is every law that shapes the structure, organization, operations, and st
 
 1. **Farm Bill food aid: done December 14, 2026** (`data/statutes/05b_food_aid.yml`): `mcgovern-dole-2002`, `food-for-progress-1985`, `emerson-trust-1980`, `food-aid-local-procurement-2008`, `section-416b-1949`, `cargo-preference-1954`, and a sec. 408 update to `food-for-peace-1954`. Farmer-to-Farmer (7 U.S.C. 1737) is Title V of the [[food-for-peace-1954]]. The Agricultural Trade Act of 1978 (7 U.S.C. 5601 and following; Pub. L. 95-501), for the Foreign Agricultural Service's attachés and offices abroad, moved to batch 7. Still open: whether to add a "Farm bill (series)" entry like the appropriations series.
 2. **The Department's organic and structural laws: done December 14, 2026** (`data/statutes/02b_state_structure.yml`): `foreign-affairs-dept-1789` (with the September 1789 renaming as a change record), `rogers-act-1924`, `fsa-1946`, `foreign-service-buildings-1926`, `passport-act-1926`, `diplomatic-relations-1978`, `foreign-missions-1982` (NS candidate; Title II of the [[state-basic-1956]]), and `acda-1961`. Each checked against its enacted text in the Statutes at Large on GovInfo and the current Code at uscode.house.gov.
-3. **Security and oversight:** the Omnibus Diplomatic Security and Antiterrorism Act of 1986 (Diplomatic Security, Accountability Review Boards); the Secure Embassy Construction and Counterterrorism Act of 1999; the State Department Inspector General (Foreign Service Act sec. 209, 22 U.S.C. 3929, and the Inspector General Act).
+3. **Security and oversight: done December 14, 2026** (`data/statutes/02c_security_oversight.yml`): `diplomatic-security-1986` (Accountability Review Boards, renamed Security Review Committees in 2022), `secca-1999` (title VI of the Nance-Donovan act in Pub. L. 106-113; cited by its Statutes at Large page because an existing change record names that public law), `state-inspector-general` (Foreign Service Act sec. 209), and `ig-act-1978` (restated as 5 U.S.C. chapter 4 in 2022). The 2022 amendments (the Secure Embassy Construction and Counterterrorism Act of 2022 and the Diplomatic Support and Security Act of 2022, in Pub. L. 117-263, div. I) are change records.
 4. **Authorization acts:** the State Department authorization and Foreign Relations Authorization Acts as a series or individually, including FY1984-85 and FY1986-87 (NS: `state-auth-1983`, `fraa-1985`), FY1994-95, FY2000-01 (Nance-Donovan), FY2003, the Department of State Authorities Act, FY2017, and the authorization acts enacted in the FY2023 and FY2024 defense authorizations, beside the existing [[state-auth-2026]].
 5. **Public diplomacy, exchanges, and broadcasting:** the Smith-Mundt Act of 1948 and its 2012 modernization; the Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays); the United States International Broadcasting Act of 1994 (the U.S. Agency for Global Media); the Global Engagement Center provision (FY2017 NDAA, sec. 1287) and its end.
 6. **Offices created by subject-matter laws:** the International Religious Freedom Act of 1998; the Trafficking Victims Protection Act of 2000; the Global Anti-Semitism Review Act of 2004; the Global Health Security Act of 2022; the provisions creating the Bureau of Cyberspace and Digital Policy and the Office of Sanctions Coordination; other offices found in the Phase 6 search of the organization section (D-005).
@@ -237,7 +237,7 @@ The aim is every law that shapes the structure, organization, operations, and st
 
 ## Current inventory
 
-36 statutes, 1 executive order, 55 edges, 13 Who's who entries, 70 change records (December 14, 2026).
+40 statutes, 1 executive order, 61 edges, 13 Who's who entries, 74 change records (December 14, 2026).
 
 | id | title | year | layer | status | topics |
 |---|---|---|---|---|---|
@@ -251,9 +251,13 @@ The aim is every law that shapes the structure, organization, operations, and st
 | `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force | state-dept |
 | `acda-1961` | Arms Control and Disarmament Act | 1961 | framework | in-force | state-dept, agreements |
 | `diplomatic-relations-1978` | Diplomatic Relations Act | 1978 | authorizing | in-force | state-dept, agreements |
+| `ig-act-1978` | Inspector General Act of 1978 (now 5 U.S.C. chapter 4) | 1978 | framework | in-force | state-dept, development |
 | `fsa-1980` | Foreign Service Act of 1980 | 1980 | framework | in-force | state-dept |
+| `state-inspector-general` | Inspector General of the Department of State and the Foreign Service (Foreign Service Act sec. 209) | 1980 | provision | in-force | state-dept |
 | `foreign-missions-1982` | Foreign Missions Act | 1982 | authorizing | in-force | state-dept |
+| `diplomatic-security-1986` | Omnibus Diplomatic Security and Antiterrorism Act of 1986 | 1986 | framework | in-force | state-dept |
 | `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force | state-dept, development |
+| `secca-1999` | Secure Embassy Construction and Counterterrorism Act of 1999 | 1999 | authorizing | in-force | state-dept |
 | `state-auth-2026` | Department of State Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force | state-dept |
 | `sfops-approps-annual` | State, Foreign Operations, and Related Programs Appropriations Act (annual series) | 1961 | authorizing | in-force | purse, development, security-assistance |
 | `impoundment-1974` | Impoundment Control Act of 1974 | 1974 | framework | in-force | purse |

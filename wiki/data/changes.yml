@@ -657,3 +657,38 @@
   what: Rewrote sec. 203 (22 U.S.C. 4303), which had required an Office of Foreign Missions, so that
     the Secretary carries out the act and may designate an office to do so, headed by a Director
     with the rank of ambassador appointed by the President with Senate consent.
+- statute: diplomatic-security-1986
+  by: secca-1999
+  section: '608'
+  stat: 113 Stat. 1501A-458
+  action: amended
+  what: Rewrote sec. 301 (22 U.S.C. 4831), on when the Secretary convenes an Accountability Review
+    Board.
+- statute: diplomatic-security-1986
+  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+  public_law: 117-263
+  date: '2022-12-23'
+  section: 9302(d) of division I
+  stat: 136 Stat. 3884
+  action: amended
+  what: As the Diplomatic Support and Security Act of 2022, renamed Accountability Review Boards
+    Security Review Committees and rewrote when the Secretary must convene one.
+- statute: secca-1999
+  law: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+  public_law: 117-263
+  date: '2022-12-23'
+  section: 9301 of division I
+  stat: 136 Stat. 3879
+  action: amended
+  what: As the Secure Embassy Construction and Counterterrorism Act of 2022, limited the colocation
+    and setback rules to locations with certain minimum threat ratings, excluded Peace Corps staff
+    from colocation, let the Secretary waive colocation in the national interest after consulting
+    the other agencies, and widened emergency plans to a range of threats including complex attacks.
+- statute: ig-act-1978
+  law: Act to make revisions in title 5, United States Code, as necessary to keep the title current
+  public_law: 117-286
+  date: '2022-12-27'
+  section: 3(b) and 7
+  stat: 136 Stat. 4207
+  action: restated
+  what: Repealed the act and reenacted it as chapter 4 of title 5 (5 U.S.C. 401 and following).

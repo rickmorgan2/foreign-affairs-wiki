@@ -85,7 +85,7 @@ Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (12 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (16 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Built upon by.** [State Dept. Authorization (2026)](state-auth-2026.qmd), [Foreign Affairs Reform Act](farra-1998.qmd), [PEPFAR Act](pepfar-2003.qmd), [Foreign Missions Act](foreign-missions-1982.qmd).

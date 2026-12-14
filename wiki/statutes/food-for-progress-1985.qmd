@@ -52,7 +52,7 @@ Continued the authorities of the 2018 farm bill, and of the laws it amended, thr
 
 ## Where it sits
 
-- **Topics.** [Development assistance](index.html?topic=development) (lead topic, 11 statutes) and [Global health and humanitarian aid](index.html?topic=humanitarian) (9 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Development assistance](index.html?topic=development) (lead topic, 12 statutes) and [Global health and humanitarian aid](index.html?topic=humanitarian) (9 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Built upon by.** [Section 416(b) donations](section-416b-1949.qmd).
 - **Era.** Reform and the end of the Cold War ([timeline](../study/timeline.qmd)).

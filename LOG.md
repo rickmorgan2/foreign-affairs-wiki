@@ -6,7 +6,32 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Coverage batch 2: the Department's organic and structural laws (uncommitted; D-008)
+### Coverage batch 3: diplomatic security and oversight (uncommitted; D-008)
+
+**Task:** Add the laws on the security of posts abroad and on oversight of the Department.
+
+**What changed**
+- New file `data/statutes/02c_security_oversight.yml` with four entries: `diplomatic-security-1986`, `secca-1999`, `state-inspector-general` (a provision entry for Foreign Service Act sec. 209), and `ig-act-1978`.
+- 4 change records (74 in all), 6 edges (61), readable-text links for the 1986 act, SECCA, and the Inspector General Act, three entries added to the State Department's Who's who entry, the state-dept topic summary, and About's counts. Coverage plan and inventory in `wiki/CLAUDE_README.md` updated.
+- Verified on December 14: the enacted text of Pub. L. 99-399 (100 Stat. 853) and Pub. L. 95-452 (92 Stat. 1101) on GovInfo; GovInfo's text of Pub. L. 117-263 div. I (short title "Department of State Authorization Act of 2022"; secs. 9301 and 9302) and the title of Pub. L. 117-286; the current text, source credits, and amendment notes of 22 U.S.C. 3929, 4801, 4802, 4831, and 4865 and 5 U.S.C. 401, 402, and 403.
+- Findings worth knowing: Accountability Review Boards are now Security Review Committees (Pub. L. 117-263, sec. 9302(d)); SECCA's colocation and setback rules now apply only in locations with certain minimum threat ratings, and its waiver no longer needs the other agencies' agreement (sec. 9301(e)); the Inspector General Act was repealed and reenacted as 5 U.S.C. chapter 4 (Pub. L. 117-286, secs. 3(b) and 7).
+- Build: 40 statute pages, 1 executive order page, 0 case pages, 13 who's who entries, 4 study units, 61 edges, 186 source links (171 official). Check: 58 pages, 0 broken links; 12 phone pages, 0 problems.
+
+**Why / decisions**
+- `secca-1999` has no `public_law` field: an existing `unpa-1945` record names Pub. L. 106-113 by its law name, and the build forbids a `law:` record for a public law that has its own page. Its status note names the public law, and its enacted link goes to volume 113 of the Statutes at Large.
+- `ig-act-1978` stays "in force as restated", like `cargo-preference-1954`, since the system it set up is current law.
+- Left out for lack of a primary source in hand: examples of particular review boards (Nairobi and Dar es Salaam, Benghazi) and the 2025 removals of inspectors general.
+
+**Open threads**
+- Commit and publish this batch.
+- Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
+- Study units 5 to 8; the build now lists 24 statutes in no unit.
+- `topics.yml` has `units: []` for every topic.
+- `state-auth-2026` (shared): reword "wrote ... consular affairs" in both wikis (the bureau was already in 2651a(g); sec. 5119 rewrote it).
+- `foreign-missions-1982` and `diplomatic-security-1986` are national security wiki candidates (D-003).
+- Batches 4 to 10 of the coverage plan; DoS Phase 1 plan; D-007.
+
+### Coverage batch 2: the Department's organic and structural laws (committed in 68da8b9, published in a528efa; D-008)
 
 **Task:** Add the laws that created the State Department and the Foreign Service and that set its standing structural authorities.
 
@@ -27,7 +52,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - The first check stopped with "change names a law that has a page": the Foreign Missions Act's public law (97-241) matched an existing `law:` record. Pointing that record at the new page fixed it.
 
 **Open threads**
-- Commit and publish this batch.
 - Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.
 - Study units 5 to 8; the build now lists twenty statutes in no unit, eight of them from this batch (they belong in unit 2 or a new unit on the Department's history).
 - `topics.yml` has `units: []` for every topic, though units 1 to 4 exist.

@@ -100,7 +100,7 @@ Added a fund for helping foreign partners with cybersecurity, internet access, a
 
 ## Where it sits
 
-- **Topics.** [Development assistance](index.html?topic=development) (lead topic, 11 statutes), [Security assistance and arms transfers](index.html?topic=security-assistance) (4 statutes), and [Human rights and democracy](index.html?topic=human-rights) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Development assistance](index.html?topic=development) (lead topic, 12 statutes), [Security assistance and arms transfers](index.html?topic=security-assistance) (4 statutes), and [Human rights and democracy](index.html?topic=human-rights) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Built upon by.** [PEPFAR Act](pepfar-2003.qmd), [BUILD Act](build-act-2018.qmd), [Human rights reports](human-rights-reports.qmd).

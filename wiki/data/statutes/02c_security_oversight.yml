@@ -1,0 +1,166 @@
+# Diplomatic security and oversight of the State Department (coverage plan batch 3, D-008).
+# Checked on December 14, 2026 against the Statutes at Large on GovInfo (Pub. L. 95-452 and
+# 99-399, read with pdftotext), GovInfo's text of Pub. L. 117-263 (div. I, secs. 9301-9302) and
+# 117-286, and the current U.S. Code at uscode.house.gov (through Pub. L. 119-120). Schema in
+# CLAUDE_README.md.
+
+- id: diplomatic-security-1986
+  title: Omnibus Diplomatic Security and Antiterrorism Act of 1986
+  short: Diplomatic Security Act
+  year: 1986
+  enacted: "1986-08-27"
+  topics: [state-dept]
+  layer: framework
+  public_law: "99-399"
+  stat: "100 Stat. 853"
+  usc: "22 U.S.C. 4801 et seq."
+  usc_path: "22/4801"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. Its titles I to IV are the Diplomatic Security Act (22 U.S.C. 4801
+    and following). In 2022 the Diplomatic Support and Security Act (Pub. L. 117-263, div. I,
+    sec. 9302) renamed its Accountability Review Boards Security Review Committees and
+    rewrote when one must be convened.
+  summary: >-
+    Made the Secretary of State responsible for the security of U.S. diplomatic operations
+    abroad and of foreign diplomatic operations in the United States, and created the Bureau
+    of Diplomatic Security and, within it, the Diplomatic Security Service. It also requires
+    a formal review after serious security incidents at missions abroad. The act's other
+    titles dealt with terrorism more broadly, including compensation for victims of terrorism
+    and maritime security.
+  provisions:
+    - "Sec. 103 (22 U.S.C. 4802): the Secretary develops and carries out security policies and programs, including funding levels and standards, to protect U.S. government personnel on official duty abroad and their dependents (except personnel under a U.S. area military commander), to run security at all missions abroad and at Department facilities at home, and to protect foreign missions and officials in the United States as authorized by law."
+    - "Sec. 104: a Bureau of Diplomatic Security headed by an Assistant Secretary for Diplomatic Security, raising the number of Assistant Secretaries of State from 14 to 15."
+    - "Secs. 201-203: the Diplomatic Security Service within the bureau, headed by a Director the Secretary designates; its positions, including special agents, are filled under the [[fsa-1980]] and title 5."
+    - "Title III (22 U.S.C. 4831 and following): after a serious security incident involving loss of life, serious injury, or significant destruction of property at or related to a U.S. diplomatic mission abroad, or a serious breach of security involving foreign intelligence activities directed at a mission, the Secretary convenes a review body to report a full account of what happened. It was an Accountability Review Board, originally of five members, four appointed by the Secretary and one by the Director of Central Intelligence; since 2022 it is a Security Review Committee."
+  significance: >-
+    It is the statutory base of the Department's security organization. The line it draws
+    between the Secretary's security responsibility and an area military commander's matches
+    the line around chief of mission authority in the [[fsa-1980]] (sec. 207). The
+    [[secca-1999]] added construction and siting rules after the 1998 embassy bombings and
+    rewrote the review board provision.
+  tags: [diplomatic security, Bureau of Diplomatic Security, accountability review, terrorism]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 4802, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s4802/"
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 4831 and amendment notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s4831/"
+
+- id: secca-1999
+  title: Secure Embassy Construction and Counterterrorism Act of 1999
+  short: Secure Embassy Construction Act
+  year: 1999
+  enacted: "1999-11-29"
+  topics: [state-dept]
+  layer: authorizing
+  stat: "113 Stat. 1501A-451"
+  usc: "22 U.S.C. 4865"
+  usc_path: "22/4865"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. It is title VI of division A of the Admiral James W. Nance and Meg
+    Donovan Foreign Relations Authorization Act, Fiscal Years 2000 and 2001, enacted by
+    reference in Pub. L. 106-113 (div. B, sec. 1000(a)(7)). The Secure Embassy Construction
+    and Counterterrorism Act of 2022 (Pub. L. 117-263, div. I, sec. 9301) limited its siting
+    and setback rules to locations with certain minimum threat ratings and loosened the
+    waiver.
+  summary: >-
+    Congress's response to the bombings of the U.S. embassies in Nairobi and Dar es Salaam on
+    August 7, 1998, as the findings of its 2022 amendments describe it. It sets security
+    requirements for U.S. diplomatic facilities: each mission's emergency action plan must
+    address explosive attacks, and new facilities in higher-threat locations must put all
+    U.S. government personnel at the post on one site and meet a blast standard based on a
+    100-foot setback from the perimeter, unless the Secretary waives the rule.
+  provisions:
+    - "Sec. 606(a)(1) (22 U.S.C. 4865(a)(1)): each mission's Emergency Action Plan must address a range of threats, including large explosive attacks from vehicles and complex attacks, and be reviewed and updated every year."
+    - "Sec. 606(a)(2): in selecting a site for a new diplomatic facility in a location with certain minimum ratings on the Security Environment Threat List, the Secretary must locate all U.S. government personnel at the post on the site, except those under an area military commander, Peace Corps staff, and others the Secretary identifies. The Secretary may waive the rule in the national interest, consulting the agencies whose staff would be elsewhere."
+    - "Sec. 606(a)(3): each newly acquired facility in such a location must meet the blast performance standard for a building sited at least 100 feet from the perimeter, or an equivalent engineering standard."
+    - "Sec. 608: rewrote the review board provision of the [[diplomatic-security-1986]] (22 U.S.C. 4831)."
+  significance: >-
+    Its colocation and setback rules govern where and how embassies are built under the
+    [[foreign-service-buildings-1926|buildings program]]. In 2022 Congress found that between
+    1999 and 2022 the Department's 'risk calculus' had affected diplomats' access to local
+    populations, leaders, and places, and narrowed the rules to higher-threat locations.
+  tags: [embassy security, embassy construction, colocation, setback]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 4865 and amendment notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s4865/"
+    - label: "GovInfo, Pub. L. 117-263, div. I, sec. 9301 (Secure Embassy Construction and Counterterrorism Act of 2022)"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm"
+
+- id: state-inspector-general
+  title: Inspector General of the Department of State and the Foreign Service (Foreign Service Act sec. 209)
+  short: State Inspector General
+  year: 1980
+  enacted: "1980-10-17"
+  topics: [state-dept]
+  layer: provision
+  public_law: "96-465"
+  stat: "94 Stat. 2080"
+  usc: "22 U.S.C. 3929"
+  usc_path: "22/3929"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. The Inspector General also has the powers of an inspector general
+    under chapter 4 of title 5, the restated Inspector General Act, which lists the
+    Department of State among the establishments with an Office of Inspector General.
+  summary: >-
+    Creates the Inspector General of the Department of State and the Foreign Service,
+    appointed by the President with Senate consent, and requires the office to inspect and
+    audit every Foreign Service post and every bureau and operating unit of the Department at
+    least every five years.
+  provisions:
+    - "Sec. 209(a)(1): appointment without regard to political affiliation, from people qualified in accounting, auditing, financial analysis, law, management analysis, public administration, or investigations, or in the conduct of foreign affairs."
+    - "Sec. 209(a)(1): the Inspector General is under the Secretary's general supervision, but neither the Secretary nor any other officer may prevent an audit or investigation from being started, carried out, or completed, or a subpoena from being issued; the Secretary may not assign the office general program operating responsibilities."
+    - "Sec. 209(a)(1): inspection and audit of each Foreign Service post and each bureau and operating unit at least every 5 years."
+    - "Sec. 209(a)(2): the President may remove the Inspector General and must give both Houses of Congress the reasons."
+    - "Sec. 209(e)(1): the same authority as other inspectors general under 5 U.S.C. 406."
+  significance: >-
+    Beside the general law of inspectors general in the [[ig-act-1978]], it adds duties
+    specific to foreign affairs: periodic inspection of every post and bureau, and
+    qualifications that include experience in the conduct of foreign affairs. It is part of
+    the [[fsa-1980]].
+  tags: [inspector general, oversight, inspections, Foreign Service]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 3929, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s3929/"
+
+- id: ig-act-1978
+  title: Inspector General Act of 1978 (now 5 U.S.C. chapter 4)
+  short: Inspector General Act
+  year: 1978
+  enacted: "1978-10-12"
+  topics: [state-dept, development]
+  layer: framework
+  public_law: "95-452"
+  stat: "92 Stat. 1101"
+  usc: "5 U.S.C. 401 et seq."
+  usc_path: "5/401"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as restated. Pub. L. 117-286 (December 27, 2022) repealed the act and reenacted
+    it as chapter 4 of title 5, United States Code (5 U.S.C. 401 and following). The
+    Department of State and the Agency for International Development are among the
+    establishments it covers (5 U.S.C. 401(1)).
+  summary: >-
+    Set up independent Offices of Inspector General in executive departments and agencies to
+    conduct and supervise audits and investigations of their programs and operations. The
+    1978 act began with twelve departments and agencies; the list has since grown to include
+    the Department of State and the Agency for International Development.
+  provisions:
+    - "5 U.S.C. 402: an Office of Inspector General in each establishment listed in 5 U.S.C. 401(1)."
+    - "5 U.S.C. 403(b): the President may remove or transfer an inspector general, but must give both Houses of Congress the reasons in writing at least 30 days beforehand."
+    - "5 U.S.C. 403(d): each inspector general appoints an Assistant Inspector General for Auditing and an Assistant Inspector General for Investigations."
+  significance: >-
+    It is the general law of federal inspectors general. The [[state-inspector-general]]
+    works under both it and the Foreign Service Act.
+  tags: [inspector general, oversight, audits, investigations]
+  sources:
+    - label: "Office of the Law Revision Counsel, 5 U.S.C. 401 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t5/s401/"
+    - label: "Office of the Law Revision Counsel, 5 U.S.C. 403, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t5/s403/"

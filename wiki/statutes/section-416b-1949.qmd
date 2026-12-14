@@ -43,7 +43,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 
 ## Where it sits
 
-- **Topics.** [Global health and humanitarian aid](index.html?topic=humanitarian) (lead topic, 9 statutes) and [Development assistance](index.html?topic=development) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Global health and humanitarian aid](index.html?topic=humanitarian) (lead topic, 9 statutes) and [Development assistance](index.html?topic=development) (12 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often carried in an appropriations act or the Foreign Assistance Act itself: the Leahy laws, the human rights reports. Small in text, often decisive in practice. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Food for Peace Act](food-for-peace-1954.qmd), [Food for Progress](food-for-progress-1985.qmd).
 - **Era.** Building the postwar order ([timeline](../study/timeline.qmd)).
