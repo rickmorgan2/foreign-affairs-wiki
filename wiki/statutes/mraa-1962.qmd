@@ -27,13 +27,13 @@ Authorizes U.S. assistance to refugees and migrants abroad, run by the State Dep
 
 ## Why it matters
 
-It is the main authority for humanitarian aid to refugees overseas, separate from the resettlement of refugees in the United States, which immigration law governs. Its money comes from the [State-foreign operations act](sfops-approps-annual.qmd), and it was among the accounts cut by the [Rescissions Act of 2025](rescissions-2025.qmd).
+It is the main authority for humanitarian aid to refugees overseas, separate from the resettlement of refugees in the United States, which the Immigration and Nationality Act governs (sec. 412, 8 U.S.C. 1522). Its money comes from the [State-foreign operations act](sfops-approps-annual.qmd), and it was among the accounts cut by the [Rescissions Act of 2025](rescissions-2025.qmd).
 
 ## Current status
 
-In force. Its programs are funded through the Migration and Refugee Assistance account and the Emergency Refugee and Migration Assistance Fund in the annual State-foreign operations act. The Rescissions Act of 2025 cancelled part of the fiscal 2025 Migration and Refugee Assistance balance.
+In force. Its programs are funded in the annual State-foreign operations act. Since fiscal 2026 that act pays for them through the International Humanitarian Assistance account, which replaced the Migration and Refugee Assistance and International Disaster Assistance accounts, and through the United States Emergency Refugee and Migration Assistance Fund (Pub. L. 119-75, division F, title III). The Rescissions Act of 2025 cancelled part of the fiscal 2025 Migration and Refugee Assistance balance.
 
-[Last checked December 11, 2026.]{.checked}
+[Last checked December 14, 2026.]{.checked}
 
 ## Changes by later laws
 
@@ -52,7 +52,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 
 | This statute | Other statute | Note |
 |---|---|---|
-| funded through | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | The Migration and Refugee Assistance account and the Emergency Refugee and Migration Assistance Fund. |
+| funded through | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | The International Humanitarian Assistance account (Migration and Refugee Assistance before fiscal 2026) and the Emergency Refugee and Migration Assistance Fund. |
 
 ## Knowledge graph
 
@@ -66,7 +66,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#834400" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#834400"/></svg>funded through</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"mraa-1962","label":"Migration and Refugee Assistance Act","color":"#c54864","shape":"dot","size":24,"focal":true,"historic":false,"url":"mraa-1962.html","title":"<b>Migration and Refugee Assistance Act of 1962<\/b><br>1962 | In force | Specific authorization"},{"id":"sfops-approps-annual","label":"State-foreign ops appropriations","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sfops-approps-annual.html","title":"<b>State, Foreign Operations, and Related Programs Appropriations Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"mraa-1962","to":"sfops-approps-annual","arrows":"to","dashes":false,"color":"#834400","title":"Migration and Refugee Assistance Act <b>funded through<\/b> State-foreign ops appropriations<br>The Migration and Refugee Assistance account and the Emergency Refugee and Migration Assistance Fund."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"mraa-1962","label":"Migration and Refugee Assistance Act","color":"#c54864","shape":"dot","size":24,"focal":true,"historic":false,"url":"mraa-1962.html","title":"<b>Migration and Refugee Assistance Act of 1962<\/b><br>1962 | In force | Specific authorization"},{"id":"sfops-approps-annual","label":"State-foreign ops appropriations","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sfops-approps-annual.html","title":"<b>State, Foreign Operations, and Related Programs Appropriations Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"mraa-1962","to":"sfops-approps-annual","arrows":"to","dashes":false,"color":"#834400","title":"Migration and Refugee Assistance Act <b>funded through<\/b> State-foreign ops appropriations<br>The International Humanitarian Assistance account (Migration and Refugee Assistance before fiscal 2026) and the Emergency Refugee and Migration Assistance Fund."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```
@@ -75,6 +75,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
+- Official government source: [GovInfo, Pub. L. 119-75 (Division F, title III: International Humanitarian Assistance)](https://www.govinfo.gov/link/plaw/119/public/75)
 
 Tags: refugees, migration, humanitarian assistance, UNHCR
 
