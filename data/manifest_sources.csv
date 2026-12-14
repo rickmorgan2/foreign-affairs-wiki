@@ -6,11 +6,20 @@ build-act-2018,22 U.S.C. 9601 et seq.,https://www.govinfo.gov/link/uscode/22/960
 build-act-2018,Pub. L. 115-254,https://www.govinfo.gov/link/plaw/115/public/254,"Enacted text (GovInfo, official)",TRUE
 build-act-2018,"Office of the Law Revision Counsel, 22 U.S.C. 9624 (Termination), current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t22/s9624/,Official government source,TRUE
 build-act-2018,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-115publ254/html/PLAW-115publ254.htm#:~:text=Page%20132%20STAT.%203485,Readable text,TRUE
+cargo-preference-1954,"46 U.S.C. 55305, 55314",https://www.govinfo.gov/link/uscode/46/55305?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+cargo-preference-1954,68 Stat. 832,https://www.govinfo.gov/link/statute/68/832,"Enacted text (GovInfo, official)",TRUE
+cargo-preference-1954,"Office of the Law Revision Counsel, 46 U.S.C. 55305, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t46/s55305/,Official government source,TRUE
+cargo-preference-1954,"Office of the Law Revision Counsel, 46 U.S.C. 55314, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t46/s55314/,Official government source,TRUE
+cargo-preference-1954,46 U.S.C. 55305 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t46/s55305/,Readable text,TRUE
 case-zablocki-1972,1 U.S.C. 112b,https://www.govinfo.gov/link/uscode/1/112b?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 case-zablocki-1972,86 Stat. 619,https://www.govinfo.gov/link/statute/86/619,"Enacted text (GovInfo, official)",TRUE
 constitution-foreign-affairs,"Constitution Annotated (Congress.gov), Article I, Section 8: powers of Congress",https://constitution.congress.gov/browse/article-1/section-8/,Official government source,TRUE
 constitution-foreign-affairs,"Constitution Annotated (Congress.gov), Article II, Section 2: treaties and appointments",https://constitution.congress.gov/browse/article-2/section-2/,Official government source,TRUE
 constitution-foreign-affairs,National Archives,https://www.archives.gov/founding-docs/constitution-transcript,Readable text,TRUE
+emerson-trust-1980,7 U.S.C. 1736f-1,https://www.govinfo.gov/link/uscode/7/1736f-1?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+emerson-trust-1980,94 Stat. 2578,https://www.govinfo.gov/link/statute/94/2578,"Enacted text (GovInfo, official)",TRUE
+emerson-trust-1980,"Office of the Law Revision Counsel, 7 U.S.C. 1736f-1 and notes, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1736f-1/,Official government source,TRUE
+emerson-trust-1980,7 U.S.C. 1736f-1 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t7/s1736f-1/,Readable text,TRUE
 eo-14169,"Federal Register, Executive Order 14169 (January 30, 2025)",https://www.federalregister.gov/documents/2025/01/30/2025-02091/reevaluating-and-realigning-united-states-foreign-aid,Official government source,TRUE
 eo-14169,90 Fed. Reg. 8619,https://www.govinfo.gov/link/fr/90/8619,"Order as issued (GovInfo, official)",TRUE
 eo-14169,"SCOTUSblog, Department of State v. AIDS Vaccine Advocacy Coalition (March 2025 case file)",https://www.scotusblog.com/cases/case-files/department-of-state-v-aids-vaccine-advocacy-coalition,Secondary or status source,FALSE
@@ -22,11 +31,19 @@ farra-1998,22 U.S.C. 6501 et seq.,https://www.govinfo.gov/link/uscode/22/6501?li
 farra-1998,Pub. L. 105-277,https://www.govinfo.gov/link/plaw/105/public/277,"Enacted text (GovInfo, official)",TRUE
 farra-1998,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-105publ277/html/PLAW-105publ277.htm#:~:text=Page%20112%20STAT.%202681%2D761,Readable text,TRUE
 farra-1998,"Foreign Policy, Little Clarity on Legality of Trump's Foreign Aid Shutdown One Year After (February 2026)",https://foreignpolicy.com/2026/02/23/trump-foreign-aid-usaid-lawsuits-legal/,Secondary or status source,FALSE
+food-aid-local-procurement-2008,7 U.S.C. 1726c,https://www.govinfo.gov/link/uscode/7/1726c?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+food-aid-local-procurement-2008,Pub. L. 110-246,https://www.govinfo.gov/link/plaw/110/public/246,"Enacted text (GovInfo, official)",TRUE
+food-aid-local-procurement-2008,"Office of the Law Revision Counsel, 7 U.S.C. 1726c, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1726c/,Official government source,TRUE
+food-aid-local-procurement-2008,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-110publ246/html/PLAW-110publ246.htm#:~:text=Page%20122%20STAT.%201840,Readable text,TRUE
 food-for-peace-1954,7 U.S.C. 1691 et seq.,https://www.govinfo.gov/link/uscode/7/1691?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 food-for-peace-1954,68 Stat. 454,https://www.govinfo.gov/link/statute/68/454,"Enacted text (GovInfo, official)",TRUE
 food-for-peace-1954,7 U.S.C. ch. 41 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title7/html/USCODE-2024-title7-chap41.htm,Readable text,TRUE
 food-for-peace-1954,"CRS IF13162, U.S. International Food Assistance: A Primer (June 2026)",https://www.everycrsreport.com/files/2026-06-25_IF13162_c1545572a5a4879fdbbeb6f7f54acaf12b68d396.html,Secondary or status source,FALSE
 food-for-peace-1954,"Devex, After USAID, Food for Peace enters a new and uncertain chapter",https://www.devex.com/news/after-usaid-food-for-peace-enters-a-new-and-uncertain-chapter-111720,Secondary or status source,FALSE
+food-for-progress-1985,7 U.S.C. 1736o,https://www.govinfo.gov/link/uscode/7/1736o?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+food-for-progress-1985,99 Stat. 1472,https://www.govinfo.gov/link/statute/99/1472,"Enacted text (GovInfo, official)",TRUE
+food-for-progress-1985,"Office of the Law Revision Counsel, 7 U.S.C. 1736o, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1736o/,Official government source,TRUE
+food-for-progress-1985,7 U.S.C. 1736o (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t7/s1736o/,Readable text,TRUE
 fsa-1980,22 U.S.C. 3901 et seq.,https://www.govinfo.gov/link/uscode/22/3901?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 fsa-1980,94 Stat. 2071,https://www.govinfo.gov/link/statute/94/2071,"Enacted text (GovInfo, official)",TRUE
 fsa-1980,"GovInfo, as amended (PDF)",https://www.govinfo.gov/content/pkg/COMPS-1077/pdf/COMPS-1077.pdf,Readable text,TRUE
@@ -47,6 +64,10 @@ impoundment-1974,"GAO WatchBlog, 'What Is a Pocket Rescission and Is It Legal?'"
 impoundment-1974,2 U.S.C. ch. 17B (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap17B.htm,Readable text,TRUE
 impoundment-1974,"The Hill, GAO reasserts pocket rescissions' illegality (September 2026)",https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful/,Secondary or status source,FALSE
 leahy-laws,22 U.S.C. 2378d; 10 U.S.C. 362,https://www.govinfo.gov/link/uscode/22/2378d?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+mcgovern-dole-2002,7 U.S.C. 1736o-1,https://www.govinfo.gov/link/uscode/7/1736o-1?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+mcgovern-dole-2002,Pub. L. 107-171,https://www.govinfo.gov/link/plaw/107/public/171,"Enacted text (GovInfo, official)",TRUE
+mcgovern-dole-2002,"Office of the Law Revision Counsel, 7 U.S.C. 1736o-1, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1736o-1/,Official government source,TRUE
+mcgovern-dole-2002,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-107publ171/html/PLAW-107publ171.htm#:~:text=Page%20116%20STAT.%20295,Readable text,TRUE
 millennium-challenge-2003,22 U.S.C. 7701 et seq.,https://www.govinfo.gov/link/uscode/22/7701?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
 millennium-challenge-2003,Pub. L. 108-199,https://www.govinfo.gov/link/plaw/108/public/199,"Enacted text (GovInfo, official)",TRUE
 millennium-challenge-2003,"CRS IF12850, Millennium Challenge Corporation (updated September 2026)",https://www.congress.gov/crs-product/IF12850,Official government source,TRUE
@@ -63,6 +84,10 @@ pepfar-2003,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-108publ25/
 pepfar-2003,"KFF, An Update on PEPFAR Reauthorization",https://www.kff.org/global-health-policy/an-update-on-pepfar-reauthorization/,Secondary or status source,FALSE
 rescissions-2025,Pub. L. 119-28,https://www.govinfo.gov/link/plaw/119/public/28,"Enacted text (GovInfo, official)",TRUE
 rescissions-2025,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-119publ28/html/PLAW-119publ28.htm#:~:text=Page%20139%20STAT.%20467,Readable text,TRUE
+section-416b-1949,7 U.S.C. 1431(b),https://www.govinfo.gov/link/uscode/7/1431?link-type=html,"Current U.S. Code (GovInfo, official)",TRUE
+section-416b-1949,63 Stat. 1058,https://www.govinfo.gov/link/statute/63/1058,"Enacted text (GovInfo, official)",TRUE
+section-416b-1949,"Office of the Law Revision Counsel, 7 U.S.C. 1431, current through Pub. L. 119-120",https://uscode.house.gov/us/usc/119-120/t7/s1431/,Official government source,TRUE
+section-416b-1949,7 U.S.C. 1431 (Law Revision Counsel),https://uscode.house.gov/us/usc/119-120/t7/s1431/,Readable text,TRUE
 sfops-approps-annual,Pub. L. 119-75,https://www.govinfo.gov/link/plaw/119/public/75,"Enacted text (GovInfo, official)",TRUE
 sfops-approps-annual,"GovInfo, Pub. L. 119-75 (Division F is the FY2026 act)",https://www.govinfo.gov/link/plaw/119/public/75,Official government source,TRUE
 sfops-approps-annual,"GovInfo, Pub. L. 87-329 (Foreign Assistance and Related Agencies Appropriation Act, 1962), 75 Stat. 717",https://www.govinfo.gov/link/statute/75/717,Official government source,TRUE
