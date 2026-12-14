@@ -48,7 +48,7 @@ Amended sec. 1287 on the Global Engagement Center.
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (53 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often carried in an appropriations act or the Foreign Assistance Act itself: the Leahy laws, the human rights reports. Small in text, often decisive in practice. ([How the layers work](../about.qmd#layers))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Global health and the post-9/11 surge ([timeline](../study/timeline.qmd)).

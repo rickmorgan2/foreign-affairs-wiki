@@ -49,7 +49,7 @@ Added section 10, which requires the President to seek repayment from the United
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 46 statutes) and [International organizations](index.html?topic=multilateral) (2 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 53 statutes) and [International organizations](index.html?topic=multilateral) (2 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [UN Participation Act](unpa-1945.qmd).
 - **Built upon by.** [Secure Embassy Construction Act](secca-1999.qmd).

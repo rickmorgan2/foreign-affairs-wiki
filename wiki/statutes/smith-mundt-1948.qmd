@@ -77,7 +77,7 @@ As the Smith-Mundt Modernization Act of 2012, rewrote sec. 501 so the State Depa
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (53 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Built upon by.** [Fulbright-Hays Act](fulbright-hays-1961.qmd), [Foreign Relations Auth. (1972)](fraa-1972.qmd), [Foreign Relations Auth. (1985)](fraa-1985.qmd), [Foreign Affairs Reform Act](farra-1998.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -65,12 +65,19 @@ In force. It is not positive law, so the underlying acts control.
 | [International Broadcasting Act](intl-broadcasting-1994.qmd){.subj} | 1994 | 22 U.S.C. 6201 et seq. | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1996 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |
+| [International Religious Freedom Act](irfa-1998.qmd){.subj} | 1998 | 22 U.S.C. 6401 et seq. | In force |
 | [Secure Embassy Construction Act](secca-1999.qmd){.subj} | 1999 | 22 U.S.C. 4865 | In force |
+| [Trafficking Victims Protection Act](tvpa-2000.qmd){.subj} | 2000 | 22 U.S.C. 7101 et seq. | In force |
+| [Tibetan Policy Act](tibetan-policy-2002.qmd){.subj} | 2002 | 22 U.S.C. 6901 note | In force |
 | [PEPFAR Act](pepfar-2003.qmd){.subj} | 2003 | 22 U.S.C. 7601 et seq. | Partly expired |
+| [Global Anti-Semitism Review Act](gasra-2004.qmd){.subj} | 2004 | 22 U.S.C. 2731 | In force |
 | [Millennium Challenge Act](millennium-challenge-2003.qmd){.subj} | 2004 | 22 U.S.C. 7701 et seq. | In force |
+| [North Korean Human Rights Act](nkhra-2004.qmd){.subj} | 2004 | 22 U.S.C. 7801 et seq. | In force |
 | [Global Engagement Center](gec-2016.qmd){.subj} | 2016 | 22 U.S.C. 2656 note | Lapsed |
 | [Global Magnitsky Act](glomag-2016.qmd){.subj} | 2016 | 22 U.S.C. 10101 et seq. | In force |
 | [BUILD Act](build-act-2018.qmd){.subj} | 2018 | 22 U.S.C. 9601 et seq. | In force |
+| [Office of Sanctions Coordination](sanctions-coordination-2020.qmd){.subj} | 2020 | 22 U.S.C. 2651a(l) | In force |
+| [Levinson Hostage Act](levinson-hostage-2020.qmd){.subj} | 2020 | 22 U.S.C. 1741 et seq. | In force |
 | [State Dept. Authorization (2026)](state-auth-2026.qmd){.subj} | 2025 | 22 U.S.C. 2651a | In force |
 
 ## Where it sits

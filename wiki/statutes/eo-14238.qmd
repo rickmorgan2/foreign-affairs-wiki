@@ -43,7 +43,7 @@ In force; it has not been revoked. Check current status.
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (53 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or that changed how one is used. ([How the layers work](../about.qmd#layers))
 - **Era.** Reorganization and great-power rivalry ([timeline](../study/timeline.qmd)).
 - **Who's involved.** [USAGM](../whos-who.qmd#usagm).

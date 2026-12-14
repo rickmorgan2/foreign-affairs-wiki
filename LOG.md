@@ -6,7 +6,33 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Coverage batch 5: public diplomacy, exchanges, and broadcasting (uncommitted; D-008, D-003)
+### Coverage batch 6: offices created by subject-matter laws (uncommitted; D-008, D-005)
+
+**Task:** Add the laws that created named State Department offices and envoys, which the organization section will cite as establishing statutes.
+
+**What changed**
+- New file `data/statutes/02g_statutory_offices.yml`: `irfa-1998`, `tvpa-2000`, `gasra-2004`, `nkhra-2004`, `tibetan-policy-2002` (provision of `fraa-2002`), `sanctions-coordination-2020` (provision of Pub. L. 116-260), `levinson-hostage-2020`.
+- 8 change records (106 in all), including the life of the Coordinator for International Communications and Information Policy (created in 1983 by `state-auth-1983` sec. 124, office language struck in 1994 by `fraa-1994` sec. 162(k)); 11 edges (131); the State Department's Who's who entry, the human-rights topic summary, About's counts, the watch list (USCIRF), the coverage plan, and the inventory.
+- `wiki/CLAUDE_README.md`, organization section, Tier 2: corrected. The plan named the Coordinator for International Communications and Information Policy (22 U.S.C. 2707) as a statutory office; its office language was repealed in 1994, so it is now Tier 4 unless another statute turns up. The batch 6 laws are listed there as Tier 2 examples.
+- Verified on December 14: first pages of Pub. L. 105-292, 106-386, 108-332, and 108-333 on GovInfo; GovInfo's text of Pub. L. 107-228 (secs. 611 and 621) and 116-260 (div. FF, sec. 361 and the Levinson short title); the current text and source credits of 22 U.S.C. 1741, 1741a to 1741c, 2651a(l), 2707, 2731, 6401, 6411, 6412, 6431, 6436, 6901 notes, 7101, 7103, 7107, and 7817.
+- Findings: the U.S. Commission on International Religious Freedom was set to end December 11, 2026 (Pub. L. 119-103, div. B, sec. 2016), the same deadline as Food for Peace sec. 408; the Office of Sanctions Coordination is permanent, but its direct-hire authority ended December 31, 2024.
+- Build: 76 statute pages, 2 executive order pages, 0 case pages, 14 who's who entries, 4 study units, 131 edges, 300 source links (285 official). Check: 95 pages, 0 broken links; 12 phone pages, 0 problems.
+
+**Why / decisions**
+- The Global Health Security Act of 2022 was left out of this batch: it sets lead-agency roles for pandemic response but creates no State office. It belongs with global health.
+- Section numbers not confirmed in the text read (IRFA sec. 102, Levinson sec. 302) were left off; the Code citation stands alone.
+
+**Open threads**
+- Commit and publish this batch.
+- Organization section Phase 1: plan drafted for the owner's approval (the owner asked on December 14 that the complete breakdown of the Department stay in the plan; it does, as D-005).
+- Recheck the farm bill food aid entries, `irfa-1998` (USCIRF), and `sfops-approps-annual` when the December stopgap is published.
+- The national security wiki's `smith-mundt-1948` could take the Fulbright-Hays sec. 111 record; `fraa-1972` there could note the Deputy Secretary (sec. 103).
+- `state-auth-2026` (shared): reword "wrote ... consular affairs" in both wikis (the bureau came in 2021, sec. 5103).
+- Study units 5 to 8; the build lists more than 60 statutes in no unit.
+- `topics.yml` has `units: []` for every topic.
+- Batches 7 to 10 of the coverage plan; D-007.
+
+### Coverage batch 5: public diplomacy, exchanges, and broadcasting (committed in 0c17327, published in c6c2af7; D-008, D-003)
 
 **Task:** Add the laws behind the State Department's public diplomacy and exchanges and U.S. international broadcasting.
 
@@ -23,7 +49,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - Corrected before the build: 22 U.S.C. 2452 still names the Director of the U.S. Information Agency (whose functions passed to State), not the President; a Global Engagement Center "Coordinator" and the Bureau of Educational and Cultural Affairs were cut as not read in the text. About's count was first written as 70 and fixed to 69.
 
 **Open threads**
-- Commit and publish this batch.
 - The national security wiki's `smith-mundt-1948` could take the Fulbright-Hays sec. 111 record added here (D-003); `fraa-1972` there could note the Deputy Secretary (sec. 103).
 - `state-auth-2026` (shared): reword "wrote ... consular affairs" in both wikis (the bureau came in 2021, sec. 5103).
 - Recheck the farm bill food aid entries and `sfops-approps-annual` when the December stopgap is published.

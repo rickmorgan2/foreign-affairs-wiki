@@ -86,7 +86,7 @@ Amended sec. 304 (22 U.S.C. 6203) when the U.S. Information Agency was abolished
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 46 statutes) and [Development assistance](index.html?topic=development) (12 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 53 statutes) and [Development assistance](index.html?topic=development) (12 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd), [Foreign Service Act](fsa-1980.qmd), [Arms Control and Disarmament Act](acda-1961.qmd), [Smith-Mundt Act](smith-mundt-1948.qmd), [International Broadcasting Act](intl-broadcasting-1994.qmd).
 - **Built upon by.** [Foreign Relations Auth. (1998)](fraa-1998.qmd).

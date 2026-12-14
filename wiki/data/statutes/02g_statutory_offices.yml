@@ -1,0 +1,229 @@
+# State Department offices and envoys created by subject-matter laws (coverage plan batch 6,
+# D-008). Each entry is the law that created a named office; the organization section (D-005)
+# will cite these as the units' establishing statutes. Checked on December 14, 2026 against the
+# Statutes at Large on GovInfo (first pages read with pdftotext), GovInfo's text of Pub. L.
+# 107-228 and 116-260, and the current U.S. Code at uscode.house.gov (through Pub. L.
+# 119-120). Schema in CLAUDE_README.md.
+
+- id: irfa-1998
+  title: International Religious Freedom Act of 1998
+  short: International Religious Freedom Act
+  year: 1998
+  enacted: "1998-10-27"
+  topics: [human-rights, state-dept]
+  layer: authorizing
+  public_law: "105-292"
+  stat: "112 Stat. 2787"
+  usc: "22 U.S.C. 6401 et seq."
+  usc_path: "22/6401"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. The U.S. Commission on International Religious Freedom it created was to
+    terminate on December 11, 2026 (22 U.S.C. 6436), a date set by the fall 2026 continuing
+    resolution (Pub. L. 119-103, div. B, sec. 2016); Congress has extended the commission
+    repeatedly since 2011. Check current status.
+  summary: >-
+    Created the State Department's Office on International Religious Freedom, headed by an
+    Ambassador at Large, an independent U.S. Commission on International Religious Freedom,
+    and a special adviser on the subject at the National Security Council. It requires an
+    annual report on religious freedom in every country and authorizes U.S. actions in
+    response to violations.
+  provisions:
+    - "Sec. 101 (22 U.S.C. 6411): an Office on International Religious Freedom within the Department of State, headed by the Ambassador at Large for International Religious Freedom."
+    - "22 U.S.C. 6412: the Ambassador at Large helps prepare the religious freedom portions of the [[human-rights-reports]], and the Secretary transmits an Annual Report on International Religious Freedom each May 1."
+    - "Title II (22 U.S.C. 6431-6436): the U.S. Commission on International Religious Freedom, with the Ambassador at Large as a nonvoting member and nine other members, three appointed by the President and the others by congressional leaders, set to terminate on a date Congress keeps extending."
+  significance: >-
+    It has the elements that recur in the office-creating laws in this group: a named
+    office, a head with ambassadorial rank, a mandatory annual report, and here also an
+    outside commission. The Frank R. Wolf International Religious Freedom Act of 2016 (Pub.
+    L. 114-281) amended it.
+  tags: [religious freedom, human rights, Ambassador at Large, USCIRF]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 6411, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s6411/"
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 6436 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s6436/"
+
+- id: tvpa-2000
+  title: Trafficking Victims Protection Act of 2000
+  short: Trafficking Victims Protection Act
+  year: 2000
+  enacted: "2000-10-28"
+  topics: [human-rights, state-dept]
+  layer: authorizing
+  public_law: "106-386"
+  stat: "114 Stat. 1466"
+  usc: "22 U.S.C. 7101 et seq."
+  usc_path: "22/7101"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as amended by later reauthorizations.
+  summary: >-
+    Division A of the Victims of Trafficking and Violence Protection Act of 2000. It set
+    minimum standards for governments' efforts against human trafficking, required an annual
+    report rating every country against them, made it U.S. policy to withhold some assistance
+    from governments that fall short, and created the State Department's trafficking office.
+  provisions:
+    - "Sec. 105 (22 U.S.C. 7103): an Interagency Task Force to Monitor and Combat Trafficking, established by the President, and an Office to Monitor and Combat Trafficking in the Department, headed by a Director with the rank of Ambassador-at-Large appointed with Senate consent."
+    - "22 U.S.C. 7107(b): an annual report by June 30 on the anti-trafficking efforts of the United States and foreign governments measured against the act's minimum standards."
+    - "22 U.S.C. 7107(a): U.S. policy not to provide nonhumanitarian, nontrade-related foreign assistance to a government that neither meets the minimum standards nor makes significant efforts to do so."
+    - "Amended the human rights report provisions of the [[faa-1961]] (22 U.S.C. 2151n and 2304) to cover trafficking."
+  significance: >-
+    The annual trafficking report and the assistance policy tied to it are the act's main
+    levers; the report is a companion to the [[human-rights-reports]].
+  tags: [human trafficking, human rights, TIP report, Ambassador-at-Large]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 7103, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s7103/"
+
+- id: gasra-2004
+  title: Global Anti-Semitism Review Act of 2004
+  short: Global Anti-Semitism Review Act
+  year: 2004
+  enacted: "2004-10-16"
+  topics: [human-rights, state-dept]
+  layer: authorizing
+  public_law: "108-332"
+  stat: "118 Stat. 1282"
+  usc: "22 U.S.C. 2731"
+  usc_path: "22/2731"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended by the Special Envoy to Monitor and Combat Anti-Semitism Act (Pub. L.
+    116-326, 2021).
+  summary: >-
+    An act 'to require a report on acts of anti-Semitism around the world.' It added sec. 59
+    to the [[state-basic-1956]], creating an Office to Monitor and Combat anti-Semitism in the
+    Department, headed by a Special Envoy.
+  provisions:
+    - "Sec. 5 (sec. 59 of the Basic Authorities Act, 22 U.S.C. 2731(a)(1)): the Secretary establishes within the Department an Office to Monitor and Combat anti-Semitism."
+    - "22 U.S.C. 2731(a)(2): the Office is headed by the Special Envoy for Monitoring and Combating anti-Semitism, appointed by the President with Senate consent since 2021, who reports directly to the Secretary."
+  significance: >-
+    The 2021 amendment shows Congress raising an office's standing by statute: the Special
+    Envoy became a Senate-confirmed official reporting directly to the Secretary.
+  tags: [anti-Semitism, human rights, Special Envoy, reports]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2731 and notes, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2731/"
+
+- id: nkhra-2004
+  title: North Korean Human Rights Act of 2004
+  short: North Korean Human Rights Act
+  year: 2004
+  enacted: "2004-10-18"
+  topics: [human-rights, state-dept]
+  layer: authorizing
+  public_law: "108-333"
+  stat: "118 Stat. 1287"
+  usc: "22 U.S.C. 7801 et seq."
+  usc_path: "22/7801"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as amended, including in 2008, 2012, and 2018.
+  summary: >-
+    An act to promote human rights and freedom in North Korea. Among its provisions is a
+    Special Envoy for North Korean human rights issues in the State Department.
+  provisions:
+    - "Sec. 107 (22 U.S.C. 7817(a)): the President appoints, with Senate consent, a Special Envoy for North Korean human rights issues within the Department, a person of recognized distinction in human rights with the rank of ambassador."
+  significance: >-
+    The Special Envoy is one of the country-specific envoys that exist by statute rather
+    than by the Secretary's choice.
+  tags: [North Korea, human rights, Special Envoy]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 7817, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s7817/"
+
+- id: tibetan-policy-2002
+  title: Tibetan Policy Act of 2002 (Foreign Relations Authorization Act, Fiscal Year 2003, secs. 611-621)
+  short: Tibetan Policy Act
+  year: 2002
+  enacted: "2002-09-30"
+  topics: [human-rights, state-dept]
+  layer: provision
+  public_law: "107-228"
+  stat: "116 Stat. 1396"
+  usc: "22 U.S.C. 6901 note"
+  usc_path: "22/6901"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as amended.
+  summary: >-
+    Secs. 611-621 of the [[fraa-2002]], stating U.S. policy toward Tibet. It placed a
+    United States Special Coordinator for Tibetan Issues in the Department.
+  provisions:
+    - "Sec. 621: a United States Special Coordinator for Tibetan Issues within the Department; the Secretary consults the chairmen and ranking members of the appropriate committees before designating one."
+    - "Sec. 621(c)(1): the Special Coordinator is to promote substantive dialogue without preconditions between the Government of the People's Republic of China and the Dalai Lama, his or her representatives, or democratically elected leaders of the Tibetan community."
+  significance: >-
+    The Special Coordinator is designated by the Secretary after consulting Congress, not
+    confirmed by the Senate: a lighter statutory form than an ambassador-rank office.
+  tags: [Tibet, China, human rights, Special Coordinator]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 6901 notes (Tibetan Policy Act of 2002), current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s6901/"
+
+- id: sanctions-coordination-2020
+  title: Office of Sanctions Coordination (Consolidated Appropriations Act, 2021, div. FF, sec. 361)
+  short: Office of Sanctions Coordination
+  year: 2020
+  enacted: "2020-12-27"
+  topics: [sanctions, state-dept]
+  layer: provision
+  public_law: "116-260"
+  stat: "134 Stat. 3131"
+  usc: "22 U.S.C. 2651a(l)"
+  usc_path: "22/2651a"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force. The office's direct-hire authority ended on December 31, 2024 (22 U.S.C.
+    2651a(l)(4)(B)); the office itself has no end date.
+  summary: >-
+    Added to section 1 of the [[state-basic-1956]] an Office of Sanctions Coordination in the
+    Department, headed by an official with the rank of ambassador who is appointed with Senate
+    consent and reports directly to the Secretary.
+  provisions:
+    - "22 U.S.C. 2651a(l)(2): the head has the rank and status of ambassador, is appointed by the President with Senate consent, and reports directly to the Secretary."
+    - "22 U.S.C. 2651a(l)(3): the head exercises the sanctions authorities delegated to the Secretary, advises the Secretary on sanctions policy, leads U.S. diplomatic engagement on sanctions, coordinates with allies, and represents the Department in interagency sanctions discussions."
+    - "22 U.S.C. 2651a(l)(4): a direct-hire authority, which ended on December 31, 2024."
+  significance: >-
+    It coordinates the Department's part in sanctions programs under laws such as the
+    [[ieepa-1977]] and the [[glomag-2016]], exercising the sanctions authorities delegated to
+    the Secretary.
+  tags: [sanctions, State Department, ambassador, coordination]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 2651a, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s2651a/"
+
+- id: levinson-hostage-2020
+  title: Robert Levinson Hostage Recovery and Hostage-Taking Accountability Act
+  short: Levinson Hostage Act
+  year: 2020
+  enacted: "2020-12-27"
+  topics: [state-dept]
+  layer: authorizing
+  public_law: "116-260"
+  stat: "134 Stat. 3091"
+  usc: "22 U.S.C. 1741 et seq."
+  usc_path: "22/1741"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as amended (Pub. L. 117-263, div. I, sec. 9103).
+  summary: >-
+    Subtitle A of title III of division FF of the Consolidated Appropriations Act, 2021. It
+    put the government's hostage recovery structure into law: a State Department review of
+    wrongful detentions, a Senate-confirmed Special Presidential Envoy for Hostage Affairs, an
+    interagency Hostage Recovery Fusion Cell, and a Hostage Response Group at the National
+    Security Council.
+  provisions:
+    - "22 U.S.C. 1741: the Secretary reviews cases of U.S. nationals detained abroad to determine whether there is credible information that they are detained unlawfully or wrongfully, and notifies Congress of such determinations."
+    - "Sec. 303 (22 U.S.C. 1741a): a Special Presidential Envoy for Hostage Affairs, appointed by the President with Senate consent, who reports to the Secretary of State."
+    - "22 U.S.C. 1741b-1741c: an interagency Hostage Recovery Fusion Cell, and a Hostage Response Group chaired by a member of the National Security Council or its Deputies Committee."
+  significance: >-
+    It is an example of a statutory envoy placed in the Department but working within an
+    interagency process coordinated at the National Security Council.
+  tags: [hostages, wrongful detention, Special Envoy, interagency]
+  sources:
+    - label: "Office of the Law Revision Counsel, 22 U.S.C. 1741a, current through Pub. L. 119-120"
+      url: "https://uscode.house.gov/us/usc/119-120/t22/s1741a/"

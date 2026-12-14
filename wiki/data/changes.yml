@@ -837,3 +837,62 @@
   stat: 132 Stat. 2076
   action: amended
   what: Amended sec. 1287 on the Global Engagement Center.
+- statute: state-basic-1956
+  by: state-auth-1983
+  section: '124'
+  stat: 97 Stat. 1025
+  action: amended
+  what: Added sec. 35 (22 U.S.C. 2707), which established an Office of the Coordinator for International
+    Communications and Information Policy, headed by a coordinator with the rank of ambassador.
+- statute: state-basic-1956
+  by: fraa-1994
+  section: 162(k)
+  stat: 108 Stat. 408
+  action: amended
+  what: Struck the office language of sec. 35 (22 U.S.C. 2707), leaving the Secretary responsible for
+    foreign policy on international communications and information policy.
+- statute: state-basic-1956
+  by: gasra-2004
+  section: '5'
+  stat: 118 Stat. 1284
+  action: amended
+  what: Added sec. 59 (22 U.S.C. 2731), the Office to Monitor and Combat anti-Semitism.
+- statute: gasra-2004
+  law: Special Envoy to Monitor and Combat Anti-Semitism Act
+  public_law: 116-326
+  date: '2021-01-13'
+  section: '3'
+  stat: 134 Stat. 5095
+  action: amended
+  what: Made the Special Envoy a presidential appointee with Senate consent who reports directly to the
+    Secretary.
+- statute: state-basic-1956
+  by: sanctions-coordination-2020
+  section: 361(a)
+  stat: 134 Stat. 3131
+  action: amended
+  what: Added the Office of Sanctions Coordination to section 1 (now 22 U.S.C. 2651a(l)).
+- statute: sanctions-coordination-2020
+  by: state-auth-2022
+  section: '9107'
+  stat: 136 Stat. 3859
+  action: extended
+  what: Extended the office's direct-hire authority to December 31, 2024.
+- statute: irfa-1998
+  law: Frank R. Wolf International Religious Freedom Act
+  public_law: 114-281
+  date: '2016-12-16'
+  section: 101(a)
+  stat: 130 Stat. 1428
+  action: amended
+  what: Amended the provisions on the Office on International Religious Freedom and the Ambassador at
+    Large (22 U.S.C. 6411).
+- statute: irfa-1998
+  law: Continuing Appropriations and Extensions Act, 2027
+  public_law: 119-103
+  date: '2026-09-02'
+  section: 2016 of division B
+  stat: 140 Stat. 1002
+  action: extended
+  what: Extended the U.S. Commission on International Religious Freedom from September 30, 2026 to December
+    11, 2026 (22 U.S.C. 6436).

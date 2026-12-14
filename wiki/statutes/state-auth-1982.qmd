@@ -46,7 +46,7 @@ Added sec. 207(c), making promotion of U.S. goods and services for export a prin
 
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (53 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [Foreign Service Act](fsa-1980.qmd).
 - **Built upon by.** [Foreign Missions Act](foreign-missions-1982.qmd).

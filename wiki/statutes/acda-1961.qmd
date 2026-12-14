@@ -49,7 +49,7 @@ Abolished the U.S. Arms Control and Disarmament Agency, effective April 1, 1999,
 
 ## Where it sits
 
-- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 46 statutes) and [Treaties and international agreements](index.html?topic=agreements) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The State Department and the Foreign Service](index.html?topic=state-dept) (lead topic, 53 statutes) and [Treaties and international agreements](index.html?topic=agreements) (4 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the Foreign Assistance Act, the State Department Basic Authorities Act, the Foreign Service Act, the Arms Export Control Act, and IEEPA. ([How the layers work](../about.qmd#layers))
 - **Built upon by.** [Foreign Affairs Reform Act](farra-1998.qmd), [Foreign Relations Auth. (1975)](fraa-1975.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

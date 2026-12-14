@@ -92,7 +92,7 @@ Reached aid whose final users are not known in advance. The State Department mus
 
 ## Where it sits
 
-- **Topics.** [Human rights and democracy](index.html?topic=human-rights) (lead topic, 5 statutes) and [Security assistance and arms transfers](index.html?topic=security-assistance) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Human rights and democracy](index.html?topic=human-rights) (lead topic, 10 statutes) and [Security assistance and arms transfers](index.html?topic=security-assistance) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often carried in an appropriations act or the Foreign Assistance Act itself: the Leahy laws, the human rights reports. Small in text, often decisive in practice. ([How the layers work](../about.qmd#layers))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Reform and the end of the Cold War ([timeline](../study/timeline.qmd)).

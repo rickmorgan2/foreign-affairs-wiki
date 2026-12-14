@@ -50,7 +50,7 @@ Repealed Sec. 1265, the act's six-year sunset, making the sanctions program perm
 
 ## Where it sits
 
-- **Topics.** [Sanctions and economic tools](index.html?topic=sanctions) (lead topic, 3 statutes) and [Human rights and democracy](index.html?topic=human-rights) (5 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Sanctions and economic tools](index.html?topic=sanctions) (lead topic, 4 statutes) and [Human rights and democracy](index.html?topic=human-rights) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [IEEPA](ieepa-1977.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

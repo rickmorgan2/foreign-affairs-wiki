@@ -79,9 +79,16 @@ Let passports be issued abroad by diplomatic and consular officers and other des
 
 :::
 
+::: {.change data-statute="state-basic-1956"}
+[1994]{.change-year} [Amended]{.change-action .action-amended} [State Basic Authorities Act](state-basic-1956.qmd), by sec. 162(k) ([108 Stat. 408](https://www.govinfo.gov/link/statute/108/408 "Enacted text on GovInfo, at the page where the section begins"))
+
+Struck the office language of sec. 35 (22 U.S.C. 2707), leaving the Secretary responsible for foreign policy on international communications and information policy.
+
+:::
+
 ## Where it sits
 
-- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (46 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The State Department and the Foreign Service](index.html?topic=state-dept) (53 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular program, country, or problem, usually working through a framework statute: PEPFAR, the Millennium Challenge Act, Food for Peace, a sanctions act through IEEPA, and the annual State Department authorization and appropriations acts. ([How the layers work](../about.qmd#layers))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd), [Foreign Service Act](fsa-1980.qmd), [Foreign Missions Act](foreign-missions-1982.qmd), [Arms Export Control Act](aeca-1976.qmd), [Passport Act](passport-act-1926.qmd).
 - **Built upon by.** [International Broadcasting Act](intl-broadcasting-1994.qmd).
