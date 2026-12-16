@@ -42,7 +42,7 @@ In force. Its authorization of appropriations covers fiscal years 2019 through 2
 This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/7/1726c?link-type=html) list them all.
 
 ::: {.change}
-[2025]{.change-year} [Extended]{.change-action .action-extended} by the Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026 (Pub. L. 119-37), sec. 5002 of division E ([139 Stat. 626](https://www.govinfo.gov/link/statute/139/626 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm#:~:text=Page%20139%20STAT.%20626 "GovInfo web page, opened where the section begins"))
+[2025]{.change-year} [Extended]{.change-action .action-extended} by the Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026 (Pub. L. 119-37), sec. 5002 of division E ([139 Stat. 626](https://www.govinfo.gov/content/pkg/PLAW-119publ37/pdf/PLAW-119publ37.pdf#page=132 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm#:~:text=Page%20139%20STAT.%20626 "GovInfo web page, opened where the section begins"))
 
 Continued the authorities of the 2018 farm bill, and of the laws it amended, through September 30, 2026, including this section's authorization of appropriations.
 

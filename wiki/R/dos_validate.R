@@ -18,9 +18,16 @@ dos_validate <- function(reg = dos_load()) {
 
   # units: identity and required fields
   add(!anyDuplicated(u$unit_id), "Duplicate unit_id", u$unit_id[duplicated(u$unit_id)])
-  need <- c("unit_id", "official_name", "status", "reorg_tier", "as_of")
+  need <- c("unit_id", "official_name", "status", "as_of")
   miss <- u$unit_id[!stats::complete.cases(u[need])]
   add(!length(miss), paste("Unit missing one of", paste(need, collapse = ", ")), miss)
+  # a unit still being built (status unverified) may lack its tier and authorities, but must be
+  # on the review list with the reason; every other unit needs a tier
+  pending <- u$status %in% "unverified"
+  add(all(pending | !is.na(u$reorg_tier)), "Unit without a reorg_tier (only unverified units may lack one)",
+      u$unit_id[!pending & is.na(u$reorg_tier)])
+  add(all(u$unit_id[pending] %in% reg$unverified$item), "Unverified unit not listed in review/unverified.csv",
+      setdiff(u$unit_id[pending], reg$unverified$item))
   active <- u$status %in% "active"
   sym <- u$office_symbol[active & !is.na(u$office_symbol)]
   add(!anyDuplicated(sym), "office_symbol repeated among active units", sym[duplicated(sym)])
@@ -51,7 +58,7 @@ dos_validate <- function(reg = dos_load()) {
   orphan <- u$unit_id[!is.na(u$parent_id) & !u$parent_id %in% u$unit_id]
   add(!length(orphan), "parent_id not found", orphan)
   roots <- u$unit_id[is.na(u$parent_id)]
-  add(!nrow(u) || identical(roots, "S"), "There must be exactly one root, S", roots)
+  add(!nrow(u) || identical(u$office_symbol[is.na(u$parent_id)], "S"), "There must be exactly one root, the Secretary (office symbol S)", roots)
   if (nrow(u)) {
     par <- stats::setNames(u$parent_id, u$unit_id)
     cyc <- purrr::keep(u$unit_id, \(id) {

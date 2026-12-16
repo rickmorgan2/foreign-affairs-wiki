@@ -1,1 +1,526 @@
 item,field,value,source_id,reason,noted
+s,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-c,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-cos,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+d,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+d-mr,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-es,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+e,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+t,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+r,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+f,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-af,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-sca,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-eap,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-wha,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-eur,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-io,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+p-nea,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+e-eeb,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+e-oes,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+e-cdp,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+e-oce,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+t-acn,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+t-inl,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+t-pm,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+t-ct,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+t-et,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+r-eca,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+r-gpa,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-a,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-ga,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-bp,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-hr,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-cgfs,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-dt,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-ca,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-med,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-ds,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-obo,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+m-ofm,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+f-drl,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+f-prm,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+f-ghsd,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+f-fao,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+f-dhr,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-ocr,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-inr,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-oig,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-h,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-l,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-sp,status,unverified,state-org-chart-2026-06-15,"Skeleton entry from the June 2026 organization chart; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+s-cpr,status,unverified,state-org-chart-2026-06-15;cn-25-032,"Skeleton entry from the June 2026 organization chart and CN 25-032; pending a check against 1 FAM (unreachable since at least 2026-12-14), authorities (Phase 5), and a reorganization tier (Phase 6).",2026-12-14
+e-cdp-fo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-e-gfs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-prm-rp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-inl-sao,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-inl-ap,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-inl-ame,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-inl-ea,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-inl-gpp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-inl-whp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-rma,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-f-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-sca-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-io-eca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-pri-ls,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-s-rm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-cst,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-do-it,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-ap,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-am,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sdbu,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-bms,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-am-dms,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-ap-fa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-ap-po,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-am-pass,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-ga-am-tss,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-sca-fa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-ctfd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-hstp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-mccr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-p,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-seci,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-tpop,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-td,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-ct-tsi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-e-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-asca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-pst-als,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-p-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-es-add,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-ba,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-cio,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-tia-cc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-csm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-ca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-es-ccs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-c,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-dss,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-ei,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-es,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-cts,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-htp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-ip,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-tia,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-t,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-pe,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-vo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ocs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-co,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ga,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-gm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ipc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-ra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-dc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-dl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-cp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-mh,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-do,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-ddtc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-do-om,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-pd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-eap,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-eb,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-emp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-efd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-eur,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-es-et,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-fpra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-p-fapb,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-fsgb,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-fo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-gm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-gclo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-gc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-f,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-sp-gf,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-g,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-es-is,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-ei-im,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-ei-isf,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-cid,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-gm-ime,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-an,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-lei,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-lfa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-iap,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-ppkm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-cp-cs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-sp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-es,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-ops,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-pst,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-rp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-i,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-s,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-pd-msso,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-es-mcs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-ei-nt,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-npa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-oes,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ocs-acs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-iap-cd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-cts-cmo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pdcs-pdc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-tia-pii,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-shem,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-ec,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-a-e,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-s-afo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-oaa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-f-aod,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-f-aoo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pre-oad,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-s-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-p-as,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-af,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-eap,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-nea,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-spm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-tnc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-wha,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-ra-an,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-cio-acg,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-t-ata,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-am,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-art,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-co-a-a,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-tac-bex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-aud,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-bp-oba,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-cda,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-oca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ocs-ci,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-pe-c,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-f-c,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ctp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-cpa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-csm-cm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-cml,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pdcs-cost,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do-ci,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-sp-cerm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-cstm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-ch,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-cet,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-cts-cti,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-di,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-ddtc-dtcc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-ddtc-dtcl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-ddtc-dtcm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-ddtc-dtcp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-rp-dc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pdcs-de,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-c-dc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-ops-dpm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do-dfp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-vo-do,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-edcs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-oem,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-mh-ecs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-er,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-a-l,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-esp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-cp-cs-e,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-ec-cu,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-fac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-rp-fm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-fpra-fafm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do-fld,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-vo-f,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-fpra-fp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-fpra-fra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-fire,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-iap-fc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-cp-fp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-fo-fp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-ogc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-es-gs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-do,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-eciso-gitr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-es-gp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-cp-hs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-co-isso,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-iap-ia,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-vo-i,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-si-is,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-isp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-tac-ipo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-tia-ita,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ops,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-icas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-pe-v,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do-inv,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-inv,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-ppkm-k,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-iap-la,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-i-mac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-mc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-ex-mr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-m-ss,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pre-mpe,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-cp-cs-cl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-t-msd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-tia-osn,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ofm-ops,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-opn,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-ota,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-ppkm-o,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-oco,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-oe,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-mh-mhs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-ip-opo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-gc-ppr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-gc-psp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-gc-psys,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-pe,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-bp-opp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-sp-pp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-si-pss,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-c-psp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ofm-pr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-eciso-plt,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-ppc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-pri-pts,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-gm-prs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-ec-opa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-ec-d,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-s-pmo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-cio-pcm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ofm-psp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do-p,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-do-om-pm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-fo-p,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pre-rpl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-rp-rs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-tac-rec,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-htp-rd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-ip-rd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-ops-rlc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-pp-rsat,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-f-rr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-ra-re,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops-rdf,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-bp-rpbi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-ret,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-tia-rfj,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-vo-sac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-ops-sl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-sa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-csm-sm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-c-st,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-iap-sd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-do-osi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-htp-sp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pdcs-spc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-med-do-om-sm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pre-osp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-does-es-sr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-gc-si,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-ts,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-t-tse,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-tio,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-cts-tie,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-pdcio-oca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-h-ha,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-h-rgf,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-h-sa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-p,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-dt-eciso,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-oig-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-es-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-t-fastc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-ggi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-si-itp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-h-pdas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-spox,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-ops-tm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-dc-vid,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-pm-wra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-m-whl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-ppkm-e,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-ops,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-es-o,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-pst-os,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-dss-osac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pre,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-eca-p-ch,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-sp-ppa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-pm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-pas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-pdas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-pdas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-go,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-sks-ppkm-p,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-is-apd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-obo-pdcs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-pa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-pd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ca-ppt-i-npci,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-es-s,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-ds-si,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-ar,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-speha,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-hr-tac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-a-go-pst-tmp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-t,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-una,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-cgfs-f-wo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-wha,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-gpa-soe,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tfs,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-e,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-ifd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-o,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tpn,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-c,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-rsp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-s,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-anp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-rpm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-io-pao,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-sce,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-io-sta,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-ace,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-sehi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-usoas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-and,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-arp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-ac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tra-an,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tpn-bta,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-bsc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-can,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-cen,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-sca-cen,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-china,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-cba,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-e-ecw,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-cca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-ifd-odf,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-e-env,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-era,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tfs-gst,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-sca-ib,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-io-c,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-ifd-oia,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-ipa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-j,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-km,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-lev,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-ifd-oma,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-o-omc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-mex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-ma,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tpn-mta,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-na,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-nba,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-o-opa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-sca-p,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+r-r-ppr,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-pgi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-ppcp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-ppd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-ppd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-ppd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-sca-ppd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-pd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-pdpa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-epsc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tfs-spi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-oes-s-sa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eap-tc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-e-ce,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-wha-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+e-eeb-tra-otp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-io-unp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-af-w,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-eur-we,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+p-nea-rma,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-f-mo,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-f-pps,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-f-pa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-f-ra,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-pgii,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-sc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-aukus,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-l-hrm,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-inr-sca,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+s-s-seipn,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-m-ga,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+m-m-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-cp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-sa,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-cac,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-ctt,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-ctc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-mna,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-wmc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+t-acn-wrp,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); confirm against 1 FAM or a current bureau page.",2026-12-14
+f-j-irf,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+f-j-tip,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+f-j-seas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+f-drl-mnl,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+s-inr-econ,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+p-eur-io-ex,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+t-isn-np,status,unverified,cn-25-032,"Office from CN 25-032's office table, placed under the renamed ACN deputate by inference from the renames; confirm its parent and current symbol against 1 FAM or a current bureau page.",2026-12-15
+t-isn-isp-cpi,status,unverified,cn-25-032,"Office from CN 25-032's office table, placed under the renamed ACN deputate by inference from the renames; confirm its parent and current symbol against 1 FAM or a current bureau page.",2026-12-15
+t-isn-npp-ecc,status,unverified,cn-25-032,"Office from CN 25-032's office table, placed under the renamed ACN deputate by inference from the renames; confirm its parent and current symbol against 1 FAM or a current bureau page.",2026-12-15
+t-isn-npp-ndf,status,unverified,cn-25-032,"Office from CN 25-032's office table, placed under the renamed ACN deputate by inference from the renames; confirm its parent and current symbol against 1 FAM or a current bureau page.",2026-12-15
+t-isn-npp-ctr,status,unverified,cn-25-032,"Office from CN 25-032's office table, placed under the renamed ACN deputate by inference from the renames; confirm its parent and current symbol against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-oh,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-as,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-eap,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-bv,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sait-bt,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-con,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-eco,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sait-et,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-eua,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-lta,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-lms,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-lti,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-mtt,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-nea,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-omct,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-tc-ctc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-op,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-or,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-tc-obc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-pol,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas-pd,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sait-rld,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-rom,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sait,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-spas,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-sls-sea,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+m-fsi-tc,status,unverified,cn-25-032,"Office from CN 25-032's office table (May 2025: kept, realigned, renamed, or new); missed by the first import; confirm against 1 FAM or a current bureau page.",2026-12-15
+22 U.S.C. 2651a(n),unit,Chief Artificial Intelligence Officer,usc-22-2651a,"Statutory position (added by Pub. L. 118-31, sec. 6303) with no unit in the registry; CN 25-032 does not name it. Find where it sits (possibly with the Chief Data Officer function) before Phase 6.",2026-12-15
+22 U.S.C. 2651a(o),unit,Special Envoy to the Pacific Islands Forum,usc-22-2651a,"Statutory position (added by Pub. L. 118-31, sec. 6405(b)), which may be held by an ambassador to a Forum member; no unit in the registry.",2026-12-15
+31 U.S.C. 901,unit,"Chief Financial Officer, Department of State",usc-31-901,"The Department is among the agencies required to have a Chief Financial Officer (31 U.S.C. 901(b)), and 5 U.S.C. 5315 lists the position; the Secretary may not exercise the CFO's authority (2651a(a)(3)(B)). No cached source names the CGFS head (shown as 'Comptroller') as the CFO, so no authority row yet.",2026-12-15
+m-ca-ppt,authority,8 U.S.C. 1104(c) Passport Office,usc-8-1104,Matched by name and symbol only; confirm that the Passport Office of the statute is CA/PPT.,2026-12-15
+m-ca-vo,authority,8 U.S.C. 1104(c) Visa Office,usc-8-1104,Matched by name and symbol only; confirm that the Visa Office of the statute is CA/VO.,2026-12-15
+Coordinator for International Energy Affairs,unit,Role performed by A/S for EEB,cn-25-032,CN 25-032 (row with no action) gives the role to the EEB Assistant Secretary. Check in Phase 6 whether a statute creates the position.,2026-12-15

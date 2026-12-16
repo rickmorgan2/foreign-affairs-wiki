@@ -445,7 +445,11 @@ plaw_url <- function(public_law) {
 stat_pdfs <- tibble::tribble(
   ~volume, ~first, ~last, ~pdf,
   100L,  992L, 1077L, "STATUTE-100/pdf/STATUTE-100-Pg992.pdf",
+  139L,  467L,  470L, "PLAW-119publ28/pdf/PLAW-119publ28.pdf",
+  139L,  495L,  655L, "PLAW-119publ37/pdf/PLAW-119publ37.pdf",
   139L,  717L, 1976L, "PLAW-119publ60/pdf/PLAW-119publ60.pdf",
+  140L,  173L,  739L, "PLAW-119publ75/pdf/PLAW-119publ75.pdf",
+  140L,  987L, 1010L, "PLAW-119publ103/pdf/PLAW-119publ103.pdf",
   140L, 1025L, 1049L, "PLAW-119publ111/pdf/PLAW-119publ111.pdf"
 )
 

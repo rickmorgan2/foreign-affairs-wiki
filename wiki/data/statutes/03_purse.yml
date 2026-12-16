@@ -11,16 +11,16 @@
   public_law: "119-75"
   stat: "140 Stat. 513"
   usc_titles: [22]
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division F of Pub. L.
     119-75 under the House's name for the bill, the National Security, Department of State,
     and Related Programs Appropriations Act, 2026. Fiscal year 2027 began under the continuing
-    resolution in Pub. L. 119-103, which ran through December 11, 2026. On December 11 the
-    Senate passed a further stopgap, already passed by the House, to continue funding through
-    March 19, 2027; it had not been reported signed when this entry was checked. Check current
-    status.
+    resolution in Pub. L. 119-103, which ran through December 11, 2026. A second stopgap,
+    signed December 12, 2026, continues funding through March 19, 2027 (news reports; its
+    public law number and text were not yet on GovInfo, whose newest law was Pub. L. 119-154,
+    on December 15). Check current status.
   summary: >-
     The annual law that funds the State Department and foreign assistance, including
     development aid, global health, humanitarian aid, contributions to international
@@ -53,6 +53,8 @@
       url: "https://www.congress.gov/crs-product/R48624"
     - label: "Government Executive, Stopgap funding bill to avert government shutdown clears early Senate vote (December 2026)"
       url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    - label: "CNBC, Trump signs funding bill to avoid government shutdown (December 12, 2026)"
+      url: "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
 
 - id: impoundment-1974
   title: Impoundment Control Act of 1974

@@ -1,0 +1,737 @@
+page,us,bureau,code,symbol,name,type,disposition,action
+108,D,CDP,253400,CDP/ICS,DAS FOR INTERNATIONAL CYBERSPACE SECURITY,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+108,D,CDP,253210,CDP/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+108,D,CDP,253410,CDP/ICS/GPPN,OFFICE OF GLOBAL POLICY PLANS AND NEGOTIATIONS,Office,Merge into Bureau of Emerging Threats (T/ET).,Merge
+108,D,CDP,253420,CDP/ICS/IECB,OFFICE OF INTL ENGAGEMENT AND CAPACITY BUILDING,Office,Merge into Bureau of Emerging Threats (T/ET).,Merge
+108,D,CDP,253430,CDP/ICS/TMOC,OFFICE OF THREAT MGMT AND OPERATIONAL COORDINATION,Office,Merge into Bureau of Emerging Threats (T/ET).,Merge
+108,D,CDP,,CDP/SPC,"STRATEGY, PROGRAMS, AND COMMUNICATIONS",Office,Merge into new family-level public diplomacy and press office.,Merge
+108,D,CDP,253320,CDP/ICP/BA,OFFICE OF BILATERAL AND REGIONAL AFFAIRS,Office,Merge into Office of Bilateral and Multilateral Affairs (CDP/BMA).,Merge
+108,D,CDP,253310,CDP/ICP/MA,OFFICE OF MULTILATERAL AFFAIRS,Office,Merge into Office of Bilateral and Multilateral Affairs (CDP/BMA).,Merge
+108,D,CDP,253330,CDP/ICP/TS,OFFICE OF TECHNOLOGY AND SECURITY POLICY,Office,Merge into Office of Bilateral and Multilateral Affairs (CDP/BMA).,Merge
+108,D,CDP,,CDP/CDF,COORDINATOR FOR DIGITAL FREEDOM,Office,"Merge into Office of Policy, Planning and Resources (R/PPR).",Merge
+108,D,CDP,253300,CDP/ICP,DAS FOR INTL INFORMATION AND COMMUNICATIONS PLCY,Deputate (DAS),Merge office or distribute functions.,Merge
+108,D,CDP,253000,CDP,"COORDINATOR, BUREAU OF CYBERSPACE AND DIGITAL POLICY",Bureau,"Realign office under U/S for Economic Growth, Energy, and the Environment (E).",Realign
+108,D,CDP,253200,CDP/FO,PRINICIAL DEPUTY ASSISTANT SECRETARY,Deputate (DAS),"Realign office under U/S for Economic Growth, Energy, and the Environment (E).",Realign
+108,E,ENR,025000,ENR,ASSISTANT SECRETARY FOR ENERGY RESOURCES,Bureau,Abolish office and transfer continuing functions.,Abolish
+108,E,ENR,025300,ENR/EDP,DEPUTY ASSISTANT SECRETARY FOR ENERGY DIPLOMACY,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+108,E,ENR,025400,ENR/ETR,DEPUTY ASSISTANT SECRETARY FOR ENERGY TRANSFORMATION,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+108,E,OES,023000,OES/S,"DEPUTY ASSISTANT SECRETARY FOR SCIENCE, TECHNOLOGY, AND SPACE",Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+108,E,EB,051300,EB/TPN/AGP,OFFICE OF AGRICULTURE POLICY,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,EB,050300,EB/EPPD,OFFICE OF ECONOMIC POLICY ANALYSIS AND PUBLIC DIPLOMACY,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,ENR,025310,ENR/EDP/EWA,"OFFICE OF EUROPE, THE WESTERN HEMISPHERE, AND AFRICA",Office,Abolish office and transfer continuing functions.,Abolish
+108,E,OES,021100,OES/EGC,OFFICE OF GLOBAL CHANGE,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,S,011703,E/GP,OFFICE OF GLOBAL PARTNERSHIPS,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,EB,051600,EB/TPN/IPE,OFFICE OF INTERNATIONAL INTELLECTUAL PROPERTY ENFORCEMENT,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,ENR,025210,ENR/EGA/PAPD,OFFICE OF POLICY ANALYSIS AND PUBLIC DIPLOMACY,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,OES,021300,OES/PPO,OFFICE OF POLICY AND PUBLIC OUTREACH,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,OES,023300,OES/S/STC,OFFICE OF SCIENCE AND TECHNOLOGY COOPERATION,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,ENR,025320,ENR/EDP/MEA,OFFICE OF THE MIDDLE EAST AND ASIA,Office,Abolish office and transfer continuing functions.,Abolish
+108,E,ENR,025200,ENR/EGA,PRINCIPAL DEPUTY ASSISTANT SECRETARY FOR ENERGY GOVERNANCE AND ACCESS,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+108,E,EB,050200,EB-ENR/EX,EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+108,E,OES,021200,OES/EX,EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX offices in both the E and F families.,Abolish
+109,E,OES,021250,OES/STAS,OFFICE OF SCIENCE TECHNOLOGY ADVISER TO SECRETARY,Office,Merge into Bureau of Cyberspace and Digital Policy (E/CDP).,Merge
+109,E,ENR,025410,ENR/ETR/ARE,"OFFICE OF ALTERNATIVE AND RENEWABLE ENERGY (aka ""Critical Minerals and Energy Technology"")",Office,Merge office into Office of Critical Minerals (EEB/CM).,Merge
+109,E,ENR,025420,ENR/ETR/EEE,"OFFICE OF ELECTRICITY AND ENERGY EFFICIENCY (aka ""Energy Supply Chains"")",Office,Merge office into Office of Energy Supply Chains (EEB/ESC).,Merge
+109,E,ENR,025220,ENR/EGA/EP,OFFICE OF ENERGY PROGRAMS,Office,Merge office into Office of Energy Supply Chains (EEB/ESC).,Merge
+109,E,S,011704,E/GFS,OFFICE OF GLOBAL FOOD SECURITY,Office,Realigned to the U/S for Foreign Assistance and Humanitarian Affairs (F). Receives emergency food aid programs from ex-USAID.,Realign
+109,E,EB,050100,EB,ASSISTANT SECRETARY FOR ECONOMIC AND BUSINESS AFFAIRS,Bureau,"Rename Bureau of Economic, Energy and Business Affairs (EEB)",Rename
+109,E,ENR,,,COORDINATOR FOR INTERNATIONAL ENERGY AFFAIRS,Special Office,Role performed by A/S for EEB.,
+109,J,CSO,013200,CSO/NWE,"DEPUTY ASSISTANT SECRETARY FOR ADVANCED ANALYTICS, NEAR EASTERN, WESTERN HEMISPHERE, AND EUROPEAN AFFAIRS",Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013500,CSO/AES,"DEPUTY ASSISTANT SECRETARY FOR DESIGN, MONITORING AND EVALUATION, AFRICAN, EAST ASIAN PACIFIC, AND SOUTH CENTRAL ASIAN AFFAIRS",Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018108,DRL/AF,OFFICE FOR AFRICAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018107,DRL/EAP,OFFICE FOR EAST ASIAN AND PACIFIC AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018110,DRL/EUR,OFFICE FOR EUROPEAN AND EURASIAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018104,DRL/NEA,OFFICE FOR NEAR EASTERN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018109,DRL/SCA,OFFICE FOR SOUTH AND CENTRAL ASIA AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018106,DRL/WHA,OFFICE FOR WESTERN HEMISPHERE AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013230,CSO/NWE/AA,OFFICE OF ADVANCED ANALYTICS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013510,CSO/AES/AF,OFFICE OF AFRICAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,PRM,031247,PRM/AF,OFFICE OF ASSISTANCE FOR AFRICA,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,PRM,031248,PRM/EAP-SCA,"OFFICE OF ASSISTANCE FOR EAST, SOUTH, AND CENTRAL ASIA",Office,Abolish office and transfer continuing functions.,Abolish
+109,J,PRM,031249,PRM/EUR-NEA,OFFICE OF ASSISTANCE FOR EUROPE AND THE NEAR EAST,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,PRM,031252,PRM/WHA,OFFICE OF ASSISTANCE FOR THE WESTERN HEMISPHERE,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013120,CSO/PP/CPP,"OFFICE OF COMMUNICATIONS, POLICY, AND PARTNERSHIPS",Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013530,CSO/DME,"OFFICE OF DESIGN, MONITORING, AND EVALUATION",Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013520,CSO/AES/EAP-SCA,OFFICE OF EAST ASIAN PACIFIC AND SOUTH CENTRAL ASIAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018102,DRL/GP,OFFICE OF GLOBAL PROGRAMMING,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,DRL,018100,DRL/MLGA,OFFICE OF MULTILATERAL AND GLOBAL AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013210,CSO/NWE/NEA,OFFICE OF NEAR EASTERN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,PRM,031245,PRM/PRP,OFFICE OF POLICY AND RESOURCE PLANNING,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013110,CSO/PP/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013220,CSO/NWE/WE,OFFICE OF WESTERN HEMISPHERE AND EUROPEAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+109,J,CSO,013100,CSO/PP,PRINICIPAL DEPUTY ASSISTANT SECRETARY FOR POLICY AND PROGRAMS,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+109,J,J,,J,UNDER SECRETARY FOR GLOBAL AFFAIRS (TIBET),Special Office,Abolish office and transfer continuing functions.,Abolish
+110,J,CSO,013010,CSO,ASSISTANT SECRETARY FOR CONFLICT AND STABILIZATION OPERATIONS,Bureau,Abolish office and transfer statutory functions to PRM.,Abolish
+110,J,S,011800,J,"UNDER SECRETARY FOR CIVILIAN SECURITY, DEMOCRACY, AND HUMAN RIGHTS",Principal Office,"Abolish office, continuing authorities and functions assigned to U/S for Foreign Assistance and Humanitarian Affairs (F).",Abolish
+110,J,PRM,031251,PRM/PCA,OFFICE OF PUBLIC AND CONGRESSIONAL AFFAIRS,Office,"Abolish office, functions performed by new family-level External and Legislative Affairs (F/LEA) office.",Abolish
+110,J,INL,,INL,COORDINATOR ON GLOBAL ANTI-CORRUPTION,Special Office,"Abolish office, statutory functions assigned to INL A/S.",Abolish
+110,J,J,010113,J/GCJ,OFFICE OF GLOBAL CRIMINAL JUSTICE,Special Office,"Abolish office, statutory functions assigned to Office of the Legal Adviser (L).",Abolish
+110,J,DRL,,DRL,SPECIAL ADVISOR FOR DISABILITY RIGHTS,Special Office,Abolish office.,Abolish
+110,J,DRL,,DRL,SPECIAL ENVOY FOR LGBT RIGHTS,Special Office,Abolish office.,Abolish
+110,J,DRL,,DRL,SPECIAL REPRESENTATIVE FOR LABOR AFFAIRS,Special Office,Abolish office.,Abolish
+110,J,DRL,,DRL,SPECIAL REPRESENTATIVE FOR RACIAL EQUITE AND JUSTICE,Special Office,Abolish office.,Abolish
+110,J,S,,J,COORDINATOR FOR GLOBAL DEMOCRATIC RENEWAL,Special Office,Abolish office.,Abolish
+110,J,PRM,031210,PRM/C,OFFICE OF THE COMPTROLLER,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+110,J,PRM,031240,PRM/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+110,J,INL,019000,INL,ASSISTANT SECRETARY FOR INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS,Bureau,Realign under U/S for Arms Control and International Security (T).,Realign
+110,J,DRL,018000,DRL,"ASSISTANT SECRETARY FOR DEMOCRACY, HUMAN RIGHTS, AND LABOR",Bureau,Realign under U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+110,J,PRM,031100,PRM,"ASSISTANT SECRETARY FOR POPULATION, REFUGEES, AND MIGRATION",Bureau,Realign under U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+110,J,DRL,018103,DRL/PPD,OFFICE OF POLICY PLANNING AND PUBLIC DIPLOMACY,Office,Merge office into new family-level Office of External and Legislative Affairs (F/LEA).,Merge
+110,J,INL,019600,INL/A,OFFICE OF AVIATION,Office,Merge office into Office of Aviation and Cross-Border Programs (INL/ACB).,Merge
+110,J,PRM,031246,PRM/IM,OFFICE OF INTERNATIONAL MIGRATION,Office,Merge office into Office of International Migration and Repatriation (PRM/IMR) and Office of Remigration (PRM/REM).,Merge
+110,J,PRM,031244,PRM/MEC,OFFICE OF MULTILATERAL AND EXTERNAL COORDINATION,Office,Merge office into Office of International Migration and Repatriation (PRM/IMR) and Office of Remigration (PRM/REM).,Merge
+110,J,INL,019700,INL/KM,OFFICE OF KNOWLEDGE MANAGEMENT,Office,Merge office into Office of Program Impact and Criminal Deterrence (INL/ICD) and Office of Aviation and Cross-Border Programs (INL/ACB).,Merge
+110,J,DRL,018112,DRL/SHR,OFFICE OF SECURITY AND HUMAN RIGHTS,Office,Merge office into Office of Sanctions and Reports (DRL/REP) and Office of Foreign Assistance Oversight policy group (F/FAO/POL).,Merge
+110,J,DRL,,,OFFICE OF REPORTS,Office,Merge office into Office of Sanctions and Reports (DRL/REP).,Merge
+110,J,J-IRF,011812,J/IRF,OFFICE OF INTERNATIONAL RELIGIOUS FREEDOM,Office,"Office realigned under A/S for Democracy, Human Rights, and Labor (DRL).",
+110,J,J-TIP,011810,J/TIP,OFFICE TO MONITOR AND COMBAT TRAFFICKING IN PERSONS,Office,"Office realigned under A/S for Democracy, Human Rights, and Labor (DRL).",
+110,J,S,011811,J/SEAS,SPECIAL ENVOY TO MONITOR AND COMBAT ANTI-SEMITISM,Special Office,"Office realigned under A/S for Democracy, Human Rights, and Labor (DRL).",
+110,J,DRL,018101,DRL/ILA,OFFICE OF INTERNATIONAL LABOR AFFAIRS,Office,Office renamed Office of Free Markets and Fair Labor (DRL/MNL).,
+110,J,PRM,031250,PRM/A,OFFICE OF REFUGEE ADMISSIONS,Office,Rename Office of Refugee Processing (PRM/RP).,Rename
+110,J,INL,019300,INL/EX,EXECUTIVE OFFICE,Office,Rename Office of Security Assistance and Operations (INL/SAO).,Rename
+110,J,INL,019525,INL/AP,OFFICE OF AFGHANISTAN AND PAKISTAN PROGRAMS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+110,J,INL,019520,INL/AME,OFFICE OF AFRICA AND THE MIDDLE EAST PROGRAMS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+110,J,INL,019510,INL/EA,OFFICE OF EUROPE AND ASIA PROGRAMS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+110,J,INL,019550,INL/GPP,OFFICE OF GLOBAL PROGRAMS AND POLICY,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+111,J,INL,019400,INL/WHP,OFFICE OF WESTERN HEMISPHERE PROGRAMS,Office,Realign under for Arms Control and International Security (T).,Realign
+111,M,FSI,260334,FSI/SPAS/CSCD,CENTER FOR THE STUDY OF CONDUCT OF DIPLOMACY,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,DT,182000,DT/BMP,DCIO FOR BUSINESS MANAGEMENT AND PLANNING,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+111,M,DT,182400,DT/BMP/EDIP,E-DIPLOMACY OFFICE,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,DT,181110,DT/PDCIO/EA,EXTERNAL AFFAIRS OFFICE,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,DT,181100,DT/PDCIO,OFF OF THE PRINCIPAL DEP CHIEF INFORMATION OFFICER,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+111,M,CA,281300,CA/PPT/S/PPS,OFFICE OF PLANNING & PROGRAM SUPPORT DIVISION,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,A,202300,A/PRI/PCX,OFFICE OF PLANNING AND CUSTOMER EXPERIENCE,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,OBO,242200,OBO/COMP/P,OFFICE OF POLICY AND PROGRAM ANALYSIS,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,A,202000,A/PRI,"PRINCIPAL DAS FOR PLNG,RESOURCES, AND INNOVATION",Principal Office,Abolish office and transfer continuing functions.,Abolish
+111,M,DT,181001,DT/SCM,STRATEGIC COMMUNICATIONS MGMT UNIT,Office,Abolish office and transfer continuing functions.,Abolish
+111,M,DT,188100,DT/ES/SSF,SERVICE STRATEGY & FINANCE OFFICE,Office,Abolish office and transfer positions and functions to CGFS.,Abolish
+111,M,OBO,242000,OBO/COMP,DIRECTORATE OF THE COMPTROLLER,Deputate (DAS),Merge office and distribute functions to CGFS.,Merge
+111,M,DS,174500,DS/EX/CFO,OFF OF THE CHIEF FINANCIAL OFFICER,Office,Merge office and distribute functions to CGFS.,Merge
+111,M,OBO,242100,OBO/COMP/FM,OFFICE OF FINANCIAL MANAGEMENT,Office,Merge office and distribute functions to CGFS.,Merge
+111,M,CA,283000,CA/C,OFFICE OF THE COMPTROLLER,Office,Merge office and distribute functions to CGFS.,Merge
+111,M,DT,182100,DT/BMP/SPB,"STRATEGY, PLANNING, AND BUDGET OFFICE",Office,Merge office and distribute functions to CGFS.,Merge
+111,M,CA,281060,CA/PPT/S/MSL,OFFICE OF MODERNIZATION AND SYSTEM LIAISON,Office,Merge office and distribute functions to DT.,Merge
+111,M,A,202200,A/PRI/TI,OFFICE OF TECHNOLOGY AND INNOVATION,Office,Merge office and distribute functions to DT.,Merge
+111,M,GTM,217200,GTM/EX/OTS,OFFICE OF TECHNOLOGY SERVICES,Office,Merge office and distribute functions to DT.,Merge
+111,M,DS,174400,DS/EX/CTO,OFFICE OF THE CHIEF TECHNOLOGY OFFICER,Office,Merge office and distribute functions to DT.,Merge
+111,M,DS,174100,DS/EX/HRM,HUMAN RESOURCES MANAGEMENT,Office,Merge office and distribute functions to PERT.,Merge
+111,M,CA,281050,CA/PPT/S/CM,OFFICE OF CAREER MANAGEMENT,Office,Merge office and distribute functions to PERT.,Merge
+111,M,DT,182300,DT/BMP/SWP,STRATEGIC WORKFORCE PLANNING OFFICE,Office,Merge office and distribute functions to PERT.,Merge
+111,M,CGFS,080200,CGFS/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,"Merge office and distribute functions: finance personnel to CGFS, HR personnel to GTM, IT personnel to DT,and procurement personnel to M/GA.",Merge
+111,M,GTM,217000,GTM/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Directorate (Managing Dir),"Merge office and distribute functions: finance to CGFS, HR to PERT, IT to DT,and procurement personnel to M/GA.",Merge
+111,M,MED,016810,MED/DO/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,"Merge office and distribute functions: finance to CGFS, HR to PERT, IT to DT,and procurement to M/GA. Remaining consolidated in M/EX.",Merge
+111,M,FSI,260200,FSI/EX,OFFICE OF THE EXECUTIVE DIRECTOR FOR MANAGEMENT,Office,"Merge office and distribute functions: finance to CGFS, HR personnel to GTM, IT to DT,and procurement to M/GA. Remaining personnel remain in PERT/EX.",Merge
+111,P,AF,,AF/RMA,OFFICE OF REGIONAL AND MULTILATERAL AFFAIRS,Office,"New office combining elements of Office of Economic and Regional Affairs (AF/ERA) and CT Office of Africa, Europe, the Americas, and Asia (CT/AEAA).",New
+111,J,S,,F/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,New office to consolidate EX functions for the F family,New
+111,P,AF,,AF/A,OFFICE OF ASSISTANCE,Office,"New office to manage foreign assistance, assuming responsibilities of the Office of Regional Peace and Security (AF/RPS).",New
+111,P,EAP,,EAP/A,OFFICE OF ASSISTANCE,Office,New office to manage foreign assistance.,New
+112,P,SCA,,SCA/A,OFFICE OF ASSISTANCE,Office,New office to manage foreign assistance.,New
+112,P,WHA,,WHA/A,OFFICE OF ASSISTANCE,Office,New office to manage foreign assistance.,New
+112,P,IO,,IO/ECA,OFFICE OF ECONOMIC AND CIVIL AFFAIRS,Office,New office.,New
+112,M,DS,174000,DS/EX,EXECUTIVE DIRECTOR,Directorate (Managing Dir),"Merge office and distribute functions: finance to CGFS, HR to PERT, IT to DT, and procurement to M/GA. Certain remaining functions remain in DS/EX.",Merge
+112,M,A,202100,A/PRI/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,"Merge office and distribute functions: finance to CGFS, HR to PERT, IT to DT, procurement to M/GA.",Merge
+112,M,DT,182500,DT/BMP/ITA,INFORMATION TECHNOLOGY ACQUISITIONS OFFICE,Office,Merge office and distribution functions to M/GA.,Merge
+112,M,DS,174200,DS/EX/MGT,OFFICE OF MANAGEMENT SERVICES,Office,Merge office and distribution functions to M/GA.,Merge
+112,M,A,202400,A/PRI/LS,OFFICE OF LANGUAGE SERVICES,Office,Realign office to A/SKS.,Realign
+112,M,CA,281070,CA/PPT/S/RM,OFFICE OF RECORDS MANAGEMENT,Office,Realign office to A/SKS.,Realign
+112,M,FSI,260800,FSI/OH,OFFICE OF THE HISTORIAN,Office,Realign office to A/SKS.,Realign
+112,M,CA,285000,CA/CST,OFFICE OF CONSULAR SYSTEMS AND TECHNOLOGY,Office,Realign office to DT.,Realign
+112,M,MED,016820,MED/DO/IT,OFFICE OF MEDICAL INFORMATICS,Office,Realign office to DT.,Realign
+112,M,A,203000,A/GA,DAS OF GLOBAL ACQUISITION,Deputate (DAS),Realign office to M/GA.,Realign
+112,M,A,204000,A/GA/AP,MANAGING DIRECTOR FOR ACQUISITION POLICY,Directorate (Managing Dir),Realign office to M/GA.,Realign
+112,M,A,205000,A/GA/AM,MANAGING DIRECTOR FOR ACQUISTION MANAGEMENT,Directorate (Managing Dir),Realign office to M/GA.,Realign
+112,M,A,201050,A/SDBU,OFF SM & DISADVANTAGED BUSINESS UTILIZA,Office,Realign office to M/GA.,Realign
+112,M,A,203100,A/GA/BMS,OFFICE OF BUSINESS MANAGEMENT SOLUTIONS,Office,Realign office to M/GA.,Realign
+112,M,A,205100,A/GA/AM/DMS,OFFICE OF DIPLOMATIC MISSION SUPPORT,Office,Realign office to M/GA.,Realign
+112,M,A,204200,A/GA/AP/FA,OFFICE OF FEDERAL ASSISTANCE,Office,Realign office to M/GA.,Realign
+112,M,A,204100,A/GA/AP/PO,OFFICE OF POLICY AND OVERSIGHT,Office,Realign office to M/GA.,Realign
+112,M,A,205300,A/GA/AM/PASS,OFFICE OF PROCUREMENT ADVISORY SUPPORT SERVICES,Office,Realign office to M/GA.,Realign
+112,M,A,205200,A/GA/AM/TSS,OFFICE OF TECHNOLOGY AND SUPPORT SERVICES,Office,Realign office to M/GA.,Realign
+112,M,FSI,260332,FSI/SPAS/AS,AREA STUDIES,Office,Realign office to PERT.,Realign
+112,M,FSI,260653,FSI/SLS/EAP,ASIAN LANGUAGES,Office,Realign office to PERT.,Realign
+112,M,FSI,,FSI/BV,BOARD OF VISITORS,Special Office,Realign office to PERT.,Realign
+112,M,FSI,260510,FSI/SAIT/BT,BUSINESS TECHNOLOGY,Office,Realign office to PERT.,Realign
+112,M,FSI,260312,FSI/SPAS/CON,CONSULAR TRAINING,Office,Realign office to PERT.,Realign
+112,M,FSI,260100,FSI,"DIRECTOR, FOREIGN SERVICE INSTITUTE",Bureau,Realign office to PERT.,Realign
+112,M,FSI,260314,FSI/SPAS/ECO,ECONOMIC AND COMMERCIAL TRAINING,Office,Realign office to PERT.,Realign
+112,M,FSI,260520,FSI/SAIT/ET,ENTERPRISE TECHNOLOGY,Office,Realign office to PERT.,Realign
+112,M,FSI,260651,FSI/SLS/EUA,EUROPEAN AND AFRICAN LANGUAGES,Office,Realign office to PERT.,Realign
+112,M,FSI,260660,FSI/SLS/LTA,LANGUAGE TESTING AND ASSESSMENT DIVISION,Office,Realign office to PERT.,Realign
+113,M,FSI,260400,FSI/LMS,LEADERSHIP & MANAGEMENT SCHOOL (DEAN),Directorate (Managing Dir),Realign office to PERT.,Realign
+113,M,FSI,260630,FSI/SLS/LTI,LEARNING AND TECHNOLOGY INNOVATION,Office,Realign office to PERT.,Realign
+113,M,FSI,260311,FSI/SPAS/MTT,MANAGEMENT TRADECRAFT TRAINING,Office,Realign office to PERT.,Realign
+113,M,FSI,260654,FSI/SLS/NEA,"NEAR EAST, CENTRAL AND SOUTH ASIAN LANG",Office,Realign office to PERT.,Realign
+113,M,FSI,260313,FSI/SPAS/OMCT,OFFICE MANAGEMENT AND COMMUNICATION TRAINING,Office,Realign office to PERT.,Realign
+113,M,FSI,260710,FSI/TC/CTC,OFFICE OF RETIREMENT & CAREER TRANSITION,Office,Realign office to PERT.,Realign
+113,M,FSI,260900,FSI/OP,OFFICE OF THE PROVOST,Office,Realign office to PERT.,Realign
+113,M,FSI,260331,FSI/SPAS/OR,ORIENTATION DIVISION,Office,Realign office to PERT.,Realign
+113,M,FSI,260720,FSI/TC/OBC,OVERSEAS BRIEFING CENTER,Office,Realign office to PERT.,Realign
+113,M,FSI,260315,FSI/SPAS/POL,POLITICAL TRAINING,Office,Realign office to PERT.,Realign
+113,M,FSI,260330,FSI/SPAS/PD,PUBLIC DIPLOMACY,Office,Realign office to PERT.,Realign
+113,M,FSI,260530,FSI/SAIT/RLD,"RESEARCH LEARNING, DEVELOPMENT AND OPERATIONS",Office,Realign office to PERT.,Realign
+113,M,FSI,260652,FSI/SLS/ROM,ROMANCE LANGUAGES,Office,Realign office to PERT.,Realign
+113,M,FSI,260500,FSI/SAIT,SCHOOL OF APPLIED INFORMATION TECH - DEAN S OFF,Directorate (Managing Dir),Realign office to PERT.,Realign
+113,M,FSI,260600,FSI/SLS,SCHOOL OF LANGUAGE STUDIES - DEAN'S OFFICE,Directorate (Managing Dir),Realign office to PERT.,Realign
+113,M,FSI,260300,FSI/SPAS,SCHOOL OF PROF AND AREA STUDIES - DEAN'S OFFICE,Directorate (Managing Dir),Realign office to PERT.,Realign
+113,M,FSI,260655,FSI/SLS/SEA,SLAVIC AND EURASIAN LANGUAGES,Office,Realign office to PERT.,Realign
+113,M,FSI,260700,FSI/TC,THE TRANSITION CENTER - DEAN'S OFFICE,Directorate (Managing Dir),Realign office to PERT.,Realign
+113,M,GTM,210000,GTM,DIRECTOR GENERAL OF THE FOREIGN SERVICE AND DIRECTOR OF GLOBAL TALENT MANAGEMENT,Bureau,Rename Bureau of Personnel and Training (PERT).,Rename
+113,P,IO,167900,USUN/W,"OFF OF THE US PERMANENT REP TO THE UN, WASHINGTON",Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,CT,033510,CT/CVE,OFFICE OF COUNTERING VIOLENT EXTREMISM,Office,Abolish office and transfer continuing functions.,Abolish
+113,P,IO,163600,IO/EDA,OFFICE OF ECONOMIC AND DEVELOPMENT AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+113,P,IO,163700,IO/HRH,OFFICE OF HUMAN RIGHTS AND HUMANITARIAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+113,P,EUR,122600,EUR/PRA,OFFICE OF POLICY AND REGIONAL AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+113,P,CT,033130,CT/SPI,"OFFICE OF STRATEGY, PLANS, AND INITIATIVES",Office,Abolish office and transfer continuing functions.,Abolish
+113,P,EUR,,EUR,SPECIAL ENVOY (BELARUS),Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,NEA,,NEA,SPECIAL ENVOY (PALESTINIAN),Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,NEA,,NEA,SPECIAL ENVOY FOR MIDDLE EAST HUMANITARIAN ISSUES,Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,EUR,,EUR,SPECIAL ENVOY FOR NORTHERN IRELAND,Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,AF,,AF,SPECIAL ENVOY FOR THE HORN OF AFRICA,Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,EUR,,EUR,SPECIAL REPRESENTATIVE (MINSK GROUP - UKRAINE NEGOTIATIONS),Special Office,Abolish office and transfer continuing functions.,Abolish
+113,P,EUR,,EUR,SPECIAL REPRESENTATIVE FOR UKRAINE'S ECONOMIC RECOVERY,Special Office,Abolish office and transfer continuing functions.,Abolish
+114,P,AF,151300,AF/E,DIRECTOR FOR EAST AFRICAN AFFAIRS,Office,Abolish office and transfer continuing functions.,Abolish
+114,P,AF,150102,AF/ERA,OFFICE OF ECONOMIC AND REGIONAL AFFAIRS,Office,Merge office and distribute functions in AF/CE.,Merge
+114,P,AF,150104,AF/RPS,OFFICE OF REGIONAL PEACE AND SECURITY,Office,Merge office and distribute functions into AF/A.,Merge
+114,P,CT,033120,CT/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Merge office and distribute functions to new T/EX.,Merge
+114,P,CT,033220,CT/AEAA,"OFFICE OF AFRICA, EUROPE, THE AMERICAS, AND ASIA",Office,Merge office and distribute functions to P family.,Merge
+114,P,AF,150105,AF/SSS,OFFICE OF SUDAN AND SOUTH SUDAN,Special Office,Merge office into AF/E.,Merge
+114,P,EAP,130400,EAP/EP,OFFICE OF ECONOMIC POLICY,Office,Merge office into EAP/RSP.,Merge
+114,P,NEA,,NEA,US SECURITY COORDINATOR FOR ISRAEL PALESTINIAN AUTHORITY,Special Office,Merge office into Embassy Jerusalem's authority.,Merge
+114,P,CT,033210,CT/SCAN,OFFICE OF SOUTH AND CENTRAL ASIA AND THE NEAR EAST,Office,Merge office into P family.,Merge
+114,P,WHA,110110,WHA/HA,OFFICE OF HAITIAN AFFAIRS,Office,Merge office into WHA/CAR.,Merge
+114,P,EAP,131400,EAP/MLS,OFFICE OF MAINLAND SOUTHEAST ASIA,Office,Merge office with EAP/MTS into new Office of Southeast Asia (EAP/SEA).,Merge
+114,P,NEA,141700,NEA/IR,OFFICE OF IRANIAN AFFAIRS,Office,Merge office with NEA/IQ to create new Office of Iranian and Iraqi Affairs.,Merge
+114,P,NEA,141600,NEA/I,OFFICE OF IRAQI AFFARS,Office,Merge office with NEA/IR to create new Office of Iranian and Iraqi Affairs.,Merge
+114,P,WHA,111500,WHA/CAR,OFFICE OF CARIBBEAN AFFAIRS,Office,Merge office with WHA/HA.,Merge
+114,P,EAP,131500,EAP/MTS,OFFICE OF MARITIME SOUTHEAST ASIA,Office,Merge with EAP/MLS to create new Office of Southeast Asia.,Merge
+114,P,EUR,122400,EUR/RUS,OFFICE OF RUSSIAN AFFAIRS,Office,Merge with EUR/CARC to create new Office of Caucasus and Eastern European Affairs (EUR/RuCas).,Merge
+114,P,EUR,122500,EUR/EE,OFFICE OF EASTERN EUROPEAN AFFAIRS,Office,Merge with EUR/CE to create Office of Eastern and Central European Affairs (EE/ECE).,Merge
+114,P,EUR,121500,EUR/CE,OFFICE OF CENTRAL EUROPEAN AFFAIRS,Office,Merge with EUR/EE to create Office of Eastern and Central European Affairs (EE/ECE).,Merge
+114,P,EUR,122300,EUR/CARC,OFFICE OF CAUCASUS AFFAIRS AND REGIONAL CONFLICT,Office,Merge with EUR/RUS to create new Office of Caucasus and Eastern European Affairs (EUR/RuCas).,Merge
+114,P,EUR,122200,EUR/SE,OFFICE OF SOUTHERN EUROPEAN AFFAIRS,Office,Merge with EUR/SCE to create new Office of Balkans and Southen European Affairs.,Merge
+114,P,IO,161300,IO/MSP,OFFICE OF MULTILATERAL STRATEGY AND PERSONNEL,Office,Merge with Office of Management Policy and Resources (IO/MPR).,Merge
+114,P,IO,162200,IO/MPR,OFFICE OF MANAGEMENT POLICY AND RESOURCES,Office,Merge with Office of Multilateral Strategy and Personnel (IO/MSP).,Merge
+114,P,IO,162100,IO/PKO,OFFICE OF PEACEKEEPING OPERATIONS,Office,"Merge with Sanctions and Counterterrorism (IO/SCT), CT Office of Multilateral Affairs (CT/MA).",Merge
+114,P,CT,033320,CT/MA,OFFICE OF MULTILATERAL AFFAIRS,Office,"Merge with Sanctions and Counterterrorism (IO/SCT), UN Peacekeeping Operations (IO/PKO).",Merge
+114,P,IO,162400,IO/SCT,OFFICE OF SANCTIONS & COUNTERTERRORISM,Office,"Merge with UN Peacekeeping Operations (IO/PKO), CT Office of Multilateral Affairs (CT/MA).",Merge
+114,P,SCA,146300,SCA/STA,OFFICE OF SECURITY AND TRANSNATIONAL AFFAIRS,Office,Rename to Office of Foreign Assistance (SCA/FA).,Rename
+114,P,CT,033010,CT,"COORDINATOR, BUREAU OF COUNTERTERRORISM",Bureau,Realign under U/S for Arms Control and International Security (T).,Realign
+114,P,CT,033340,CT/CTFD,OFFICE OF COUNTERTERRORISM FINANCE AND DESIGNATIONS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+114,P,CT,033310,CT/HSTP,OFFICE OF HOMELAND SECURITY AND TECHNICAL POLICY,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+114,P,CT,033410,CT/MCCR,OFFICE OF MILITARY COORDINATION AND CRISIS RESPONSE,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+114,P,CT,033430,CT/P,OFFICE OF PROGRAMS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+114,P,CT,033610,CT/SECI,OFFICE OF SPECIAL ENVOY FOR GLOBAL COALITION TO DEFEAT ISIS,Special Office,Realign under U/S for Arms Control and International Security (T).,Realign
+115,P,CT,033420,CT/TPOP,OFFICE OF TECHNICAL PROGRAMS AND OPERATIONS POLICY,Office,Realign under for Arms Control and International Security (T).,Realign
+115,P,CT,033520,CT/TD,OFFICE OF TERRORIST DETENTIONS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+115,P,CT,033330,CT/TSI,OFFICE OF TERRORIST SCREENING AND INTERDICTION PROGRAMS,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+115,R,ECA,233200,ECA/P/K,OFFICE OF POLICY,Office,Abolish office and transfer continuing functions.,Abolish
+115,E,S,,E/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,New family-level EX office formed by consolidating bureau-level EX functions not transferred to M shared services offices.,New
+115,S,,,F/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,New family-level EX office.,New
+115,S,L,040803,L/ASCA,"AFGHANISTAN, PAKISTAN, AND SOUTH ASIAN AFFAIRS",Office,No significant change.,No significant change
+115,M,A,208200,A/GO/PST/ALS,ALLOWANCES OFFICE,Office,No significant change.,No significant change
+115,R,ECA,233100,ECA/P/A,ALUMNI AFFAIRS OFFICE,Office,No significant change.,No significant change
+115,M,DT,188500,DT/ES/ADD,APPLICATION DESIGN & DELIVERY OFFICE,Office,No significant change.,No significant change
+115,M,A,201000,A,ASSISTANT SECRETARY FOR ADMINISTRATION,Bureau,No significant change.,No significant change
+115,M,BP,088010,BP,ASSISTANT SECRETARY FOR BUDGET AND PLANNING,Bureau,No significant change.,No significant change
+115,M,CA,280100,CA,ASSISTANT SECRETARY FOR CONSULAR AFFAIRS,Bureau,No significant change.,No significant change
+115,M,DS,170100,DS,ASSISTANT SECRETARY FOR DIPLOMATIC SECURITY,Bureau,No significant change.,No significant change
+115,R,ECA,230000,ECA,ASSISTANT SECRETARY FOR EDUCATION AND CULTURAL AFFAIRS,Bureau,No significant change.,No significant change
+115,R,GPA,100000,GPA,ASSISTANT SECRETARY FOR GLOBAL PUBLIC AFFAIRS,Bureau,No significant change.,No significant change
+115,S,INR,060100,INR,ASSISTANT SECRETARY FOR INTELLIGENCE AND RESEARCH,Bureau,No significant change.,No significant change
+115,S,H,070100,H,ASSISTANT SECRETARY FOR LEGISLATIVE AFFAIRS,Bureau,No significant change.,No significant change
+115,T,PM,014010,PM,ASSISTANT SECRETARY FOR POLITICAL-MILITARY AFFAIRS,Bureau,No significant change.,No significant change
+115,S,L,042400,L/BA,BUILDINGS AND ACQUISITIONS,Office,No significant change.,No significant change
+115,M,CGFS,082200,CGFS/CIO,CHIEF INFORMATION OFFICER DIRECTORATE,Directorate (Managing Dir),No significant change.,No significant change
+115,M,DT,180000,DT,"CHIEF INFORMATION OFFICER, BUREAU OF DIPLOMATIC TECHNOLOGY",Bureau,No significant change.,No significant change
+115,M,MED,016000,MED,"CHIEF MEDICAL OFFICER, BUREAU OF MEDICAL SERVICES",Bureau,No significant change.,No significant change
+115,M,DS,178300,DS/TIA/CC,COMMAND CENTER,Office,No significant change.,No significant change
+115,M,A,208400,A/GO/PST/CR,COMMISSARY AND RECREATION OFFICE,Office,Abolish office and transfer continuing functions.,Abolish
+115,M,CGFS,080100,CGFS,"COMPTROLLER, BUREAU OF THE COMPTROLLER AND GLOBAL FINANCIAL SERVICES",Bureau,No significant change.,No significant change
+115,M,OBO,248000,OBO/CSM,CONSTRUCTION AND SECURITY MANAGEMENT,Directorate (Managing Dir),No significant change.,No significant change
+115,S,L,041900,L/CA,CONSULAR AFFAIRS,Office,No significant change.,No significant change
+115,S,S,015000,C,COUNSELOR OF THE DEPARTMENT,Principal Office,No significant change.,No significant change
+115,M,DT,188200,DT/ES/CCS,CUSTOMER CARE AND SUPPORT OFFICE,Office,No significant change.,No significant change
+115,M,DS,175000,DS/C,DAS AND ASSISTANT DIRECTOR FOR COUNTERMEASURES,Deputate (DAS),No significant change.,No significant change
+115,M,DS,170600,DS/DSS,"DAS FOR DIPL SECURITY & DIR, DIPL SECURITY SERVICE",Deputate (DAS),No significant change.,No significant change
+116,M,A,220000,A/DOES,DAS OF DOMESTIC OPERS & EMER SERVICES OVERVIEW,Deputate (DAS),No significant change.,No significant change
+116,M,A,206000,A/GO,DAS OF GLOBAL OPERATIONS,Deputate (DAS),No significant change.,No significant change
+116,M,DT,189000,DT/EI,DCIO FOR ENTERPRISE INFRASTRUCTURE,Deputate (DAS),No significant change.,No significant change
+116,M,DT,188000,DT/ES,DCIO FOR ENTERPRISE SERVICES,Deputate (DAS),No significant change.,No significant change
+116,M,DS,176000,DS/CTS,DEP ASST SEC & ASST DIR FOR CYBER & TECH SECURITY,Deputate (DAS),No significant change.,No significant change
+116,M,DS,171000,DS/DO,DEP ASST SEC AND ASST DIR FOR DOMESTIC OPERATIONS,Deputate (DAS),No significant change.,No significant change
+116,M,DS,170700,DS/HTP,DEP ASST SEC AND ASST DIR FOR HIGH THREAT PROGRAMS,Deputate (DAS),No significant change.,No significant change
+116,M,DS,177000,DS/IP,DEP ASST SEC AND ASST DIR FOR INTL PROGRAMS,Deputate (DAS),No significant change.,No significant change
+116,M,DS,178000,DS/TIA,DEP ASST SEC AND ASST DIR FOR THRT INVST AND ANALY,Deputate (DAS),No significant change.,No significant change
+116,M,DS,173000,DS/T,DEP ASST SEC AND ASST DIR FOR TRAINING,Deputate (DAS),No significant change.,No significant change
+116,M,CA,281000,CA/PPT,DEP ASST SEC FOR PASSPORT SERVICES,Deputate (DAS),No significant change.,No significant change
+116,R,ECA,232000,ECA/PE,DEP ASST SEC FOR PROFESSIONAL & CULTURAL EXCHANGES,Deputate (DAS),No significant change.,No significant change
+116,M,A,224000,A/SKS,DEP ASST SEC FOR SHARED KNOWLEDGE SERVICES,Deputate (DAS),No significant change.,No significant change
+116,M,CA,282000,CA/VO,DEP ASST SEC FOR VISA SERVICES,Deputate (DAS),No significant change.,No significant change
+116,T,ISN,197300,ISN/NP,DEP ASST SECRETARY FOR NONPROLIFERATION POLICY,Deputate (DAS),No significant change.,No significant change
+116,M,CA,284000,CA/OCS,DEP ASST SECRETARY FOR OVERSEAS CITIZENS SERVICE,Deputate (DAS),No significant change.,No significant change
+116,M,DT,185000,DT/CO,DEP CIO FOR CYBER OPERATIONS,Deputate (DAS),No significant change.,No significant change
+116,R,ECA,231000,ECA/A,DEPUTY ASSISTANT SECRETARY FOR ACADEMIC PROGRAMS,Deputate (DAS),No significant change.,No significant change
+116,S,INR,063000,INR/GA,DEPUTY ASSISTANT SECRETARY FOR GLOBAL ANALYSIS,Deputate (DAS),No significant change.,No significant change
+116,R,GPA,102000,GPA/GM,DEPUTY ASSISTANT SECRETARY FOR GLOBAL MEDIA,Deputate (DAS),No significant change.,No significant change
+116,S,INR,064000,INR/IPC,DEPUTY ASSISTANT SECRETARY FOR INTELLIGENCE POLICY AND COORDINATION,Deputate (DAS),No significant change.,No significant change
+116,S,INR,062000,INR/RA,DEPUTY ASSISTANT SECRETARY FOR REGIONAL ANALYSIS,Deputate (DAS),No significant change.,No significant change
+116,R,GPA,103000,GPA/RA,DEPUTY ASSISTANT SECRETARY FOR RESEARCH & ANALYTIC,Deputate (DAS),No significant change.,No significant change
+116,R,GPA,104000,GPA/DC,DEPUTY ASST SECRETARY FOR DIGITAL CONTENT,Deputate (DAS),No significant change.,No significant change
+116,S,S,011200,D,DEPUTY SECRETARY OF STATE,Principal Office,No significant change.,No significant change
+116,S,S,011300,D-MR,DEPUTY SECRETARY OF STATE FOR MANAGEMENT AND RESOURCES,Principal Office,No significant change.,No significant change
+116,S,L,041800,L/DL,DIPLOMATIC LAW AND LITIGATION,Office,No significant change.,No significant change
+116,M,OBO,241000,OBO,"DIRECTOR, BUREAU OF OVERSEAS BUILDINGS OPERATIONS",Bureau,No significant change.,No significant change
+116,M,OFM,012900,OFM,"DIRECTOR, OFFICE OF FOREIGN MISSIONS",Bureau,No significant change.,No significant change
+116,M,MED,016200,MED/CP,DIRECTORATE FOR CLINICAL PROGRAMS,Deputate (DAS),No significant change.,No significant change
+116,M,MED,016300,MED/MH,DIRECTORATE FOR MENTAL HEALTH PROGRAMS,Deputate (DAS),No significant change.,No significant change
+116,M,MED,016800,MED/DO,DIRECTORATE FOR OPERATIONS,Deputate (DAS),No significant change.,No significant change
+117,T,PM,014800,PM/DDTC,DIRECTORATE OF DEFENSE TRADE CONTROLS,Deputate (DAS),No significant change.,No significant change
+117,M,MED,016900,MED/DO/OM,DIRECTORATE OF OPERATIONAL MEDICINE,Directorate (Managing Dir),No significant change.,No significant change
+117,M,MED,016030,MED/PD,DIRECTORATE OF THE PRINCIPAL DEPUTY,Deputate (DAS),No significant change.,No significant change
+117,S,L,040802,L/EAP,EAST ASIAN AND PACIFIC AFFAIRS,Office,No significant change.,No significant change
+117,S,L,040700,L/EB,ECONOMIC AND BUSINESS AFFAIRS,Office,No significant change.,No significant change
+117,S,L,042300,L/EMP,EMPLOYMENT LAW,Office,No significant change.,No significant change
+117,S,L,042301,L/EFD,ETHICS AND FINANCIAL DISCLOSURE,Office,No significant change.,No significant change
+117,S,L,040800,L/EUR,EUROPEAN AFFAIRS,Office,No significant change.,No significant change
+117,S,S,010623,S/ES-ET,EXECTECH,Special Office,No significant change.,No significant change
+117,M,CGFS,084200,CGFS/FPRA,"FINANCIAL POLICY, REPORTING, AND ANALYSIS DIRECTORATE",Directorate (Managing Dir),No significant change.,No significant change
+117,S,S,011102,S/P-FAPB,FOREIGN AFFAIRS POLICY BOARD,Special Office,No significant change.,No significant change
+117,S,S,,S/FSGB,FOREIGN SERVICE GREIVANCE BOARD,Special Office,No significant change.,No significant change
+117,M,CA,280300,CA/FO,"FRAUD PREVENT, PUBLIC &CONGRESSL AFFAIRS OVERSIGHT",Deputate (DAS),No significant change.,No significant change
+117,S,L,042500,L/GM,GENERAL MANAGEMENT,Office,No significant change.,No significant change
+117,M,GTM,210030,GTM/GCLO,GLOBAL COMMUNITY LIAISON OFFICE,Office,No significant change.,No significant change
+117,M,CGFS,086100,CGFS/GC,GLOBAL COMPENSATION DIRECTORATE,Directorate (Managing Dir),No significant change.,No significant change
+117,M,CGFS,086300,CGFS/F,GLOBAL FINANCIAL OPERATIONS DIRECTORATE,Directorate (Managing Dir),No significant change.,No significant change
+117,M,A,209200,A/GO/SP/GF,GLOBAL FLEET OFFICE,Office,No significant change.,No significant change
+117,M,GTM,210500,GTM/G,GRIEVANCE STAFF,Office,No significant change.,No significant change
+117,M,DT,188400,DT/ES/IS,IDENTITY SERVICES OFFICE,Office,No significant change.,No significant change
+117,M,M,012100,M,IMMEDIATE OFFICE OF THE UNDER SECRETARY FOR MANAGEMENT,Bureau,No significant change.,No significant change
+117,M,DT,189200,DT/EI/IM,INFRASTRUCTURE MANAGEMENT OFFICE,Office,No significant change.,No significant change
+117,M,DT,189100,DT/EI/ISF,INFRASTRUCTURE STRATEGY & FINANCE OFFICE,Office,No significant change.,No significant change
+117,S,OIG,094100,OIG,INSPECTOR GENERAL,Bureau,No significant change.,No significant change
+117,S,L,040500,L/CID,INTERNATIONAL CLAIMS AND INVESTMENT DISPUTES,Office,No significant change.,No significant change
+117,R,GPA,102200,GPA/GM/IME,INTERNATIONAL MEDIA ENGAGEMENT OFFICE,Office,No significant change.,No significant change
+117,S,L,040300,L/AN,L/AFRICAN AND NEAR EASTERN AFFAIRS,Office,No significant change.,No significant change
+117,S,L,042100,L/LEI,LAW ENFORCEMENT AND INTELLIGENCE,Office,No significant change.,No significant change
+117,S,L,040100,L,LEGAL ADVISER,Bureau,No significant change.,No significant change
+117,S,L,044001,L/LFA,LEGISLATION AND FOREIGN ASSISTANCE,Office,No significant change.,No significant change
+117,M,A,226000,A/SKS/IAP,MANAGING DIR FOR INFORMATION ACCESS PROGS,Directorate (Managing Dir),No significant change.,No significant change
+117,M,A,225000,A/SKS/PPKM,"MANAGING DIR FOR PRIVACY, POLICY, & KNOWLEDGE MGMT",Directorate (Managing Dir),No significant change.,No significant change
+118,M,MED,016201,MED/CP/CS,MANAGING DIRECTOR FOR CLINICAL SERVICES,Directorate (Managing Dir),No significant change.,No significant change
+118,M,A,209000,A/GO/SP,MANAGING DIRECTOR FOR STRATEGY AND POLICY FUTURE,Directorate (Managing Dir),No significant change.,No significant change
+118,M,A,221000,A/DOES/ES,MANAGING DIRECTOR OF ENTERPRISE SERVICES,Office,No significant change.,No significant change
+118,M,A,207000,A/GO/OPS,MANAGING DIRECTOR OF LOGISTICS OPERATIONS,Directorate (Managing Dir),No significant change.,No significant change
+118,M,A,208000,A/GO/PST,MANAGING DIRECTOR OF POST SUPPORT AND TRAVEL,Directorate (Managing Dir),No significant change.,No significant change
+118,M,A,223000,A/DOES/RP,MANAGING DIRECTOR OF REAL PROPERTY,Directorate (Managing Dir),No significant change.,No significant change
+118,M,CA,281350,CA/PPT/I,"MANAGING DIRECTOR, PASSPORT ISSUANCE OPERATIONS",Directorate (Managing Dir),No significant change.,No significant change
+118,M,CA,281010,CA/PPT/S,"MANAGING DIRECTOR, PASSPORT SUPPORT OPERATIONS",Directorate (Managing Dir),No significant change.,No significant change
+118,M,MED,016031,MED/PD/MSSO,MEDICAL SPECIALISTS STAFF OFFICE,Office,No significant change.,No significant change
+118,M,DT,188300,DT/ES/MCS,MESSAGING AND COLLABORATION SERV OFFICE,Office,No significant change.,No significant change
+118,M,DT,189300,DT/EI/NT,NETWORK TECHNOLOGIES OFFICE,Office,No significant change.,No significant change
+118,S,L,042900,L/NPA,NONPROLIFERATION AND ARMS CONTROL,Office,No significant change.,No significant change
+118,S,L,041600,L/OES,"OCEANS, INTERNATIONAL ENVIRONMENTAL AND SCIENTIFIC AFFAIRS",Office,No significant change.,No significant change
+118,M,CA,284100,CA/OCS/ACS,OFF OF AMER CITIZENS SERVICES & CRISIS MANAGEMENT,Office,No significant change.,No significant change
+118,M,A,226500,A/SKS/IAP/CD,OFF OF CLASSIFICATION POLICY & DECLASS REVIEW,Office,No significant change.,No significant change
+118,T,ISN,197110,ISN/ISP/CPI,OFF OF COUNTERPROLIFERATION INITIATIVES,Office,No significant change.,No significant change
+118,M,DS,176100,DS/CTS/CMO,OFF OF CYBER MONITORING AND OPERATIONS,Office,No significant change.,No significant change
+118,T,ISN,197240,ISN/NPP/ECC,OFF OF EXPORT CONTROLS COOPERATION,Office,No significant change.,No significant change
+118,T,ISN,197270,ISN/NPP/NDF,OFF OF NONPROLIFERATION DISARMAMENT FUND,Office,No significant change.,No significant change
+118,R,ECA,230018,ECA/EC/P,OFF OF PRIVATE SECTOR EXCHANGE POLCY & SUPPORT PRG,Office,Abolish office and transfer continuing functions.,Abolish
+118,M,OBO,244600,OBO/PDCS/PDC,OFF OF PROJECT DEVELOPMENT AND COORDINATION,Office,No significant change.,No significant change
+118,M,DS,178400,DS/TIA/PII,OFF OF PROTECTIVE INTELLIGENCE INVESTIGATIONS,Office,No significant change.,No significant change
+118,M,OBO,243600,OBO/OPS/SHEM,"OFF OF SAFETY, HEALTH AND ENVIRONMENTAL MGTMNT",Office,No significant change.,No significant change
+118,R,ECA,230010,ECA/EC,OFF OF THE DEPUTY ASST SEC FOR PRIV SECTOR EXCHANG,Deputate (DAS),No significant change.,No significant change
+118,R,ECA,231100,ECA/A/E,OFFICE OF ACADEMIC EXCHANGE PROGRAMS,Office,No significant change.,No significant change
+118,M,CA,281040,CA/PPT/S/AFO,OFFICE OF ACCEPTANCE FACILTY OVERSIGHT,Office,No significant change.,No significant change
+118,M,GTM,216500,GTM/OAA,OFFICE OF ACCESSIBILITY AND ACCOMMODATIONS,Office,No significant change.,No significant change
+118,M,CGFS,086324,CGFS/F/AOD,OFFICE OF ACCOUTING OPERATIONS - DOMESTIC,Office,No significant change.,No significant change
+118,M,CGFS,086320,CGFS/F/AOO,OFFICE OF ACCOUTING OPERATIONS - OVERSEAS,Office,No significant change.,No significant change
+118,M,OBO,247300,OBO/PRE/OAD,OFFICE OF ACQUISITIONS AND DISPOSALS,Office,No significant change.,No significant change
+118,M,CA,281030,CA/PPT/S/A,OFFICE OF ADJUDICATION,Office,No significant change.,No significant change
+118,R,ECA,233500,ECA/P/AS,OFFICE OF AMERICAN SPACES,Office,No significant change.,No significant change
+119,S,INR,062100,INR/AF,OFFICE OF ANALYSIS FOR AFRICA,Office,No significant change.,No significant change
+119,S,INR,062300,INR/EAP,OFFICE OF ANALYSIS FOR EAST ASIA AND THE PACIFIC,Office,No significant change.,No significant change
+119,S,INR,062500,INR/NEA,OFFICE OF ANALYSIS FOR NEAR EAST AFFAIRS,Office,No significant change.,No significant change
+119,S,INR,063700,INR/SPM,"OFFICE OF ANALYSIS FOR STRATEGIC, PROLIFERATION, AND MILITARY ISSUES",Office,No significant change.,No significant change
+119,S,INR,063600,INR/TNC,"OFFICE OF ANALYSIS FOR TERRORISM, NARCOTICS, AND CRIME",Office,No significant change.,No significant change
+119,S,INR,062200,INR/WHA,OFFICE OF ANALYSIS FOR WESTERN HEMISPHERE AFFAIRS,Office,No significant change.,No significant change
+119,R,GPA,103200,GPA/RA/AN,OFFICE OF ANALYTICS,Office,No significant change.,No significant change
+119,M,CGFS,082220,CGFS/CIO/ACG,"OFFICE OF ANALYTICS, CYBER, AND GOVERNMENT SYSTEMS",Office,No significant change.,No significant change
+119,M,DS,173100,DS/T/ATA,OFFICE OF ANTI-TERRORISM ASST PROGRAM,Office,No significant change.,No significant change
+119,M,OBO,243300,OBO/OPS/AM,OFFICE OF AREA MANAGEMENT,Office,No significant change.,No significant change
+119,M,OBO,243200,OBO/OPS/ART,OFFICE OF ART IN EMBASSIES,Office,No significant change.,No significant change
+119,M,DT,185400,DT/CO/A&A,OFFICE OF ASSESSMENT AND AUTHORIZATION,Office,No significant change.,No significant change
+119,M,GTM,213100,GTM/TAC/BEX,OFFICE OF ASSESSMENT AND BOARD OF EXAMINERS,Office,No significant change.,No significant change
+119,S,OIG,094300,OIG/AUD,OFFICE OF AUDITS,Office,No significant change.,No significant change
+119,M,BP,088200,BP/OBA,OFFICE OF BUDGET AND ANALYSIS,Office,No significant change.,No significant change
+119,M,GTM,214000,GTM/CDA,OFFICE OF CAREER DEVELOPMENT & ASSIGNMENTS,Office,No significant change.,No significant change
+119,M,GTM,210005,GTM/OCA,OFFICE OF CASUALTY ASSISTANCE,Office,No significant change.,No significant change
+119,M,CA,284200,CA/OCS/CI,OFFICE OF CHILDREN'S ISSUES,Office,No significant change.,No significant change
+119,R,ECA,232100,ECA/PE/C,OFFICE OF CITIZEN EXCHANGES,Office,No significant change.,No significant change
+119,M,CGFS,086330,CGFS/F/C,OFFICE OF CLAIMS,Office,No significant change.,No significant change
+119,S,INR,064300,INR/CTP,OFFICE OF COLLECTION AND TECHNICAL PROGRAMS,Office,No significant change.,No significant change
+119,S,OIG,094120,OIG/CPA,OFFICE OF CONGRESSIONAL AND PUBLIC AFFAIRS,Office,No significant change.,No significant change
+119,M,OBO,248100,OBO/CSM/CM,OFFICE OF CONSTRUCTION MANAGEMENT,Office,No significant change.,No significant change
+119,S,INR,064200,INR/CML,OFFICE OF CONSULAR AND MANAGEMENT LIAISON,Office,No significant change.,No significant change
+119,T,ISN,197260,ISN/NPP/CTR,OFFICE OF COOPERATIVE THREAT REDUCTION,Office,No significant change.,No significant change
+119,M,OBO,244800,OBO/PDCS/COST,OFFICE OF COST MANAGEMENT,Office,No significant change.,No significant change
+119,M,DS,171500,DS/DO/CI,OFFICE OF COUNTERINTELLIGENCE,Office,No significant change.,No significant change
+119,M,A,209300,A/GO/SP/CERM,OFFICE OF CRITICAL ENVIRONMENT AND RISK MANAGEMENT,Office,No significant change.,No significant change
+119,M,GTM,214900,GTM/CSTM,OFFICE OF CS TALENT MANAGEMENT,Office,No significant change.,No significant change
+119,M,OBO,243400,OBO/OPS/CH,OFFICE OF CULTURAL HERITAGE,Office,No significant change.,No significant change
+119,S,INR,063100,INR/CET,OFFICE OF CYBER AFFAIRS AND EMERGING TECHNOLOGY,Office,No significant change.,No significant change
+119,M,DS,176300,DS/CTS/CTI,OFFICE OF CYBER THREAT AND INVESTIGATIONS,Office,No significant change.,No significant change
+120,T,PM,014600,PM/DI,OFFICE OF DEFENSE INTEGRATION,Office,No significant change.,No significant change
+120,T,PM,014880,PM/DDTC/DTCC,OFFICE OF DEFENSE TRADE CONTROLS COMPLIANCE,Office,No significant change.,No significant change
+120,T,PM,014830,PM/DDTC/DTCL,OFFICE OF DEFENSE TRADE CONTROLS LICENSING,Office,No significant change.,No significant change
+120,T,PM,014810,PM/DDTC/DTCM,OFFICE OF DEFENSE TRADE CONTROLS MANAGEMENT,Office,No significant change.,No significant change
+120,T,PM,014820,PM/DDTC/DTCP,OFFICE OF DEFENSE TRADE CONTROLS POLICY,Office,No significant change.,No significant change
+120,M,A,223300,A/DOES/RP/DC,OFFICE OF DESIGN AND CONSTRUCTIONS,Office,No significant change.,No significant change
+120,M,OBO,244200,OBO/PDCS/DE,OFFICE OF DESIGN AND ENGINEERING,Office,No significant change.,No significant change
+120,M,DS,175600,DS/C/DC,OFFICE OF DIPLOMATIC COURIER SERVICES,Office,No significant change.,No significant change
+120,M,A,207400,A/GO/OPS/DPM,OFFICE OF DIPLOMATIC POUCH AND MAIL,Office,No significant change.,No significant change
+120,M,DS,171700,DS/DO/DFP,OFFICE OF DOMESTIC FACILITIES PROTECTION,Office,No significant change.,No significant change
+120,M,CA,282900,CA/VO/DO,OFFICE OF DOMESTIC OPERATIONS,Office,No significant change.,No significant change
+120,M,CGFS,080130,CGFS/EDCS,OFFICE OF EMERGENCIES IN THE DIPLOMATIC AND CONSULAR SERVICE,Office,No significant change.,No significant change
+120,M,A,220200,A/DOES/OEM,OFFICE OF EMERGENCY MANAGEMENT,Office,No significant change.,No significant change
+120,M,MED,016310,MED/MH/ECS,OFFICE OF EMPLOYEE CONSULTATION SERVICES,Office,No significant change.,No significant change
+120,M,GTM,216000,GTM/ER,OFFICE OF EMPLOYEE RELATIONS,Office,No significant change.,No significant change
+120,R,ECA,231200,ECA/A/L,OFFICE OF ENGLISH LANGUAGE PROGRAMS,Office,No significant change.,No significant change
+120,S,OIG,094800,OIG/ESP,OFFICE OF EVALUATIONS AND SPECIAL PROJECTS,Office,No significant change.,No significant change
+120,M,MED,016220,MED/CP/CS/E,OFFICE OF EXAMINATIONS,Office,No significant change.,No significant change
+120,R,ECA,230012,ECA/EC/CU,OFFICE OF EXCHANGE COORDINATION AND COMPLIANCE,Office,No significant change.,No significant change
+120,M,OBO,243500,OBO/OPS/FAC,OFFICE OF FACILITY MANAGEMENT,Office,No significant change.,No significant change
+120,M,A,223100,A/DOES/RP/FM,OFFICE OF FACILITY MANAGEMENT SERVICES,Office,No significant change.,No significant change
+120,M,CGFS,084230,CGFS/FPRA/FAFM,OFFICE OF FEDERAL ASSISTANCE FINANICIAL MANAGEMENT,Office,No significant change.,No significant change
+120,M,DS,172000,DS/DO/FLD,OFFICE OF FIELD OFFICE MANAGEMENT,Office,No significant change.,No significant change
+120,M,CA,282300,CA/VO/F,OFFICE OF FIELD OPERATIONS,Office,No significant change.,No significant change
+120,M,CGFS,084210,CGFS/FPRA/FP,OFFICE OF FINANCIAL POLICY,Office,No significant change.,No significant change
+120,M,CGFS,084220,CGFS/FPRA/FRA,OFFICE OF FINANCIAL REPORTING AND ANALYSIS,Office,No significant change.,No significant change
+120,M,OBO,243800,OBO/OPS/FIRE,OFFICE OF FIRE PROTECTION,Office,No significant change.,No significant change
+120,M,A,226100,A/SKS/IAP/FC,OFFICE OF FOIA CASE PROCESSING,Office,No significant change.,No significant change
+120,M,MED,016230,MED/CP/FP,OFFICE OF FOREIGN PROGRAMS,Office,No significant change.,No significant change
+120,M,CA,280320,CA/FO/FP,OFFICE OF FRAUD PREVENTION PROGRAMS,Office,No significant change.,No significant change
+120,S,OIG,094200,OIG/OGC,OFFICE OF GENERAL COUNSEL,Office,No significant change.,No significant change
+120,M,A,221100,A/DOES/ES/GS,OFFICE OF GENERAL SERVICES MANAGEMENT,Office,No significant change.,No significant change
+121,M,CGFS,086210,CGFS/DO,OFFICE OF GLOBAL DISBURSING OPERATIONS,Office,No significant change.,No significant change
+121,M,DT,186200,DT/ECISO/GITR,OFFICE OF GLOBAL INFORMATION TECHNOLOGY RISK,Office,No significant change.,No significant change
+121,M,A,221200,A/DOES/ES/GP,OFFICE OF GLOBAL PUBLISHING SOLUTIONS,Office,No significant change.,No significant change
+121,M,MED,016240,MED/CP/HS,OFFICE OF HEALTH AND SAFETY,Office,No significant change.,No significant change
+121,M,DT,185200,DT/CO/ISSO,OFFICE OF INFO SYS SEC OFF (ISSO) OVERSIGHT,Office,No significant change.,No significant change
+121,M,A,226200,A/SKS/IAP/IA,OFFICE OF INFORMATION ACCESS LIAISON,Office,No significant change.,No significant change
+121,M,CA,282010,CA/VO/I,OFFICE OF INFORMATION MANAGEMENT AND LIAISON,Office,No significant change.,No significant change
+121,M,DS,179100,DS/SI/IS,OFFICE OF INFORMATION SECURITY,Directorate (Managing Dir),No significant change.,No significant change
+121,S,OIG,094600,OIG/ISP,OFFICE OF INSPECTIONS,Office,No significant change.,No significant change
+121,M,GTM,213200,GTM/TAC/IPO,OFFICE OF INTAKE PLANNING AND ONBOARDING,Office,No significant change.,No significant change
+121,M,DS,178200,DS/TIA/ITA,OFFICE OF INTELLIGENCE AND THREAT ANALYSIS,Office,No significant change.,No significant change
+121,S,INR,064400,INR/OPS,OFFICE OF INTELLIGENCE OPERATIONS AND OVERSIGHT,Office,No significant change.,No significant change
+121,M,CGFS,080300,CGFS/ICAS,OFFICE OF INTERNATIONAL COOPERATIVE ADMINISTRATIVE SUPPORT SERVICES,Office,No significant change.,No significant change
+121,R,ECA,232200,ECA/PE/V,OFFICE OF INTERNATIONAL VISITORS,Office,No significant change.,No significant change
+121,M,DS,171900,DS/DO/INV,OFFICE OF INVESTIGATIONS,Office,No significant change.,No significant change
+121,S,OIG,094400,OIG/INV,OFFICE OF INVESTIGATIONS,Office,No significant change.,No significant change
+121,M,A,225400,A/SKS/PPKM/K,OFFICE OF KNOWLEDGE & LIBRARY MANAGEMENT,Office,No significant change.,No significant change
+121,M,A,226300,A/SKS/IAP/LA,OFFICE OF LITIGATION & APPEALS,Office,No significant change.,No significant change
+121,M,CA,281351,CA/PPT/I/MAC,OFFICE OF MANAGEMENT ANALYSIS AND COORDINATION,Office,No significant change.,No significant change
+121,M,CGFS,084100,CGFS/MC,OFFICE OF MANAGEMENT CONTROLS,Office,No significant change.,No significant change
+121,M,GTM,217100,GTM/EX/MR,OFFICE OF MANAGEMENT RESOURCES,Office,No significant change.,No significant change
+121,M,M,012200,M/SS,OFFICE OF MANAGEMENT STRATEGY AND SOLUTIONS,Office,No significant change.,No significant change
+121,M,OBO,247200,OBO/PRE/MPE,OFFICE OF MASTER PLANNING AND EVALUATIONS,Office,No significant change.,No significant change
+121,M,MED,016210,MED/CP/CS/CL,OFFICE OF MEDICAL CLEARANCES,Office,No significant change.,No significant change
+121,M,DS,173300,DS/T/MSD,OFFICE OF MOBILE SECURITY DEPLOYMENT,Office,No significant change.,No significant change
+121,M,DS,178500,DS/TIA/OSN,OFFICE OF OPEN SOURCE INTELLIGENCE,Office,No significant change.,No significant change
+121,M,OFM,012930,OFM/OPS,OFFICE OF OPERATIONS,Office,No significant change.,No significant change
+121,S,INR,063500,INR/OPN,OFFICE OF OPINION RESEARCH,Office,No significant change.,No significant change
+121,M,GTM,211000,GTM/OTA,OFFICE OF ORGANIZATION AND TALENT ANALYTICS,Office,No significant change.,No significant change
+121,M,A,225200,A/SKS/PPKM/O,OFFICE OF ORGANIZATIONAL POLICY,Office,No significant change.,No significant change
+121,S,OIG,094110,OIG/OCO,OFFICE OF OVERSEAS CONTINGENCY OPERATIONS,Office,No significant change.,No significant change
+121,M,GTM,212900,GTM/OE,OFFICE OF OVERSEAS EMPLOYMENT,Office,No significant change.,No significant change
+122,M,MED,016320,MED/MH/MHS,OFFICE OF OVERSEAS MENTAL HEALTH SERVICES,Office,No significant change.,No significant change
+122,M,DS,177400,DS/IP/OPO,OFFICE OF OVERSEAS PROTECTIVE OPERATIONS,Office,No significant change.,No significant change
+122,M,CGFS,086120,CGFS/GC/PPR,OFFICE OF PAY PROCESSING,Office,No significant change.,No significant change
+122,M,CGFS,086110,CGFS/GC/PSP,OFFICE OF PAY SUPPORT,Office,No significant change.,No significant change
+122,M,CGFS,086130,CGFS/GC/PSYS,OFFICE OF PAY SYSTEMS,Office,No significant change.,No significant change
+122,M,GTM,212300,GTM/PE,OFFICE OF PERFORMANCE EVALUATION,Office,No significant change.,No significant change
+122,M,BP,088300,BP/OPP,OFFICE OF PERFRMANCE AND PLANNING,Office,No significant change.,No significant change
+122,M,A,209100,A/GO/SP/PP,OFFICE OF PERSONAL PROPERTY,Office,No significant change.,No significant change
+122,M,DS,179200,DS/SI/PSS,OFFICE OF PERSONNEL SECURITY AND SUITABILITY,Office,No significant change.,No significant change
+122,M,DS,175500,DS/C/PSP,OFFICE OF PHYSICAL SECURITY PROGRAMS,Office,No significant change.,No significant change
+122,M,OFM,012910,OFM/PR,OFFICE OF POLICY & RECIPROCITY,Office,No significant change.,No significant change
+122,M,DT,186100,DT/ECISO/PLT,"OFFICE OF POLICY, LIAISON AND TRAINING OVERSIGHT",Office,No significant change.,No significant change
+122,M,GTM,210600,GTM/PPC,"OFFICE OF POLICY, PLANNING, AND COMM",Office,No significant change.,No significant change
+122,M,A,202500,A/PRI/PTS,OFFICE OF PRESIDENTIAL TRAVEL SUPPORT,Office,No significant change.,No significant change
+122,R,GPA,102100,GPA/GM/PRS,OFFICE OF PRESS OPERATIONS,Office,No significant change.,No significant change
+122,R,ECA,230015,ECA/EC/OPA,OFFICE OF PRIVATE SECTOR EXCHANGE ADMINSTRATION,Office,No significant change.,No significant change
+122,R,ECA,230014,ECA/EC/D,OFFICE OF PRIVATE SECTOR EXCHANGE DESIGNATION,Office,No significant change.,No significant change
+122,M,CA,281100,CA/PPT/S/PMO,OFFICE OF PROG MGT AND OPER SUPPORT,Office,No significant change.,No significant change
+122,M,CGFS,082230,CGFS/CIO/PCM,OFFICE OF PROGRAM AND CUSTOMER MANAGEMENT,Office,No significant change.,No significant change
+122,M,OFM,012950,OFM/PSP,OFFICE OF PROPERTY AND SPECIAL PROJECTS,Office,No significant change.,No significant change
+122,M,DS,171800,DS/DO/P,OFFICE OF PROTECTION,Office,No significant change.,No significant change
+122,M,MED,016910,MED/DO/OM/PM,OFFICE OF PROTECTIVE MEDICINE,Office,No significant change.,No significant change
+122,M,CA,280310,CA/FO/P,OFFICE OF PUBLIC AND CONGRESSIONAL AFFAIRS,Office,No significant change.,No significant change
+122,M,OBO,247500,OBO/PRE/RPL,OFFICE OF REAL PROPERTY LEASING,Office,No significant change.,No significant change
+122,M,A,223200,A/DOES/RP/RS,OFFICE OF REALTY AND SPACE MANAGEMENT,Office,No significant change.,No significant change
+122,M,GTM,213300,GTM/TAC/REC,OFFICE OF RECRUITMENT,Office,No significant change.,No significant change
+122,M,DS,170701,DS/HTP/RD,OFFICE OF REGIONAL DIRECTORS,Office,No significant change.,No significant change
+122,M,DS,177100,DS/IP/RD,OFFICE OF REGIONAL DIRECTORS,Office,No significant change.,No significant change
+122,M,A,207200,A/GO/OPS/RLC,OFFICE OF REGIONAL LOGISTICS CENTER,Office,No significant change.,No significant change
+122,T,PM,014700,PM/PP/RSAT,OFFICE OF REGIONAL SECURITY AND ARMS TRANSFERS,Office,No significant change.,No significant change
+122,M,CGFS,086340,CGFS/F/RR,OFFICE OF REPORTS AND RECONCILIATION,Office,No significant change.,No significant change
+122,R,GPA,103100,GPA/RA/RE,OFFICE OF RESEARCH,Office,No significant change.,No significant change
+123,M,OBO,243900,OBO/OPS/RDF,OFFICE OF RESIDENTIAL DESIGN OF FURNISHINGS,Office,No significant change.,No significant change
+123,M,BP,088100,BP/RPBI,OFFICE OF RESOURCE PLANNING AND BUDGET INFORMATION,Office,No significant change.,No significant change
+123,M,GTM,218000,GTM/RET,OFFICE OF RETIREMENT,Office,No significant change.,No significant change
+123,M,DS,178600,DS/TIA/RFJ,OFFICE OF REWARDS FOR JUSTICE,Office,No significant change.,No significant change
+123,M,CA,282500,CA/VO/SAC,"OFFICE OF SCREENING, ANALYSIS, AND COORDINATION",Office,No significant change.,No significant change
+123,M,A,207300,A/GO/OPS/SL,OFFICE OF SECURE LOGISTICS,Office,No significant change.,No significant change
+123,T,PM,014400,PM/SA,OFFICE OF SECURITY ASSISTANCE,Office,No significant change.,No significant change
+123,M,OBO,248300,OBO/CSM/SM,OFFICE OF SECURITY MANAGEMENT,Office,No significant change.,No significant change
+123,M,DS,175200,DS/C/ST,OFFICE OF SECURITY TECHNOLOGY,Office,No significant change.,No significant change
+123,M,A,226400,A/SKS/IAP/SD,OFFICE OF SPECIAL DOCUMENT PRODUCTION,Office,No significant change.,No significant change
+123,M,DS,171600,DS/DO/OSI,OFFICE OF SPECIAL INVESTIGATIONS,Office,No significant change.,No significant change
+123,M,DS,170702,DS/HTP/SP,OFFICE OF SPECIAL PROGRAMS,Office,No significant change.,No significant change
+123,M,OBO,244700,OBO/PDCS/SPC,OFFICE OF SPECIAL PROJECTS COORDINATION,Office,No significant change.,No significant change
+123,M,MED,016920,MED/DO/OM/SM,OFFICE OF STRATEGIC MEDICAL PREPAREDNESS,Office,No significant change.,No significant change
+123,M,OBO,247100,OBO/PRE/OSP,OFFICE OF STRATEGIC PLANNING,Office,No significant change.,No significant change
+123,M,A,221600,A/DOES/ES/SR,"OFFICE OF STRATEGY, RESOURCES, & POLICY",Office,No significant change.,No significant change
+123,M,CGFS,086140,CGFS/GC/SI,OFFICE OF SYSTEMS INTERFACE,Office,No significant change.,No significant change
+123,M,GTM,215000,GTM/TS,OFFICE OF TALENT SERVICES,Office,No significant change.,No significant change
+123,M,DS,173400,DS/T/TSE,OFFICE OF TECHNICAL SECURITY ENGINEERING,Office,No significant change.,No significant change
+123,S,INR,060110,INR/TIO,OFFICE OF TECHNOLOGY AND INNOVATION,Office,No significant change.,No significant change
+123,M,DS,176200,DS/CTS/TIE,OFFICE OF TECHNOLOGY INNOVATION & ENGINEERING,Office,No significant change.,No significant change
+123,M,DT,181170,DT/PDCIO/OCA,OFFICE OF THE CHIEF ARCHITECT,Office,No significant change.,No significant change
+123,S,S,010200,S/CPR,OFFICE OF THE CHIEF OF PROTOCOL,Office,No significant change.,No significant change
+123,S,H,070500,H/HA,OFFICE OF THE DEPUTY ASSISTANT SECRETARY FOR HOUSE AFFAIRS,Deputate (DAS),No significant change.,No significant change
+123,S,H,070300,H/RGF,"OFFICE OF THE DEPUTY ASSISTANT SECRETARY FOR REGIONAL, GLOBAL, AND FUNCTIONAL AFFAIRS",Deputate (DAS),No significant change.,No significant change
+123,S,H,070400,H/SA,OFFICE OF THE DEPUTY ASSISTANT SECRETARY FOR SENATE AFFAIRS,Deputate (DAS),No significant change.,No significant change
+123,R,ECA,233000,ECA/P,OFFICE OF THE DEPUTY ASST SECRETARY FOR POLICY,Deputate (DAS),No significant change.,No significant change
+123,M,DT,186000,DT/ECISO,OFFICE OF THE ENTERPRISE CHIEF INFORMATION SY OFF,Office,No significant change.,No significant change
+123,M,CA,280200,CA/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+123,M,OBO,245000,OBO/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office and transfer continuing functions. ',Abolish
+123,S,INR,061100,INR/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+123,S,OIG,094500,OIG/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+124,S,S,010630,S/ES-EX,OFFICE OF THE EXECUTIVE DIRECTOR,Special Office,No significant change.,No significant change
+124,S,S,010610,S/ES,OFFICE OF THE EXECUTIVE SECRETARY,Special Office,No significant change.,No significant change
+124,M,DS,173200,DS/T/FASTC,OFFICE OF THE FOREIGN AFFAIRS SEC TRAINING CENTER,Office,No significant change.,No significant change
+124,S,INR,063300,INR/GGI,OFFICE OF THE GEOGRAPHER AND GLOBAL ISSUES,Office,No significant change.,No significant change
+124,M,DS,179300,DS/SI/ITP,OFFICE OF THE INSIDER THREAT PROGRAM,Office,No significant change.,No significant change
+124,S,H,070200,H/PDAS,OFFICE OF THE PRINCIPAL DEPUTY ASSISTANT SECRETARY,Deputate (DAS),No significant change.,No significant change
+124,S,S,101100,S/SPOX,OFFICE OF THE SPOKESPERSON,Office,No significant change.,No significant change
+124,M,A,207100,A/GO/OPS/TM,OFFICE OF TRANSPORTATION MANAGEMENT,Office,No significant change.,No significant change
+124,R,GPA,104100,GPA/DC/VID,OFFICE OF VIDEO,Office,No significant change.,No significant change
+124,T,PM,014200,PM/WRA,OFFICE OF WEAPONS REMOVAL AND ABATEMENT,Office,No significant change.,No significant change
+124,M,M,012110,M/WHL,OFFICE OF WHITE HOUSE LIAISON,Office,No significant change.,No significant change
+124,M,A,225300,A/SKS/PPKM/E,OFFICEOF ENTERPRISE RECORDS MANAGEMENT,Office,No significant change.,No significant change
+124,M,OBO,243000,OBO/OPS,OPERATIONS,Directorate (Managing Dir),No significant change.,No significant change
+124,S,S,010622,S/ES-O,OPERATIONS CENTER,Special Office,No significant change.,No significant change
+124,M,A,208300,A/GO/PST/OS,OVERSEAS SCHOOL OFFICE,Office,No significant change.,No significant change
+124,M,DS,170620,DS/DSS/OSAC,OVERSEAS SECURITY ADVISORY COUNCIL,Office,No significant change.,No significant change
+124,M,OBO,247000,OBO/PRE,PLANNING AND REAL ESTATE,Directorate (Managing Dir),No significant change.,No significant change
+124,R,ECA,233300,ECA/P/CH,POLICY CULTURAL HERITAGE OFFICE,Office,No significant change.,No significant change
+124,M,A,209400,A/GO/SP/PPA,POLICY PLANNING AND ANALYSIS OFFICE,Office,No significant change.,No significant change
+124,S,S,011100,S/P,POLICY PLANNING COUNCIL,Special Office,No significant change.,No significant change
+124,S,L,041100,L/PM,POLITICAL-MILITARY AFFAIRS,Office,No significant change.,No significant change
+124,M,GTM,210015,GTM/PAS,PRESIDENTIAL APPOINTMENTS,Office,No significant change.,No significant change
+124,R,GPA,101000,GPA/PDAS,PRIN DEP ASST SEC FOR GLOBAL AFFAIRS,Deputate (DAS),No significant change.,No significant change
+124,S,INR,061000,INR/PDAS,PRINCIPAL DEPUTY ASSISTANT SECRETARY FOR INTELLIGENCE AND RESEARCH,Deputate (DAS),No significant change.,No significant change
+124,M,CGFS,081000,CGFS/GO,PRINCIPAL DEPUTY COMPTROLLER FOR GLOBAL OPERATIONS,Principal Office,No significant change.,No significant change
+124,M,A,225100,A/SKS/PPKM/P,PRIVACY OFFICE,Office,No significant change.,No significant change
+124,M,DS,179110,DS/IS/APD,PROGRAM APPLICATIONS DIVISION,Office,No significant change.,No significant change
+124,M,OBO,244000,OBO/PDCS,"PROGRAM DEVELOPMENT, COORDINATION, AND SUPPORT",Directorate (Managing Dir),No significant change.,No significant change
+124,M,DS,170610,DS/PA,PUBLIC AFFAIRS,Office,No significant change.,No significant change
+124,S,L,042700,L/PD,PUBLIC DIPLOMACY AND PUBLIC AFFAIRS,Office,No significant change.,No significant change
+124,M,CA,281359,CA/PPT/I/NPCI,REGIONAL DTR NATL PASSPORT CTR OVERSEAS REG,Office,No significant change.,No significant change
+124,S,S,010611,S/ES-S,SECRETARIAT STAFF,Special Office,No significant change.,No significant change
+125,S,S,010000,S,SECRETARY OF STATE,Bureau,No significant change.,No significant change
+125,M,DS,179000,DS/SI,SENIOR COORDINATOR FOR SECURITY INFRASTRUCTURE,Deputate (DAS),No significant change.,No significant change
+125,S,S,011702,S/AR,SPECIAL ENVOY FOR THE ARCTIC,Special Office,No significant change.,No significant change
+125,S,S,010183,S/SPEHA,SPECIAL PRESIDENTIAL ENVOY FOR HOSTAGE AFFAIRS,Special Office,No significant change.,No significant change
+125,M,GTM,213000,GTM/TAC,TALENT ACQUISITION MGMT DIRECTORATE,Directorate (Managing Dir),No significant change.,No significant change
+125,M,A,208100,A/GO/PST/TMP,TRAVEL MANAGEMENT AND POLICY OFFICE,Office,No significant change.,No significant change
+125,S,L,041200,L/T,TREATY AFFAIRS,Office,No significant change.,No significant change
+125,T,S,011600,T,UNDER SECRETARY FOR ARMS CONTROL AND INTERNATIONAL SECURITY,Principal Office,No significant change.,No significant change
+125,M,M,012000,M,UNDER SECRETARY FOR MANAGEMENT,Bureau,No significant change.,No significant change
+125,S,L,041300,L/UNA,UNITED NATIONS AFFAIRS,Office,No significant change.,No significant change
+125,M,CGFS,086350,CGFS/F/WO,WASHINGTON LIAISON OFFICE,Office,No significant change.,No significant change
+125,S,L,040400,L/WHA,WESTERN HEMISPHERE AFFAIRS,Office,No significant change.,No significant change
+125,P,AF,150100,AF,ASSISTANT SECRETARY FOR AFRICAN AFFAIRS,Bureau,No significant change.,No significant change
+125,P,EAP,130100,EAP,ASSISTANT SECRETARY FOR EAST ASIAN AND PACIFIC AFFAIRS,Bureau,No significant change.,No significant change
+125,P,EUR,120100,EUR,ASSISTANT SECRETARY FOR EUROPEAN AND EURASIAN AFFAIRS,Bureau,No significant change.,No significant change
+125,P,IO,160100,IO,ASSISTANT SECRETARY FOR INTERNATIONAL ORGANIZATION AFFAIRS,Bureau,No significant change.,No significant change
+125,P,NEA,140000,NEA,ASSISTANT SECRETARY FOR NEAR EASTERN AFFAIRS,Bureau,No significant change.,No significant change
+125,E,OES,020100,OES,ASSISTANT SECRETARY FOR OCEANS AND INTERNATIONAL ENVIRONMENTAL AND SCIENTIFIC AFFAIRS,Bureau,No significant change.,No significant change
+125,P,SCA,146100,SCA,ASSISTANT SECRETARY FOR SOUTH AND CENTRAL ASIAN AFFAIRS,Bureau,No significant change.,No significant change
+125,P,WHA,110100,WHA,ASSISTANT SECRETARY FOR WESTERN HEMISPHERE AFFAIRS,Bureau,No significant change.,No significant change
+125,R,GPA,106000,GPA/SOE,"DAS FOR STRATEGY, OUTREACH, AND EVENTS",Office,No significant change.,No significant change
+125,E,EB,056000,EB/TFS,DEPUTY ASSISTANT SECRETARY FOR COUNTER THREAT FINANCE AND SANCTIONS,Deputate (DAS),No significant change.,No significant change
+125,E,OES,024000,OES/E,DEPUTY ASSISTANT SECRETARY FOR ENVIRONMENT,Deputate (DAS),No significant change.,No significant change
+125,E,EB,053000,EB/IFD,DEPUTY ASSISTANT SECRETARY FOR INTERNATIONAL FINANCE AND DEVELOPMENT,Deputate (DAS),No significant change.,No significant change
+125,E,OES,022000,OES/O,DEPUTY ASSISTANT SECRETARY FOR OCEANS AND FISHERIES,Deputate (DAS),No significant change.,No significant change
+125,E,EB,051000,EB/TPN,DEPUTY ASSISTANT SECRETARY FOR TRADE POLICY AND NEGOTIATIONS,Deputate (DAS),No significant change.,No significant change
+125,E,EB,055000,EB/TRA,DEPUTY ASSISTANT SECRETARY FOR TRANSPORTATION AFFAIRS,Deputate (DAS),No significant change.,No significant change
+125,P,AF,151000,AF/C,DIRECTOR FOR CENTRAL AFRICAN AFFAIRS,Office,No significant change.,No significant change
+125,P,EAP,130600,EAP/RSP,DIRECTOR FOR REGIONAL AND SECURITY POLICY,Office,No significant change.,No significant change
+125,P,AF,151200,AF/S,DIRECTOR FOR SOUTHERN AFRICAN AFFAIRS,Office,No significant change.,No significant change
+125,P,AF,150200,AF/EX,EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+125,P,NEA,140200,NEA/EX,EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+126,P,EUR,120200,EUR-IO/EX,JOINT EXECUTIVE OFFICE,Office,No significant change.,No significant change
+126,P,EAP,131300,EAP/ANP,"OFF OF AUSTRALIA, NEW ZEALAND, AND PAC ISLAND AFF",Office,No significant change.,No significant change
+126,P,EUR,120800,EUR/RPM,OFF OF EUROPEAN SECURITY AND POLITICAL AFFAIRS,Office,No significant change.,No significant change
+126,P,IO,161200,IO/PAO,OFF OF PUBLIC AFFAIRS AND OUTREACH,Office,No significant change.,No significant change
+126,P,EUR,122100,EUR/SCE,OFF OF SOUTH CENTRAL EUROPEAN AFFAIRS,Office,No significant change.,No significant change
+126,P,IO,163500,IO/STA,OFF OF SPECIALIZED AND TECHNICAL AGENCIES,Office,No significant change.,No significant change
+126,P,EUR,120110,EUR/ACE,OFF OF THE COORD OF U.S. ASST FOR EUR AND EURASIA,Office,No significant change.,No significant change
+126,P,EUR,120300,EUR/SEHI,OFF OF THE SPECIAL ENVOY FOR HOLOCAUST ISSUES,Special Office,No significant change.,No significant change
+126,P,WHA,110600,WHA/USOAS,OFF U.S. PERM REPRESENTATIVE TO THE OAS,Office,No significant change.,No significant change
+126,P,SCA,146500,SCA/A,OFFICE OF AFGHANISTAN AFFAIRS,Office,No significant change.,No significant change
+126,P,WHA,111700,WHA/AND,OFFICE OF ANDEAN AFFAIRS,Office,No significant change.,No significant change
+126,P,NEA,141200,NEA/ARP,OFFICE OF ARABIAN PENINSULA AFFARIS,Office,No significant change.,No significant change
+126,P,NEA,140300,NEA/AC,OFFICE OF ASSISTANCE COORDINATION,Office,No significant change.,No significant change
+126,E,EB,055400,EB/TRA/AN,OFFICE OF AVIATION NEGOTIATIONS,Office,No significant change.,No significant change
+126,E,EB,051100,EB/TPN/BTA,OFFICE OF BILATERAL TRADE AFFAIRS,Office,No significant change.,No significant change
+126,P,WHA,111100,WHA/BSC,OFFICE OF BRAZILIAN AND SOUTHERN CONE AFFAIRS,Office,No significant change.,No significant change
+126,P,WHA,112200,WHA/CAN,OFFICE OF CANADIAN AFFAIRS,Office,No significant change.,No significant change
+126,P,WHA,111600,WHA/CEN,OFFICE OF CENTRAL AMERICAN AND PANAMANIAN AFFAIRS,Office,No significant change.,No significant change
+126,P,SCA,146600,SCA/CEN,OFFICE OF CENTRAL ASIAN AFFAIRS,Office,No significant change.,No significant change
+126,P,EAP,130700,EAP/CHINA,OFFICE OF CHINA COORDINATION,Office,No significant change.,No significant change
+126,E,EB,050500,EB/CBA,OFFICE OF COMMERCIAL AND BUSINESS AFFAIRS,Office,No significant change.,No significant change
+126,E,OES,024200,OES/E/ECW,OFFICE OF CONSERVATION AND WATER,Office,No significant change.,No significant change
+126,P,WHA,110900,WHA/CCA,OFFICE OF CUBAN AFFAIRS,Office,No significant change.,No significant change
+126,E,EB,053200,EB/IFD/ODF,OFFICE OF DEVELOPMENT FINANCE,Office,No significant change.,No significant change
+126,E,OES,024100,OES/E/ENV,OFFICE OF ENVIRONMENTAL QUALITY,Office,No significant change.,No significant change
+126,P,EUR,120900,EUR/ERA,OFFICE OF EUROPEAN UNION AND REGIONAL AFFAIRS,Office,No significant change.,No significant change
+126,P,EAP,130200,EAP/EX,OFFICE OF EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+126,E,EB,056100,EB/TFS/GST,OFFICE OF GLOBAL SANCTIONS AND THREAT FINANCE,Office,No significant change.,No significant change
+126,P,SCA,146800,SCA/IB,OFFICE OF INDIA AND BHUTAN AFFAIRS,Office,No significant change.,No significant change
+126,P,IO,162300,IO/C,OFFICE OF INTERNATIONAL CONFERENCES,Office,No significant change.,No significant change
+126,E,EB,053300,EB/IFD/OIA,OFFICE OF INVESTMENT AFFAIRS,Office,No significant change.,No significant change
+126,P,NEA,141300,NEA/IPA,OFFICE OF ISRAEL AND PALESTINIAN AFFAIRS,Office,No significant change.,No significant change
+127,P,EAP,131200,EAP/J,OFFICE OF JAPANESE AFFAIRS,Office,No significant change.,No significant change
+127,P,EAP,131100,EAP/KM,OFFICE OF KOREAN AND MONGOLIAN AFFAIRS,Office,No significant change.,No significant change
+127,P,NEA,141000,NEA/LEV,OFFICE OF LEVANT AFFAIRS,Office,No significant change.,No significant change
+127,E,EB,053100,EB/IFD/OMA,OFFICE OF MACROECONOMIC AFFAIRS,Office,No significant change.,No significant change
+127,E,OES,022200,OES/O/OMC,OFFICE OF MARINE CONSERVATION,Office,No significant change.,No significant change
+127,P,WHA,111900,WHA/MEX,OFFICE OF MEXICAN AFFAIRS,Office,No significant change.,No significant change
+127,P,WHA,111800,WHA/MA,OFFICE OF MIGRATION AFFAIRS,Office,No significant change.,No significant change
+127,E,EB,051500,EB/TPN/MTA,OFFICE OF MULTILATERAL TRADE AFFAIRS,Office,No significant change.,No significant change
+127,P,NEA,141100,NEA/NA,OFFICE OF NORTH AFRICAN AFFAIRS,Office,No significant change.,No significant change
+127,P,EUR,120500,EUR/NBA,"OFFICE OF NORTHERN EUROPEAN, BALTIC, AND ARCTIC SE",Office,No significant change.,No significant change
+127,E,OES,022100,OES/O/OPA,OFFICE OF OCEAN AND POLAR AFFAIRS,Office,No significant change.,No significant change
+127,P,SCA,146200,SCA/P,OFFICE OF PAKISTAN AFFAIRS,Office,No significant change.,No significant change
+127,R,S,011420,R/PPR,"OFFICE OF POL, PLAN, AND RES FOR PUB AFF AND PUB DIPL",Office,No significant change.,No significant change
+127,P,EUR,120600,EUR/PGI,OFFICE OF POLICY AND GLOBAL ISSUES,Office,No significant change.,No significant change
+127,P,WHA,110130,WHA/PPCP,"OFFICE OF POLICY,PLANNING,COORDINATION AND PRESS",Office,No significant change.,No significant change
+127,P,EUR,120400,EUR/PPD,OFFICE OF PRESS AND PUBLIC DIPLOMACY,Office,No significant change.,No significant change
+127,P,EAP,130500,EAP/PPD,OFFICE OF PRESS AND PUBLIC DIPLOMACY,Office,No significant change.,No significant change
+127,P,NEA,140101,NEA/PPD,OFFICE OF PRESS AND PUBLIC DIPLOMACY,Office,No significant change.,No significant change
+127,P,SCA,146400,SCA/PPD,OFFICE OF PRESS AND PUBLIC DIPLOMACY,Office,No significant change.,No significant change
+127,P,WHA,112300,WHA/PD,OFFICE OF PUBLIC DIPLOMACY,Office,No significant change.,No significant change
+127,P,AF,150300,AF/PDPA,OFFICE OF PUBLIC DIPLOMACY AND PUBLIC AFFAIRS,Office,No significant change.,No significant change
+127,P,WHA,112100,WHA/EPSC,OFFICE OF REGIONAL ECON POLICY AND SUMMIT COOR,Office,No significant change.,No significant change
+127,E,EB,056200,EB/TFS/SPI,OFFICE OF SANCTIONS POLICY AND IMPLEMENTATION,Office,No significant change.,No significant change
+127,E,OES,023200,OES/S/SA,OFFICE OF SPACE AFFAIRS,Office,No significant change.,No significant change
+127,P,SCA,146700,SCA/CARE,OFFICE OF SR COOR FOR AFGHAN RELOCATION EFFORTS (C,Office,Abolish office and transfer continuing functions.,Abolish
+127,P,EAP,130800,EAP/TC,OFFICE OF TAIWAN COORDINATION,Office,No significant change.,No significant change
+127,E,S,011701,E/CE,OFFICE OF THE CHIEF ECONOMIST,Special Office,No significant change.,No significant change
+127,P,WHA,110200,WHA/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,No significant change.,No significant change
+127,E,EB,055300,EB/TRA/OTP,OFFICE OF TRANSPORTATION POLICY,Office,No significant change.,No significant change
+127,P,IO,161100,IO/UNP,OFFICE OF UN POLITICAL AFFAIRS,Office,No significant change.,No significant change
+127,P,AF,151800,AF/W,OFFICE OF WEST AFRICAN AFFAIRS,Office,No significant change.,No significant change
+127,P,EUR,121400,EUR/WE,OFFICE OF WESTERN EUROPEAN AFFAIRS,Office,No significant change.,No significant change
+128,P,NEA,140600,NEA/RMA,REGIONAL AND MULTILATERAL AFFAIRS,Office,No significant change.,No significant change
+128,E,S,011700,E,"UNDER SECRETARY FOR ECONOMIC GROWTH, ENERGY, AND THE ENVIRONMENT",Principal Office,No significant change.,No significant change
+128,P,S,011500,P,UNDER SECRETARY FOR POLITICAL AFFAIRS,Principal Office,No significant change.,No significant change
+128,R,S,011400,R,UNDER SECRETARY FOR PUBLIC DIPLOMACY AND PUBLIC AFFAIRS,Principal Office,No significant change.,No significant change
+128,R,ECA,230133,ECA-IIP/BF,OFFICE OF BUDGET AND FINANCE,Office,Abolish office and transfer functions to CGFS.,Abolish
+128,R,S,011414,R/FIMI,COUNTER FOREIGN INFORMATION MANIPULATION AND INTE,Special Office,Abolish office.,Abolish
+128,R,ECA,230100,ECA/IIP/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+128,R,GPA,101400,GPA/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+128,R,GPA,104200,GPA/DC/CR,OFFICE OF CREATIVE,Office,Merge into Office of Content Strategy (GPA/DC/CS).,Merge
+128,R,ECA,232300,ECA/PE/S,OFFICE OF THE U.S. SPEAKER PROGRAM,Office,Merge office into Office of International Visitors (ECA/PE/V).,Merge
+128,R,ECA,231300,ECA/A/S,OFFICE OF GLOBAL EDUCATIONAL PROGRAMS,Office,Merge office into Office of Academic Exchanges (ECA/A/E) and Office of American Spaces (ECA/P/AS).,Merge
+128,S,S,010140,S/GWI,OFFICE OF GLOBAL WOMEN'S ISSUES,Special Office,Abolish office - all bureaus and offices will have increased responsibility for ensuring promotion of women's rights and empowerment.,Abolish
+128,S,S,010169,S/SRGIA,"OFF OF THE SPEC REP FOR GLOBAL INTERGOV AFF (aka ""Subnational Diplomacy Unit"")",Special Office,Abolish office and transfer continuing functions.,Abolish
+128,S,S,010168,S/NKP,OFF OF THE SPEC REPRESENT OF NORTH KOREA POLICY,Special Office,Abolish office and transfer continuing functions.,Abolish
+128,S,INR,061300,INR/AO,OFFICE OF ANALYTIC OUTREACH,Office,Abolish office and transfer continuing functions.,Abolish
+128,S,GHSD,191100,GHSD/SCE,"OFFICE OF STRATEGY, COMMUNICATIONS, AND HEALTH EQU",Office,Abolish office and transfer continuing functions.,Abolish
+128,S,L,042000,L/PIL,PRIVATE INTERNATIONAL LAW,Office,Abolish office and transfer continuing functions.,Abolish
+128,S,S,010135,S/GC,SPECIAL ENVOY FOR CLOSURE OF THE GUANTANAMO DETENTION FACILITY,Special Office,Abolish office and transfer continuing functions.,Abolish
+128,S,S,010106,S/SRAP,SPECIAL REPRESENTATIVE FOR AFGHANISTAN AND PAKISTAN,Special Office,Abolish office and transfer continuing functions.,Abolish
+128,S,S,010187,S/DPRK,SPECIAL REPRESENTATIVE FOR NORTH KOREA,Special Office,Abolish office and transfer functions to Bureau of East Asian and Pacific Affairs (EAP).,Abolish
+128,S,GHSD,191350,GHSD/PEPFAR/MB,OFFICE OF MANAGEMENT AND BUDGET,Office,Abolish office and transfer positions and functions to CGFS,Abolish
+128,S,GHSD,191422,GHSD/HD/RMD,OFFICE OF REGIONAL AND MULTILATERAL DIPLOMACY,Office,Abolish office and transfer positions and functions to E.,Abolish
+128,S,S,010189,S/CCSO,CLIMATE CHANGE SUPPORT OFFICE,Special Office,Abolish office.,Abolish
+128,S,S,010182,S/INI,COORDINATOR FOR IRAN NUCLEAR IMPLEMENTATION,Special Office,Abolish office.,Abolish
+128,S,S,010185,S/IAG,IRAN ACTION GROUP,Special Office,Abolish office.,Abolish
+128,S,S,010179,S/RGA,OFFICE OF RELIGION AND GLOBAL AFFAIRS,Special Office,Abolish office.,Abolish
+128,S,S,010173,S/CCI,OFFICE OF THE COORDINATOR FOR CYBER ISSUES,Special Office,Abolish office.,Abolish
+128,S,S,011101,S/OF,OPEN FORUM,Special Office,Abolish office.,Abolish
+128,S,S,010176,S/SACSED,SEN ADV FOR CIVIL SOCIETY AND EMERGING DEMOCRACIES,Special Office,Abolish office.,Abolish
+128,S,S,010188,S/SPEC,SPECIAL PRESIDENTIAL ENVOY FOR CLIMATE,Special Office,Abolish office.,Abolish
+128,S,S,010186,S/SRAR,SPECIAL REPRESENTATIVE FOR AFGHAN RECONCILIATION,Special Office,Abolish office.,Abolish
+128,S,S,010184,S/SRS,SPECIAL REPRESENTATIVE FOR SYRIA ENGAGEMENT,Special Office,Abolish office.,Abolish
+129,S,GHSD,191200,GHSD/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+129,S,L,043000,L/EX,OFFICE OF EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by S/ES-EX.,Abolish
+129,S,S,010130,S/OCR,OFFICE OF CIVIL RIGHTS,Special Office,Merge into Office of ​Civil Rights ​and Ombudsman​ (S/OCR).,Merge
+129,S,S,010127,S/O,OFFICE OF THE OMBUDSMAN,Special Office,Merge into Office of ​Civil Rights ​and Ombudsman​ (S/OCR).,Merge
+129,S,INR,062700,INR/EUR,OFFICE OF ANALYSIS FOR EUROPE,Office,Merge into Office of Analysis for Europe and Russia (INR/EUR).,Merge
+129,S,INR,062900,INR/REA,OFFICE OF ANALYSIS FOR RUSSIA AND EURASIA,Office,Merge into Office of Analysis for Europe and Russia (INR/EUR).,Merge
+129,S,H,070320,H/RGF/GF,STAFF DIRECTOR FOR GLOBAL AND FUNCTIONAL AFFAIRS,Office,"Merge into Office of Regional, Global and Functional Affairs (H/RGF/RGF).",Merge
+129,S,H,070310,H/RGF/R,STAFF DIRECTOR FOR REGIONAL AFFAIRS,Office,"Merge into Office of Regional, Global and Functional Affairs (H/RGF/RGF).",Merge
+129,S,INR,061010,INR/WATCH,INR WATCH,Office,Merge into Office of the Watch and Executive Support (INR/WES).,Merge
+129,S,INR,061400,INR/INT,OFFICE OF ANALYTIC INTEGRATION,Office,Merge into Office of the Watch and Executive Support (INR/WES).,Merge
+129,S,GHSD,191420,GHSD/HSD/HD,DEPUTY COORDINATOR FOR HEALTH DIPLOMACY,Deputate (DAS),"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191410,GHSD/HSD/HS,DEPUTY COORDINATOR FOR HEALTH SECURITY,Deputate (DAS),"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191320,GHSD/PEPFAR/PRIME,OFFICE OF EPIDEMIOLOGY AND PROGRAM DATA,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191330,GHSD/PEPFAR/FPS,OFFICE OF FINANCIAL AND PROGRAM SUSTAINABILITY,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191412,GHSD/HS/GHS,OFFICE OF GLOBAL HEALTH SECURITY,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191421,GHSD/HD/HDCD,OFFICE OF HEALTH DIPLOMACY & CAPACITY DEVELOPMENT,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191411,GHSD/HS/IDOR,OFFICE OF INFECTIOUS DISEASES & OUTBREAK RESPONSE,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191340,GHSD/PEPFAR/MSR,OFFICE OF MULTISECTOR RELATIONS,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191310,GHSD/PEPFAR/PQ,OFFICE OF PROGRAM QUALITY,Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,GHSD,191300,GHSD/PEPFAR,PRINCIPAL DEPUTY COORDINATOR FOR PEPFAR,Principal Office,"Merge office and transfer positions across new GHSD verticals realigned under U/S for Economic Growth, Energy and the Environment (E).",Merge
+129,S,S,010174,S/TECH,SPECIAL ENVOY FOR CRITICAL AND EMERGING TECHNOLOGY,Special Office,Merge office into Bureau for Cyberspace and Digital Policy (CDP).,Merge
+129,S,GHSD,190000,GHSD,"COORDINATOR, BUREAU OF GLOBAL HEALTH SECURITY AND DIPLOMACY",Bureau,"Realign bureau under U/S for Economic Growth, Energy and the Environment (E). Receiving continuing ex-USAID health programs.",Realign
+129,S,D-MR,010150,F,"DIRECTOR, OFFICE OF FOREIGN ASSISTANCE",Office,Realign office under new U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+129,S,D-MR,,F/MO,MANAGEMENT AND OPERATIONS,Office,Realign office under new U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+129,S,D-MR,,F/PPS,"PLANNING, PERFORMANCE, AND SYSTEMS",Office,Realign office under new U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+129,S,D-MR,,F/PA,POLICY ANALYTICS,Office,Realign office under new U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+129,S,D-MR,,F/RA,RESOURCES AND APPROPRIATIONS,Office,Realign office under new U/S for Foreign Assistance and Humanitarian Affairs (F).,Realign
+129,S,S,010190,S/PGII,COOR FOR PARTNERSHIP FOR GLOBAL INFRA AND INVEST,Office,"Realign under A/S for Economic, Energy and Business Affairs (EEB).",Realign
+129,S,S,011210,S/SC,OFFICE OF SANCTIONS COORDINATON,Special Office,"Realign under A/S for Economic, Energy and Business Affairs (EEB).",Realign
+129,S,S,010191,S/AUKUS,OFFICE OF THE AUKUS SENIOR ADVISOR,Office,Realign under U/S for Arms Control and International Security (T).,Realign
+129,S,INR,063200,INR/ECON,OFFICE OF ECONOMIC ANALYSIS,Office,Receives positions and functions from Office of Chief Economist,
+129,S,L,041500,L/HRR,HUMAN RIGHTS AND REFUGEE AFFAIRS,Office,Rename Office of Human Rights and Migration (L/HRM).,Rename
+130,S,INR,062800,INR/SA,OFFICE OF ANALYSIS FOR SOUTH ASIA,Office,Rename Office for Analysis for South and Central Asia (INR/SCA).,Rename
+130,S,S,010108,S/SEIPN,SPECIAL ENVOY FOR ISRAELI-PALESTINIAN NEGOTIATIONS,Special Office,Rename Special Envoy for the Middle East.,Rename
+130,T,ADS,198450,ADS/NNRRC,NATIONAL AND NUCLEAR RISK REDUCTION CENTER,Office,Abolish office and transfer continuing functions to INR.,Abolish
+130,T,ADS,198010,ADS/FO,"ASSISTANT SECRETARY FOR ARMS CONTROL, DETERRENCE, AND STABILITY",Bureau,Abolish office and transfer continuing functions.,Abolish
+130,T,ADS,198420,ADS/NA,DEP ASST SEC FOR NUCLEAR AFFAIRS,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+130,T,ADS,198410,ADS/RSA,DEP ASST SEC FOR REGIONAL SECURITY AFFAIRS,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+130,T,ISN,197410,ISN/P/PC,OFFICE OF POLICY COORDINATION,Office,Abolish office and transfer continuing functions.,Abolish
+130,T,PM,014170,PM/SRAC,"OFFICE OF STRATEGIC RESOURCING, ANALYTICS, AND COMMUNICATIONS",Office,Abolish office and transfer continuing functions.,Abolish
+130,T,ISN,197400,ISN/P,"PDAS FOR INTL SEC & NONPROLIFERATION POLICY, PROG",Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+130,T,ADS,198400,ADS,PRINCIPAL DEPUTY ASSISTANT SECRETARY,Deputate (DAS),Abolish office and transfer continuing functions.,Abolish
+130,T,ISN,197005,ISN/SRNN,SPEC REP TO THE PRESIDENT FOR NUCLEAR NONPROF,Special Office,Abolish office and transfer continuing functions.,Abolish
+130,T,ISN,197420,ISN/P/CPA,OFFICE OF CONGRESSIONAL & PUBLIC AFFAIRS,Office,Abolish office; functions performed by new family-level office (T/Outreach).,Abolish
+130,T,ISN,197080,ISN/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,Abolish office; functions transferred to M family shared-services or assumed by family-level EX office.,Abolish
+130,T,ISN,197015,ISN/TR,COORDINATOR FOR THREAT REDUCTION PROGRAMS,Special Office,"Merge into New Bureau of Arms Control and Nonproliferation (ACN), including Office of Nuclear Affairs (ACN/NA).",Merge
+130,M,M,,M/GA,OFFICE OF GLOBAL ACQUISITIONS,Office,New office.,New
+130,M,M,,M/EX,OFFICE OF THE EXECUTIVE DIRECTOR,Office,New office.,New
+130,T,ADS,198470,ADS/VPO,"OFF OF VERIFICATION, PLANNING AND OUTREACH",Office,"Merge into New Bureau of Arms Control and Nonproliferation (ACN), including Office of Strategic Stability and Extended Deterrence (ACN/SSD).",Merge
+130,T,ADS,198440,ADS/NA/SSD,OFFICE OF STRATEGIC STABILITY AND DETERRENCE,Office,"Merge into New Bureau of Arms Control and Nonproliferation (ACN), including Office of Strategic Stability and Extended Deterrence (ACN/SSD).",Merge
+130,T,ADS,198430,ADS/NA/MNA,OFFICE MULTILATERAL AND NUCLEAR AFFAIRS,Office,"Merge into New Bureau of Arms Control and Nonproliferation (ACN), including the Office of Multilateral Nonproliferation Affairs (ACN/MNA).",Merge
+130,T,ISN,197330,ISN/NP/BPS,OFFICE OF BIOLOGICAL POLICY STAFF,Office,Merge into Office of Chemical and Biological Convention Affairs (ACN/CBC).,Merge
+130,T,ADS,198490,ADS/RSA/CBW,OFFICE OF CHEMICAL AND BIOLOGICAL WEAPONS AFFAIRS,Office,Merge into Office of Chemical and Biological Convention Affairs (ACN/CBC).,Merge
+130,T,ISN,197320,ISN/NP/NESS,"OFF OF NUCLEAR ENERGY, SAFETY AND SECURITY",Office,Merge into Office of Nuclear Affairs (ACN/NA).,Merge
+130,T,ADS,198480,ADS/ESC,OFFICE OF EMERGING SECURITY CHALLENGES,Office,Merge office into Bureau of Emerging Threats (ET) and Bureau of Arms Control and Nonproliferation (ACN).,Merge
+130,T,PM,014500,PM/GPI,GLOBAL PROGRAMS AND INITIATIVES,Office,Merged into Office of Security Assistance (PM/SA).,Merge
+130,T,PM,014300,PM/POLAD,OFFICE OF FOREIGN POLICY ADVISORS,Office,Merged into Office of State-Defense Exchange (PM/SDE).,Merge
+130,T,ISN,197001,ISN/OAS,ASSISTANT SECRETARY FOR INTERNATIONAL SECURITY AND NONPROLIFERATION,Bureau,Rename Bureau of Arms Control and Nonproliferation (ACN).,Rename
+130,T,ISN,197100,ISN/ISP,DEP ASST SEC FOR INTL SECURITY POLICY,Deputate (DAS),Rename DAS for Counterproliferation Policy (ACN/CP).,Rename
+130,T,ISN,197200,ISN/NPP,DEPUTY ASSISTANT SECRETARY FOR INTERNATIONAL SECURITY AND NONPROLIFERATION PROGRAMS,Deputate (DAS),Rename DAS for Security Assistance Programs (ACN/SA).,Rename
+130,T,ADS,198460,ADS/RSA/RSC,OFFICE OF REGIONAL SECURITY COOPERATION,Office,Rename Office of Conventional Arms Control (ACN/CAC).,Rename
+130,T,ISN,197120,ISN/ISP/CATR,OFFICE OF CONVENTIONAL ARMS THREAT REDUCTION,Office,Rename Office of Conventional Technology Transfer Policy (ACN/CTT).,Rename
+130,T,ISN,197430,ISN/P/CTP,OFFICE OF CRITICAL TECHNOLOGY PROTECTION,Office,Rename Office of Countering Technological Competition (ACN/CTC).,Rename
+130,T,ISN,197310,ISN/NP/MNSA,OFF OF MULTILATERAL NUCLEAR AND SECURITY AFF,Office,Rename Office of Multilateral Nonproliferation Affairs (ACN/MNA).,Rename
+131,T,ISN,197130,ISN/ISP/MBC,"OFF OF MISSILE, BIOLOGICAL & CHEMICAL NONPROLIF",Office,Rename Office of Weapons of Mass Destruction and Missile Controls (ACN/WMC).,Rename
+131,T,ISN,197280,ISN/NPP/WMDT,OFFICE OF WEAPONS OF MASS DESTRUCTION,Office,Rename Office of Weapons of Mass Destruction Response and Planning (ACN/WRP).,Rename

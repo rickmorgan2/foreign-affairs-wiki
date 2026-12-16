@@ -28,7 +28,7 @@ dos_raw_path <- function(source_id, url) {
   file.path(dos_dir$raw, paste0(source_id, ".", ext))
 }
 
-dos_sha256 <- function(path) as.character(openssl::sha256(file(path, open = "rb")))
+dos_sha256 <- function(path) digest::digest(file = path, algo = "sha256")
 
 # add or replace one row of sources.csv
 dos_upsert_source <- function(row) {

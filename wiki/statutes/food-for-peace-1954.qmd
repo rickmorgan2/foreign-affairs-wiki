@@ -34,16 +34,16 @@ It sits in Title 7, Agriculture, rather than with the other aid laws, and its re
 
 ## Current status
 
-In force, but its authority to make new agreements has a deadline. Sec. 408 (7 U.S.C. 1736b) bars agreements after December 31, 2023; the fall 2026 continuing resolution moved that date to December 11, 2026 (Pub. L. 119-103, sec. 2003), and a further stopgap the Senate passed that day had not been published as law (GovInfo, through Pub. L. 119-143) when this entry was checked. Long known as Public Law 480, it was renamed the Food for Peace Act in 2008 (Pub. L. 110-246, sec. 3001). USAID ran Title II until 2025; under an interagency agreement among the Agriculture Department, the State Department, and the Office of Management and Budget, the Agriculture Department administers it for fiscal years 2025 and 2026. Making the move permanent needs legislation: the farm bill the House passed in April 2026 (H.R. 7567) would do so, and the Senate draft did not. Check current status.
+In force, but its authority to make new agreements has a deadline. Sec. 408 (7 U.S.C. 1736b) bars agreements after December 31, 2023; the fall 2026 continuing resolution moved that date to December 11, 2026 (Pub. L. 119-103, sec. 2003). A further stopgap was signed December 12, 2026, but its text was not yet on GovInfo (newest law Pub. L. 119-154) when this entry was checked, so whether it moves the date again is not confirmed. Long known as Public Law 480, it was renamed the Food for Peace Act in 2008 (Pub. L. 110-246, sec. 3001). USAID ran Title II until 2025; under an interagency agreement among the Agriculture Department, the State Department, and the Office of Management and Budget, the Agriculture Department administers it for fiscal years 2025 and 2026. Making the move permanent needs legislation: the farm bill the House passed in April 2026 (H.R. 7567) would do so, and the Senate draft did not. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
 This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/7/1691?link-type=html) list them all.
 
 ::: {.change}
-[2026]{.change-year} [Extended]{.change-action .action-extended} by the Continuing Appropriations and Extensions Act, 2027 (Pub. L. 119-103), sec. 2003 ([140 Stat. 1000](https://www.govinfo.gov/link/statute/140/1000 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm#:~:text=Page%20140%20STAT.%201000 "GovInfo web page, opened where the section begins"))
+[2026]{.change-year} [Extended]{.change-action .action-extended} by the Continuing Appropriations and Extensions Act, 2027 (Pub. L. 119-103), sec. 2003 ([140 Stat. 1000](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf#page=14 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm#:~:text=Page%20140%20STAT.%201000 "GovInfo web page, opened where the section begins"))
 
 Applied sec. 408 with December 11, 2026 in place of December 31, 2023 as the last date for new agreements under the act.
 

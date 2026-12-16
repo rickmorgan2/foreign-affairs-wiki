@@ -32,9 +32,9 @@ It has the elements that recur in the office-creating laws in this group: a name
 
 ## Current status
 
-In force. The U.S. Commission on International Religious Freedom it created was to terminate on December 11, 2026 (22 U.S.C. 6436), a date set by the fall 2026 continuing resolution (Pub. L. 119-103, div. B, sec. 2016); Congress has extended the commission repeatedly since 2011. Check current status.
+In force. The U.S. Commission on International Religious Freedom it created was to terminate on December 11, 2026 (22 U.S.C. 6436), a date set by the fall 2026 continuing resolution (Pub. L. 119-103, div. B, sec. 2016); Congress has extended the commission repeatedly since 2011. A further stopgap was signed December 12, 2026; its text was not yet on GovInfo when this entry was checked, so whether it extends the commission is not confirmed. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
@@ -48,7 +48,7 @@ Amended the provisions on the Office on International Religious Freedom and the 
 :::
 
 ::: {.change}
-[2026]{.change-year} [Extended]{.change-action .action-extended} by the Continuing Appropriations and Extensions Act, 2027 (Pub. L. 119-103), sec. 2016 of division B ([140 Stat. 1002](https://www.govinfo.gov/link/statute/140/1002 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm#:~:text=Page%20140%20STAT.%201002 "GovInfo web page, opened where the section begins"))
+[2026]{.change-year} [Extended]{.change-action .action-extended} by the Continuing Appropriations and Extensions Act, 2027 (Pub. L. 119-103), sec. 2016 of division B ([140 Stat. 1002](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf#page=16 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm#:~:text=Page%20140%20STAT.%201002 "GovInfo web page, opened where the section begins"))
 
 Extended the U.S. Commission on International Religious Freedom from September 30, 2026 to December 11, 2026 (22 U.S.C. 6436).
 

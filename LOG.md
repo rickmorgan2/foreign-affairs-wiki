@@ -4,7 +4,147 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-15
+
+### Organization section, Phase 5: authorities; and the national security wiki's handoff (uncommitted; D-003, D-005)
+
+**Task:** On the owner's approval, Phase 5 of the organization section (authorities, with provisional administrative rows for every unit without a specific statute). Mid-session the owner added `handoff-foreign-affairs-wiki.md` (repo root, untracked), notes from the national security wiki's December 14 audit, and asked that it be addressed.
+
+**What changed: the handoff**
+- `R/helpers.R` `stat_pdfs`: four rows so cites in Statutes at Large volumes 139 and 140, which GovInfo has not posted (its link service answers HTTP 400), go to a page of the public law PDF: Pub. L. 119-28 (139 Stat. 467-470), 119-37 (139 Stat. 495-655), 119-75 (140 Stat. 173-739), 119-103 (140 Stat. 987-1010). Page ranges read from the PDFs' first and last pages with `pdftotext`; 139 Stat. 626 (sec. 5002 of div. E of 119-37), 140 Stat. 513, and 140 Stat. 1000 checked to land on the cited text. Six dead links on the site before the fix (139/626 four times, 140/1000, 140/1002); the handoff named only 119-75 and 119-103.
+- `07_rights_orgs_agreements.yml` (`human-rights-reports`): the status note no longer implies the 1975 act created the country reports. Read in the 1975 scan (89 Stat. 860): sec. 116(b) let either foreign affairs committee require a written showing that aid benefits the needy, and 116(d) asked the President for a report on the steps taken under the section; the annual country report replaced 116(d) in 1977 (Pub. L. 95-88, sec. 111(a), per the uscode.house.gov amendment notes).
+- The December 12, 2026 stopgap (funds the government through March 19, 2027) confirmed signed in news reports (CNBC, NBC, Time); not on GovInfo, whose newest law is Pub. L. 119-154 (December 2; 119-144 is missing). Updated `sfops-approps-annual` (status note, CNBC source), `food-for-peace-1954` and `irfa-1998` (whether the stopgap extends sec. 408 or USCIRF is unconfirmed), and the watch list.
+- Coverage plan item 11 in `CLAUDE_README.md`: the laws the national security wiki added that this wiki lacks, as candidates for the owner to decide.
+
+**Handoff report-back (for the national security wiki)**
+- Applied: the volume 139/140 link fix (with two more laws, 119-28 and 119-37); the stopgap signing; the FAA sec. 116 point (see below).
+- Did not apply, no such entry or wording here: Smith-Mundt's "what became the Voice of America" (our entry never said it); the Intelligence Oversight Act, PATRIOT Act, and Boland corrections; Defense appropriations 140 Stat. 174/175; the 1974 Turkey provision; the 1985/1986 Diplomatic Security Act date (ours says 1986). PEPFAR, the BUILD Act's 2031 date, and Sec. 7008 already matched.
+- For the national security wiki to check: (1) its handoff says the 1975 act "does not require human rights reports"; the 1975 sec. 116(d) did require a report, on the President's steps to carry out the section, in the annual aid presentation, though not the country reports (89 Stat. 860). (2) It cites the Foreign Missions Act as "Title II of Pub. L. 97-241, 96 Stat. 273"; 96 Stat. 273 is the first page of the public law, while Title II's amendments begin at 96 Stat. 282 (sec. 202(a)), and the act's sec. 203 is at 96 Stat. 284 (uscode.house.gov source credits). (3) Pub. L. 119-28 and 119-37 links into volume 139 are dead too, if it cites them.
+
+**What changed: Phase 5**
+- Registry gap from Phase 3 fixed first: 40 units added (519 now). CN 25-032 rows with an empty action column (J/IRF, J/TIP, J/SEAS realigned under DRL; DRL/ILA renamed DRL/MNL; INR/ECON) and offices whose bureau symbol the import did not know (FSI and 27 schools and divisions realigned "to PERT", placed under HR; FSI/OH to A/SKS; five ISN offices kept "without change", placed under ACN and its renamed deputates ACN/CP and ACN/SA by inference from the renames, and listed for review as inferences; EUR-IO/EX under EUR). A/PRI/LS and CA/PPT/S/RM moved to A/SKS, where CN 25-032's table sends them. New conflict: CN 25-032's "PERT" against "Bureau of Human Resources" on the chart and in 2651a(q)(3).
+- 27 U.S. Code sections fetched politely from uscode.house.gov and cached (`usc-5-5313` to `5315`, `usc-8-1104`, `usc-22-*`, `usc-31-901`, `usc-50-3003`); 22 U.S.C. 2654 returned 404. Every authority row was written from the cached text, with the public law that added the paragraph taken from the Law Revision Counsel's amendment notes.
+- `authorities.csv`: 557 rows. 52 `establishing_statute`, 7 `functional_statute`, 20 delegations (from Phase 3), 478 `administrative`.
+  - 2651a paragraphs mapped to units: (a)(2) D and D-MR; (b)(1) E and F (no paragraph of their own); (b)(2) T; (b)(3) R; (b)(4) M; (b)(5) P; (c)(2) DRL; (c)(3) INL; (c)(4) EEB; (c)(5)/(q)(1) A; (c)(6)/(g) CA; (c)(7)/(q)(3) HR; (c)(8)-(14)/(q)(4)-(10) the six regional bureaus and IO; (c)(15) ECA; (c)(16) DS; (e) CT; (f) GHSD (CN 25-032's chart titles its head the Global AIDS Coordinator); (h) PRM; (i) CDP; (l) S/SC; (p) MED; (q)(2) DT; (b)(3)(F) names GPA and R/PPR (functional, a mention).
+  - Other statutes: 22 U.S.C. 2651 (S), 3928 (Director General, on HR), 3929 (OIG), 4021 (FSI), 4135 (Grievance Board), 4303(4) (OFM, permitted not required), 1741a (hostage envoy), 6411 (IRF), 7103(e) (TIP), 2731 (antisemitism envoy), 8 U.S.C. 1104(c) (Passport and Visa Offices, matched by name), and functional rows for 22 U.S.C. 2656 and 2651a(a)(3)-(4) (S), 4802 (DS), 4084 (MED), 50 U.S.C. 3003(4)(I) (INR).
+  - Administrative rows, provisional until Phase 6, on every unit without an establishing statute; special notes for the Counselor, Legal Adviser, and Chief of Protocol, and for the eight Assistant Secretary-headed bureaus 2651a does not name (OES, ACN, PM, ET, GPA, DHR, INR, H).
+- `conflicts.csv`: 9 new (46 in all): S/SC, IRF, and SEAS must report directly to the Secretary by statute but CN 25-032 put them under EEB or DRL; the Global AIDS Coordinator belongs in the Secretary's immediate office (2651a(f)); CDP's statutory line to the Deputy Secretary unless Congress gets 15 days' notice; MED's name; A/PRI/LS (CN 25-032 disagrees with itself); the North Korea envoy (22 U.S.C. 7817) and Tibet coordinator, with offices abolished.
+- `unverified.csv`: 6 non-unit review items (Chief AI Officer, Pacific Islands Forum envoy, CFO, the two INA 104(c) matches, the Coordinator for International Energy Affairs) plus the 40 new units.
+- Head titles from statute for the IRF, TIP, and antisemitism offices, FSI, and the hostage envoy; statute sources added to the units they establish.
+
+**Coverage**
+
+| | |
+|---|---|
+| Units | 519, all `unverified` |
+| With a non-administrative authority | 48 (9.2%); 41 with an establishing statute |
+| By depth (all / non-administrative) | 0: 1/1; 1: 28/12; 2: 102/27; 3: 180/8; 4: 148/0; 5: 60/0 |
+| By family (all / non-administrative) | D 1/1, D-MR 1/1, E 30/3, F 16/8, M 257/12, P 66/8, R 28/4, S 78/6, T 42/5 |
+| Sources | 65 (27 new U.S. Code sections) |
+| Conflicts | 46 |
+
+Link check (`dos_check_links()`, every URL in `authorities.csv` and `sources.csv`, 3 seconds apart): 85 URLs; 73 answered. The 9 state.gov URLs (the org chart, the telephone directory page, and the seven directory PDFs) returned 403, as expected for scripts; 3 Federal Register full-text URLs returned 429 (rate limit), and on a slower retry two answered 200 and one (2025-23458) was still rate-limited, with its cached copy in `data/raw/`. GovInfo check of the whole site (HEAD without redirects): all 275 GovInfo URLs in the built site and source lists resolve (an earlier pass had false failures from URLs extracted with trailing CSV fields or backslashes; rechecked clean). `deploy.R check`: 96 pages, 0 broken internal links; 12 phone pages, 0 problems; build line 'Built 76 statute pages, 2 executive order pages, 0 case pages, 14 who's who entries, 4 study units, 131 edges, 301 source links (285 official)'; 'Organization registry: 519 units, 557 authorities, 65 sources; validation passed'.
+
+**Why / decisions**
+- The owner approved the Phase 5 plan and adding the administrative rows now (D-005). Each says it is provisional, so a reader is not told a unit has no statute when Phase 6 has not yet searched.
+- Where the reorganization conflicts with a statute, the registry follows the newer organizational record and the conflict says the statute is unchanged; deciding which is right is not ours.
+- A unit got an authority row only when a cached source ties the statute to it. The CFO and the Counselor, Legal Adviser, and Chief of Protocol were left without a statute row because nothing cached says which officials fill the positions.
+
+**What failed**
+- 22 U.S.C. 1741b turned out to be the Hostage Recovery Fusion Cell and 1741c the Hostage Response Group; the envoy is 1741a.
+- 22 U.S.C. 2654 returns 404; 2655 redirects to the combined repeal note for 2653 and 2655.
+- The March 2026 directory files have no domestic office symbols, so the IRF and TIP offices keep CN 25-032's J/ symbols.
+
+**Open threads**
+- Phases 1 to 5 of the organization section and the handoff fixes are uncommitted; commit and publish only when the owner asks. The hidden section page goes live with them.
+- FAM *Authorities* subsections (Phase 5) and all 1 FAM checks wait on fam.state.gov.
+- Phase 6 next: tiers and amendment targets; the search of Title 22, defense authorization acts, and authorization acts for other establishing language (start with the Coordinator for International Energy Affairs, Global Women's Issues, Global Criminal Justice, the Arctic envoy, and the Historian's FRUS duties, 22 U.S.C. 4351, which no source yet ties to FSI/OH).
+- The December 12 stopgap's public law number and text: add when on GovInfo, and check its extensions (sec. 408, USCIRF, farm bill).
+- The handoff's shared-law candidates (coverage plan item 11) need the owner's decision.
+- `handoff-foreign-affairs-wiki.md` sits untracked in the repo root; the owner decides whether to keep it.
+- Carried forward from Phase 3: OIG reports and other downloads in `data/review/to_download.csv`; Phase 7 embassy choice (Accra by default); the national security wiki items (smith-mundt Fulbright-Hays record, fraa-1972 Deputy Secretary note, state-auth-2026 consular wording in both wikis); study units 5-8; `topics.yml` units; coverage batches 7-10; D-007.
+
+**Notes for picking this up**
+- Phase 5 scripts are in the scratchpad (`p5_gap.R`, `p5_auth.R`); the registry files are the record.
+- `usctext.py` in the scratchpad prints a cached uscode.house.gov page's text and source credit; the page body starts after "Jump To:".
+
 ## 2026-12-14
+
+### Organization section, Phase 3: the office level and more current sources (uncommitted; D-005)
+
+**Task:** On the owner's instruction: parse CN 25-032's office table into the registry, and find more about the Department's current organization so the chart is useful, informative, and accurate.
+
+**What changed**
+- Office table: pages 108 to 131 of CN 25-032, 736 rows, parsed by word position (`pdftools::pdf_data`): U/S family, bureau, org code, symbol, name, type, disposition. Saved with page numbers to `data/review/cn25032_office_table.csv`. Dispositions: 410 no significant change, 124 abolish, 96 merge, 72 realign, 17 rename, 11 new, 6 other wording.
+- `data/registry/units.csv`: 426 offices, deputates, and directorates added (kept, realigned, renamed, or new), all unverified, `as_of` 2025-05-29, under parents found by symbol prefix; 479 units in all. Renamed offices take the new name and symbol from the disposition. Offices realigned to M/GA, DT, F, T, or EEB were moved to those parents by hand from their dispositions.
+- Cross-check with the March 2026 directory's country offices: 21 regional offices confirmed (source added, `as_of` 2026-03-02); 23 directory symbols not in CN 25-032 recorded as conflicts, with likely matches (EAP/K and EAP/KM, EAP/CM and EAP/CHINA, NEA/ELA and NEA/LEV, SA/AR and SCA/A).
+- 21 Federal Register delegation texts (July 2025 to October 2026) cached; 20 recorded as `delegation_of_authority` rows on 12 units, and as sources on the units they name.
+- H.R. 5248 (PROFIT Act of 2026): bill status and House-passed text cached from GovInfo. 'Under Secretary for Economic Affairs', the label on the June 2026 chart, was the introduced bill's title; the House-passed text and the Department's own 2025-2026 delegations keep 'Economic Growth, Energy, and the Environment', which is now the unit's official name. The bill is with Senate Foreign Relations (June 9, 2026).
+- Conflicts: 35 in all (R resolved by CN's own table; F resolved by the delegations; E explained by the bill; CT's head recorded as both 'Coordinator for Counterterrorism' (statute, delegation No. 622) and the chart's rank; SCA/A given to two offices in CN 25-032).
+- `data/review/to_download.csv`: State OIG reports (stateoig.gov refuses scripts): the July 2026 evaluation of USAID functions (AUD-FA-26-17), the IO report (ISP-I-26-03), a grant oversight report naming the Bureau of Global Acquisitions (WISP-26-03), the FY2026 work plan, and the 2026 inspection of Embassy Accra (for Phase 7).
+- Coverage: 479 units, all unverified; 76 supported by a source dated after May 2025; 12 with an authority; depth 1 to 6 (1, 28, 101, 174, 134, 41). Registry validation passes: 479 units, 20 authorities, 38 sources.
+
+**What failed**
+- A first import used `sub()` with vector arguments and only the first pattern applied (R warned); the registry was restored to the 53-unit skeleton and the import rerun with a vectorized fix.
+- stateoig.gov refuses scripts (HTTP 403), like state.gov.
+
+**Open threads**
+- Waiting on the owner: the OIG reports and the other pages in `data/review/to_download.csv`; 1 FAM if fam.state.gov returns.
+- The five ISN offices kept by CN 25-032 have no clear parent; A/SKS (the destination of two realigned offices) is not yet a unit.
+- Lineage: record abolished and merged offices as units with successors once a post-reorganization source confirms the change.
+- Phases 4 to 6 (depth, authorities, tiers) and the embassy (Phase 7, Accra by default, pending the owner's choice).
+- Commit and publish the organization work when the owner asks.
+
+### Organization section, Phase 2 part 2 and Phase 3 begun: the official chart and a 53-unit skeleton (uncommitted; D-005)
+
+**Task:** On the owner's choice (December 14): start the skeleton from the sources in hand, keep every unit unverified until 1 FAM can be checked, and use archived FAM copies as a fallback.
+
+**What changed**
+- Source: the official organization chart, "U.S. Department of State, June 2026" (one page, created June 15, 2026), which the owner saved from https://www.state.gov/department-of-state-organization-chart into `docs/state-dept/`; copied into `data/raw/` and recorded as `state-org-chart-2026-06-15` (the `docs/` copy is wiped by the next render).
+- Read the chart's words with positions (`pdftools::pdf_data`) and looked at a rendered image for the connecting lines.
+- `data/registry/units.csv`: 53 units: the Secretary; the Counselor and the Chief of Staff; the Deputy Secretary and the Deputy Secretary for Management and Resources; the Executive Secretariat; six Under Secretaries (P, E, T, R, M, F); their bureaus and offices (P 7, E 4, T 5, R 2, M 11, F 5); and seven offices on the Secretary's line (OCR, INR, OIG, H, L, S/P, S/CPR). Official names come from CN 25-032 where it matches the chart, otherwise the chart's label; head titles from the chart; all `unverified`, `as_of` 2026-06-15. The chart's asterisk note ("pursuant to statute ... report directly to the Secretary for certain purposes") is recorded for DT's Chief Information Officer and DS's Assistant Secretary.
+- `data/review/unverified.csv`: one row per unit with the reason. `data/review/conflicts.csv`: 10 rows, including the E, R, and F Under Secretary titles, EUR, GA, CGFS, S/P, IO, the HR lineage (GTM, planned as PERT in May 2025, HR on the 2026 chart), and GHSD's parent (CN 25-032 planned a move to E; the chart shows F).
+- `R/dos_validate.R`: units with status `unverified` may lack a tier until confirmed but must be on the review list; the root rule checks the office symbol `S`, since unit ids are lowercase slugs.
+- Registry validation passes: 53 units, 0 authorities, 15 sources.
+- The owner's saved Telephone Directory page (https://www.state.gov/telephone-directory/) and its seven PDFs (`data/raw/directory/`), all recorded as sources. The PDFs sit at 2019 upload paths, but each is a report generated by Global Information Services (A/GIS): five dated March 2, 2026 on their covers (Abbreviations and Symbols, Country Offices, Field Offices, Chanceries, Key Officers) and two September 16, 2025 (Geographic Index, Liaison Offices). Country Offices gives the country desks under each regional bureau by office symbol (no office names; a few symbols look stale, such as SA/AR for Afghanistan); Key Officers gives each post's positions and other agencies at post, for Phase 7 (names are never recorded). The page's "Office Symbols" link goes to 4 FAH-1 H-420 on fam.state.gov.
+- A state.gov page of officials' biographies (policy-issues/department-organization, 382 items) was looked at by the owner and set aside: it lists people, not units.
+
+**Why / decisions**
+- Every unit stays `unverified` rather than `active`: the chart is official and current, but the plan requires reconciling against 1 FAM, and active units need authorities and tiers (Phases 5 and 6).
+- CN 25-032 describes intent as of May 2025; where it differs from the June 2026 chart, the chart is used and the difference recorded, not settled.
+
+**What failed**
+- pdftotext here is the xpdf build and has no `-bbox` option; `pdftools::pdf_data()` gives word positions instead.
+- fam.state.gov also fails for the owner in a browser. Its DNS record resolves (169.253.172.143, the same on Comcast, Google, and Cloudflare resolvers) but the server never answers. A second data.gov record (1 FAM 000-050, identifier 014D000156) also links only to fam.state.gov; it confirms the chapter list 010 to 050.
+
+**Open threads**
+- 1 FAM: retry fam.state.gov in a later session; otherwise archived copies (Library of Congress or Internet Archive) need either a permission change for scripted requests or the owner saving pages by hand.
+- Next in Phase 3: parse CN 25-032's office-by-office action table (about 500 rows) into offices and lineage (abolished or merged units with successors), all unverified.
+- Commit and publish Phases 1 to 3 when the owner asks (the section's page stays hidden).
+- All other threads in the Phase 1 entry below stay open.
+
+### Organization section, Phase 2: sources, part 1 (uncommitted; D-005)
+
+**Task:** Fetch and cache the organization section's primary sources. The owner asked on December 14 to work through the remaining phases.
+
+**What changed**
+- Cached in `wiki/data/raw/` (ignored by git) and recorded in `data/registry/sources.csv` with retrieval date and SHA-256: 22 U.S.C. 2651, 2651a, and 2656 (uscode.house.gov, through Pub. L. 119-120); 22 CFR Part 5 (eCFR, up to date as of 2026-12-11); a Federal Register search of State notices titled "Delegation of Authority" (25 since January 2025); and CN 25-032, the May 2025 reorganization notification (136 pages).
+- CN 25-032's copy is hosted by a third party (a Squarespace file found by web search), not on state.gov; its sources.csv title says so. It is marked "Sensitive But Unclassified" and names officials; the registry records facts from it, never names. Its text extracts cleanly with pdftotext: the transmittal letter (to the six foreign affairs and appropriations committees; legal basis sec. 7015 and 7063 of the FY2024 act as continued, and sec. 34 of the Basic Authorities Act, 22 U.S.C. 2706), bureau-by-bureau descriptions with office symbols, and org charts whose text comes out in layout order and will need page-by-page reading.
+- `data/review/to_download.csv`: the pages the owner must save by hand (1 FAM contents, 1 FAM 010, the state.gov org chart, and the data.gov dataset's file).
+- `R/dos_fetch.R`: `dos_sha256()` now uses `digest` (openssl's hash type would not combine with the CSV's text column).
+- Registry validation passes: 0 units, 0 authorities, 6 sources.
+
+**What failed**
+- fam.state.gov: no connection from scripts (curl and httr2 time out). state.gov: HTTP 403 with a "Technical Difficulties" page, including `/data.json`. Per the fetch rule, no further tries; the owner downloads.
+- catalog.data.gov: the dataset record (identifier 216300, modified 2026-08-17) exists but lists no distribution file; the catalog search page redirects to the home page for scripts; the old CKAN API path returned 404.
+- The eCFR versioner API rejects `current` as a date; use the title's `up_to_date_as_of` date from `/api/versioner/v1/titles.json`.
+- A check of whether the Internet Archive holds copies of the blocked pages was refused by the session's permission check; archived copies were not used.
+
+**Open threads**
+- Waiting on the owner: save the pages in `data/review/to_download.csv` and register them with `dos_register_local()`, or say where they are. 1 FAM 010 supplies the level vocabulary and the FAM link pattern; the 1 FAM contents page supplies the chapter list for the next round of downloads.
+- Phase 3 (skeleton) can start from CN 25-032, 2651a, and the 2025-2026 delegations, but the plan requires reconciling against 1 FAM; units supported only by CN 25-032 (a statement of intent dated May 2025) should be confirmed by a later source before they are marked active.
+- Commit and publish Phases 1 and 2 when the owner asks.
+- All other threads in the Phase 1 entry below stay open.
 
 ### Organization section, Phase 1: scaffold (uncommitted; D-005)
 
